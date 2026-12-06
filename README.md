@@ -1,10 +1,45 @@
 # 萌兽归园队
 
-兔子排在企鹅前面，站里只剩一辆冷藏车。你会让兔子先上车吗？
+<img src="build-templates/wechatgame/brand-title.png" alt="萌兽归园队" width="360">
 
-《萌兽归园队》是一款竖屏动物园经营与运输解谜游戏。在车站给动物安排座位、设施和出发顺序，在 3D 园区里救援伙伴、照护动物、建造住处，跟着园长的日记推进故事。本仓库收录 R12 微信版的可编辑工程、500 关数据与回放、3D 园区和剧情、随游戏运行的美术与声音，以及微信分包扩展。
+欢迎来当园长。在车站，你要把排队的动物一只只接回园；回到园区，还得想想它们各自喜欢住在哪儿。小兔米粒在雨棚下等你，猴子栗子喜欢能爬上去的树屋，企鹅豆包要找一处合适的水岸。
 
-![萌兽归园队](build-templates/wechatgame/brand-title.png)
+<p><img src="assets/resources/world-v42/ui/portrait-rabbit.png" alt="小兔米粒" width="86"> <img src="assets/resources/world-v42/ui/portrait-monkey.png" alt="猴子栗子" width="86"> <img src="assets/resources/world-v42/ui/portrait-penguin.png" alt="企鹅豆包" width="86"></p>
+
+## 看一关 · 企鹅的冷藏车
+
+这是游戏里的第 3 关。在这一页就能猜第一步，点开选项看结果。
+
+**队首是兔子，接着是企鹅，最后是猴子。** 兔子坐哪辆车都行，企鹅必须坐冷藏车，猴子一只就要占两个座位。站里只有一个停靠位。你先叫哪辆车？
+
+<details>
+<summary>A · 叫一座普通车</summary>
+
+兔子上车，刚好坐满，车开走了。现在叫 B 接企鹅，再叫 C 接猴子，三只动物都能入园。
+
+</details>
+
+<details>
+<summary>B · 叫一座冷藏车</summary>
+
+兔子排在最前面，先上了冷藏车。车一满就开走了。轮到企鹅时，两辆普通车都有空座，可哪辆都没有冷藏设施。
+
+</details>
+
+<details>
+<summary>C · 叫两座普通车</summary>
+
+兔子上车后还空着一座，车留在唯一的停靠位。下一只企鹅需要冷藏设施，上不了这辆车，冷藏车也进不来。
+
+</details>
+
+**还有别的出车难题吗？** 这里可以[看前五关的车站布局](levels/P0-06-layout.png)，也可以[在电脑上打开游戏](#在电脑上玩)。完整工程里有 500 个运输关卡和一座可以走进去的 3D 园区。
+
+## 关注归园队
+
+想下次回来找米粒、栗子和豆包，可以给仓库点 **Star** 收藏。想收到新版本通知，在仓库右上角选 **Watch → Custom → Releases**。
+
+如果由你来出下一关，你会让哪只动物先上车？欢迎[留下你的关卡点子](https://github.com/Mengshou-Garden/mengshou-guiyuan-dui/issues/new)。写下动物的排队顺序和可用车辆，其他园长也能试着解。
 
 ## 在电脑上玩
 
