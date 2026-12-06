@@ -1,5 +1,7 @@
 # 萌兽归园队
 
+**[微信扫码试玩](#wechat-play)** · [看第 3 关示例](#看一关--企鹅的冷藏车) · [在电脑上运行源码](#在电脑上玩)
+
 <img src="build-templates/wechatgame/brand-title.png" alt="萌兽归园队" width="360">
 
 欢迎来当园长。在车站，你要把排队的动物一只只接回园；回到园区，还得想想它们各自喜欢住在哪儿。小兔米粒在雨棚下等你，猴子栗子喜欢能爬上去的树屋，企鹅豆包要找一处合适的水岸。
@@ -33,6 +35,16 @@
 
 </details>
 
+<a name="wechat-play"></a>
+
+### 微信扫码试玩
+
+用微信「扫一扫」扫描下方的小游戏码，就能打开《萌兽归园队》，亲自给小动物安排第一辆车。
+
+![萌兽归园队微信小游戏码](docs/wechat-minigame-code.jpg)
+
+正在手机上看？可以先[打开并保存小游戏码原图](docs/wechat-minigame-code.jpg?raw=true)，再从微信「扫一扫」的相册中选取。
+
 **还有别的出车难题吗？** 这里可以[看前五关的车站布局](levels/P0-06-layout.png)，也可以[在电脑上打开游戏](#在电脑上玩)。完整工程里有 500 个运输关卡和一座可以走进去的 3D 园区。
 
 ## 关注归园队
@@ -49,13 +61,13 @@
 
 ## 从一关开始读
 
-- 想改规则，可以从 `assets/scripts/gameplay/core/rules.ts` 看车辆怎样装载、哪些道路受阻，再对照 `tests/core/rules.test.mjs`。
-- 想看第 3 关怎样给企鹅留下冷藏车，可以读 `levels/P0-06.md`。完整关卡与解法在 `levels/campaign-500.json` 和 `levels/solutions-500.json`。
-- 想改园区生活，可以从 `assets/scripts/world/life/` 打开任务、照护和地图逻辑。美术源文件和工具在 `art/` 和 `tools/art/`。
+- 想改规则，可以从[车辆装载和道路规则](assets/scripts/gameplay/core/rules.ts)读起，再对照[规则测试](tests/core/rules.test.mjs)。
+- 想看第 3 关怎样给企鹅留下冷藏车，可以读[前五关设计说明](levels/P0-06.md)。工程里提供了 [500 关的完整数据](levels/campaign-500.json)和[逐关解法](levels/solutions-500.json)。
+- 想改园区生活，可以从[园区任务、照护和地图逻辑](assets/scripts/world/life/)读起。还有[美术源文件](art/)和[美术制作工具](tools/art/)可供参考。
 
 ## 微信小游戏构建
 
-在 Creator 扩展管理器启用「萌兽微信自动分包」。在构建发布面板选择「微信小游戏」，使用仓库内的 `wechat.example.json` 作为构建配置参考。示例使用游客 AppID。用自己的小游戏调试或上传时，把示例复制为 `wechat.local.json`，再填写自己的 AppID。保持竖屏，关闭 MD5 Cache，启动场景选择 Rescue。
+在 Creator 扩展管理器启用[萌兽微信自动分包](extensions/mengshou-wechat-export/README.md)。在构建发布面板选择「微信小游戏」，使用仓库内的[微信构建配置示例](wechat.example.json)。示例使用游客 AppID。用自己的小游戏调试或上传时，把示例复制为 `wechat.local.json`，再填写自己的 AppID。保持竖屏，关闭 MD5 Cache，启动场景选择 Rescue。
 
 构建完成后，把 `build/wechatgame` 作为小游戏导入微信开发者工具。正式广告位默认为空，激励视频和插屏支持本地构建注入；自定义广告默认关闭。需要验证广告时，请配置自己的广告位并在微信客户端测试。
 
@@ -73,4 +85,4 @@ npm run check:levels
 
 ## 许可与署名
 
-项目自有代码与关卡数据使用 [MIT 许可证](LICENSE)。随附的自有美术和音频可随本项目及其修改版复制、修改、运行和再分发；游戏名称与标识用于标明作品来源。第三方组件和音效遵循各自许可，详见[声音来源](docs/AUDIO_CREDITS.md)、[构建工具许可](docs/V5_3_6_BUILD_TOOL_LICENSES.md)及 [WebP 解码器目录](tools/wechat/mobile-texture-runtime)。编辑器和引擎由 Cocos 提供。
+项目自有代码与关卡数据使用 [MIT 许可证](LICENSE)。随附的自有美术和音频可随本项目及其修改版复制、修改、运行和再分发；游戏名称与标识用于标明作品来源。第三方组件和音效遵循各自许可，详见[声音来源](docs/AUDIO_CREDITS.md)、[构建工具许可](docs/V5_3_6_BUILD_TOOL_LICENSES.md)及 [WebP 解码器目录](tools/wechat/mobile-texture-runtime)。编辑器和引擎由 Cocos 提供，仓库保留了 [Cocos 引擎的版权声明](docs/COCOS_ENGINE_LICENSE.md)。
