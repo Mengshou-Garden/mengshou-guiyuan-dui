@@ -1,0 +1,16 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "3f1ca9a5-f7e5-5fe7-9e16-551d7a4e2cce",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "isBundle": true,
+    "bundleName": "uiv61",
+    "priority": 1,
+    "compressionType": {},
+    "isRemoteBundle": {},
+    "bundleConfigID": "default"
+  }
+}

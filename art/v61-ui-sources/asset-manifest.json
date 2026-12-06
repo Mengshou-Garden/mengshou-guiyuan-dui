@@ -1,0 +1,1392 @@
+{
+  "version": "6.1",
+  "assets": [
+    {
+      "name": "home-scenery",
+      "path": "assets/ui-v61/home-scenery.jpg",
+      "sourcePath": "art/v61-reference/home/home-scenery.png",
+      "uuid": "8563fa50-cbc2-5366-8e8b-d640fb32a34a",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        768,
+        1664
+      ],
+      "sourceSHA256": "a31dc478ee82d7d365f47dce73c276cc5d4715f5c6e856e334c09934867962a8",
+      "sha256": "36ff6e552b94456c2bffca023cfe7694b6ad82e75c3de1dd3df1f05c503c0216",
+      "bytes": 196822,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "brand-title",
+      "path": "assets/ui-v61/brand-title.png",
+      "sourcePath": "art/v61-ui-sources/brand-title.png",
+      "uuid": "ee49423e-a30c-5b33-bb0f-bd6f3d3d9ac2",
+      "sourceSize": [
+        2048,
+        768
+      ],
+      "size": [
+        1024,
+        384
+      ],
+      "sourceSHA256": "5ac80799cfd996723fc8ddb9bf85d0251d0c804b8e0a4a95bc469aa0b2838aab",
+      "sha256": "ff7fcb008b4d2d24f75f86430a3011ca272ec5e2daf7a74e4a8fca6571861769",
+      "bytes": 408765,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "npc-portraits",
+      "path": "assets/ui-v61/npc-portraits.png",
+      "sourcePath": "art/v61-ui-sources/npc-portraits.png",
+      "uuid": "471776a6-3c17-5b89-ac67-ce351ab64724",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "size": [
+        1152,
+        768
+      ],
+      "sourceSHA256": "5ee3e2b661b2a154601d843f2160b3c27ede838e6ba9a176c219948f40f05e7e",
+      "sha256": "86b3f58d2d6cfeef0e66d220ac597d846f45516af1e81ac6f1419b5a40a100cc",
+      "bytes": 1132835,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "item-icons",
+      "path": "assets/ui-v61/item-icons.png",
+      "sourcePath": "art/v61-ui-sources/item-icons.png",
+      "uuid": "2a5b77b6-85b1-532b-a8ff-2e1ae30041c1",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "size": [
+        1024,
+        768
+      ],
+      "sourceSHA256": "e0981658d63369c997d3c4100c965d2eb2c3fd1621191d49d4b6bc623d0674cf",
+      "sha256": "3283112a7169f6fc987ab268e6fd451060d92d25c4e62d74ece1df68dc52dd1b",
+      "bytes": 1000985,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "building-vignettes",
+      "path": "assets/ui-v61/building-vignettes.png",
+      "sourcePath": "art/v61-ui-sources/building-vignettes.png",
+      "uuid": "ae789958-0812-54a2-b323-815dd5f293ed",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "size": [
+        1152,
+        768
+      ],
+      "sourceSHA256": "b311b5d3dbb94120b54121790df36a1660c7982b745acbde0039acad68c6b8d7",
+      "sha256": "a2cfbc2797b27ec71ea795d32bca830ac111c5ba02656a5f428c6e563da67fe7",
+      "bytes": 1175772,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "ui-surfaces",
+      "path": "assets/ui-v61/ui-surfaces.png",
+      "sourcePath": "art/v61-ui-sources/ui-surfaces.png",
+      "uuid": "cf0badae-4dec-51c8-aea8-cba78a26c6d5",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "size": [
+        768,
+        512
+      ],
+      "sourceSHA256": "3dbb42e6fea61d188571a548e4d4a5790b4eff213ac3b49b02ffb0ed14ec71b7",
+      "sha256": "58f261574836bf486fe496047bc833bce43abf9990f4f81c39d06ec0bc6c18b4",
+      "bytes": 228686,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "loading-scenery",
+      "path": "assets/ui-v61/loading-scenery.jpg",
+      "sourcePath": "art/v61-reference/loading/loading-scenery.png",
+      "uuid": "300d10e6-4e47-5556-aeae-c0f021ea920a",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        768,
+        1664
+      ],
+      "sourceSHA256": "1ef37330b46a9e547d73b59d8c0a23aa653e2d0d3106bc9ee75b9a03e5baa54c",
+      "sha256": "e6d22301798d2fe9a907213e243953ba53772b27c22f6ac7eadd6e48570843f7",
+      "bytes": 251187,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "home-mode-vignettes",
+      "path": "assets/ui-v61/home-mode-vignettes.png",
+      "sourcePath": "art/v61-reference/home/home-mode-vignettes.png",
+      "uuid": "5604dd58-dccc-5869-b397-9d2f77f95577",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "size": [
+        1024,
+        512
+      ],
+      "sourceSHA256": "3b06b8315df30fa26c07ad81b8d05bddd28b9ca1d00f364b818c3f6369ad8985",
+      "sha256": "ce0922c706110b633134c5df63d46cc54ccbfd032a9f16b1a0a11226bd5e73ab",
+      "bytes": 710187,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "pharmacy-scenery",
+      "path": "assets/ui-v61/pharmacy-scenery.jpg",
+      "sourcePath": "art/v61-reference/world/pharmacy-scenery.png",
+      "uuid": "014b92ee-69c9-5d01-b2d8-a6bbe56c1088",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "size": [
+        768,
+        576
+      ],
+      "sourceSHA256": "0e17a3391dc9a994595302d432675a3f972e37972f698a844dafc862120568c4",
+      "sha256": "ca82a9e790319b5ba48d306e482af1d0cc26ff725b6cc5083a0a1a495fb3517a",
+      "bytes": 133790,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "clinic-scenery",
+      "path": "assets/ui-v61/clinic-scenery.jpg",
+      "sourcePath": "art/v61-reference/world/clinic-scenery.png",
+      "uuid": "d3051456-867f-5b5d-bdef-ab08489bb91b",
+      "sourceSize": [
+        1086,
+        1448
+      ],
+      "size": [
+        576,
+        768
+      ],
+      "sourceSHA256": "cc29c99f2de98a9e1d23ccafb81bd02f9a0ace816cb6ede10e75c851756afbe9",
+      "sha256": "fffd52daee11cfadd8f20ae4a32f339ac7aeeb2ae3731112d43fe99380e2fca7",
+      "bytes": 132698,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "reference-controls",
+      "path": "assets/ui-v61/reference-controls.png",
+      "sourcePath": "art/v61-reference/shared/reference-controls.png",
+      "uuid": "1fdf59cc-8b00-5ee7-8350-2d7e0aebfdc0",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "size": [
+        768,
+        512
+      ],
+      "sourceSHA256": "edf986db039c955d9a8814489297b6f740d305ae3e870e7998502439e998f561",
+      "sha256": "f979ed89a33bf43e40d96ef389ed4bacd81cf893718a81716639513affd61b22",
+      "bytes": 212000,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "reference-icons",
+      "path": "assets/ui-v61/reference-icons.png",
+      "sourcePath": "art/v61-reference/shared/reference-icons.png",
+      "uuid": "6ae13e39-c741-527d-9502-f435b3652d7a",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "size": [
+        1152,
+        768
+      ],
+      "sourceSHA256": "730f4a9eb30f34ac42fe30e42109e4bb972f8d020184c5c2e87e67389dbb86d3",
+      "sha256": "09e6e10942046df35c8bd145b3781a7dd0e1fc9fc5ddb43204bdb4335496875e",
+      "bytes": 539052,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "campaign-chapter-scenes",
+      "path": "assets/ui-v61/campaign-chapter-scenes.jpg",
+      "sourcePath": "art/v61-reference/campaign/campaign-chapter-scenes.png",
+      "uuid": "2e040877-0f54-52d5-aa81-9e892a7540d5",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "size": [
+        1152,
+        768
+      ],
+      "sourceSHA256": "ca23f7e87c0c5f3a25bb1013531e042bc38d09a01ccaebd8236ca28c949612a4",
+      "sha256": "7f37a44581da4519442b9c7d35712dcee00c9e59a4733c21a15c60ffa7aff907",
+      "bytes": 297087,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "campaign-map-scenery",
+      "path": "assets/ui-v61/campaign-map-scenery.jpg",
+      "sourcePath": "art/v61-reference/campaign/campaign-map-scenery.png",
+      "uuid": "16c2aa57-f1f5-595d-8eeb-b25e9f2e7e37",
+      "sourceSize": [
+        898,
+        1751
+      ],
+      "size": [
+        576,
+        1123
+      ],
+      "sourceSHA256": "e8cee92ebff115d72e2cf2d8ffe643e9ece02a115e4429e25dcf1beec086469a",
+      "sha256": "8e865bda3986f188ec598456438c242537c61bdd14f9d621ae21813d17e9d1b8",
+      "bytes": 182714,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "campaign-victory-scenery",
+      "path": "assets/ui-v61/campaign-victory-scenery.jpg",
+      "sourcePath": "art/v61-reference/campaign/campaign-victory-scenery.png",
+      "uuid": "bff80550-d1d0-5fa1-8101-129a1de753a9",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        576,
+        1248
+      ],
+      "sourceSHA256": "3737b70f1357d34eba67cb2bb08fdcb6fb42948dd809c96f2bf6a2e2888e677e",
+      "sha256": "e0b566217daed5c0d68b6487927a28648d3922e45b0641f1d911d431f88eab3e",
+      "bytes": 132617,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "campaign-cosmetic-stage",
+      "path": "assets/ui-v61/campaign-cosmetic-stage.jpg",
+      "sourcePath": "art/v61-reference/campaign/campaign-cosmetic-stage.png",
+      "uuid": "fb0e58a7-84a7-5e30-ab9c-878cc4911fb2",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "size": [
+        768,
+        512
+      ],
+      "sourceSHA256": "1ea5f994627e7053e483b9df94cb348b77efc8e62e427dd5a4e02893e1aa662f",
+      "sha256": "a8cbb7a2ee6b716b6dab113f41e5dd4c78a8323f8f6f0138e0245752b29c3d43",
+      "bytes": 115512,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "bell-choice-vignettes",
+      "path": "assets/ui-v61/bell-choice-vignettes.png",
+      "sourcePath": "art/v61-reference/world/bell-choice-vignettes.png",
+      "uuid": "fb7773d8-b4a8-5d1b-9cc2-ef1a99c8f4e2",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "size": [
+        1024,
+        512
+      ],
+      "sourceSHA256": "f3e969dba6792ad4ce3e4854f7b65b8fac2ba9c8f9bf9bbbae4908680a07c49a",
+      "sha256": "42afa4928dd336f2ce7fdb685cb9d7bbe919702788dbcf81621534dd005e9920",
+      "bytes": 501021,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "visitor-scenery",
+      "path": "assets/ui-v61/visitor-scenery.jpg",
+      "sourcePath": "art/v61-reference/world/visitor-scenery.png",
+      "uuid": "3e0dc03e-f334-5e02-9009-3771e80d2b32",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "size": [
+        768,
+        512
+      ],
+      "sourceSHA256": "9584a0e18cd534f124996c70f9ac321a307ee315b727ce134731417ee33a1732",
+      "sha256": "2ac8d8cb3d92fba5a990a4d5cc61ea41eb07c741589c1ddc850bcac061f1ce43",
+      "bytes": 142561,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "campaign-station-scenery",
+      "path": "assets/ui-v61/campaign-station-scenery.jpg",
+      "sourcePath": "art/v61-reference/campaign/campaign-station-scenery.png",
+      "uuid": "e97fc6fe-2a82-5dce-bf67-cb69ffbb80dc",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        576,
+        1248
+      ],
+      "sourceSHA256": "d004cb1555a12911189c882b6622a543a5ab1c88f83c26347688316e49fd367c",
+      "sha256": "0d32b23ff2af204c80b390df3509e65b9ef7aad74659f223f252c60aba029d93",
+      "bytes": 152926,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "save-status-icons",
+      "path": "assets/ui-v61/save-status-icons.png",
+      "sourcePath": "art/v61-reference/shared/save-status-icons.png",
+      "uuid": "6318ee57-c2d8-522c-a76c-3b972f16662a",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "size": [
+        1024,
+        512
+      ],
+      "sourceSHA256": "7109602647ca0f0a798c03cefca7abdcf1aa81947ca801110fa35c0d69895294",
+      "sha256": "1bb02a67d75dceef586cf8ba8d8edb05874ad2c0d0cd0602288b645f6994f6be",
+      "bytes": 298858,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "settings-scenery",
+      "path": "assets/ui-v61/settings-scenery.jpg",
+      "sourcePath": "art/v61-reference/home/settings-scenery.png",
+      "uuid": "4fce0db9-2b46-54f4-9174-bc132dc1f1de",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        768,
+        1664
+      ],
+      "sourceSHA256": "f60dc17b74beed7d4a250a5071bc820854e7a9f217f30477e227fae17197a6da",
+      "sha256": "8b643f4b1ad42c3fe555912424a95a67d2c0d426abb78bec44b8d6fd93a1f383",
+      "bytes": 108826,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "care-scenery",
+      "path": "assets/ui-v61/care-scenery.jpg",
+      "sourcePath": "art/v61-reference/world/care-scenery.png",
+      "uuid": "d5d90903-4d0b-5e7b-b9e5-4fa795b86a73",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "size": [
+        768,
+        576
+      ],
+      "sourceSHA256": "d602801be78f1b5afb6421b069cc847c921fe59b3286635cde585a2c53f29b9d",
+      "sha256": "797ec6031959cb8f78096ed2b6fa5a2b4fbaadda84cade862fd0caea1a6db223",
+      "bytes": 104085,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "bell-story-scenery",
+      "path": "assets/ui-v61/bell-story-scenery.jpg",
+      "sourcePath": "art/v61-reference/world/bell-story-scenery.png",
+      "uuid": "78b596e8-c70f-5447-ac75-fe26df5f4da1",
+      "sourceSize": [
+        1448,
+        1086
+      ],
+      "size": [
+        768,
+        576
+      ],
+      "sourceSHA256": "ceca3ef3b376cad4989ba37fc6a853e94375793f149f61d7422834acfecfb1ec",
+      "sha256": "7644520b2507f3c45805ca8c16077d4aa1b700db708f0d74ca99f8e512f084f4",
+      "bytes": 115463,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "campaign-garage",
+      "path": "assets/ui-v61/campaign-garage.png",
+      "sourcePath": "art/v61-reference/campaign/campaign-garage.png",
+      "uuid": "8e79fc67-c1e9-50c2-9003-734f42998caf",
+      "sourceSize": [
+        1122,
+        1402
+      ],
+      "size": [
+        224,
+        280
+      ],
+      "sourceSHA256": "2d965bd5407a8ebc463c991d5b0e8f3e248ee2c4933f93141f9a48f25ae213aa",
+      "sha256": "ef5cc08599de19df6b6218d89ab55b08b75735ebb431288dc6613b0326e90a97",
+      "bytes": 87986,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "park-map-scenery",
+      "path": "assets/ui-v61/park-map-scenery.jpg",
+      "sourcePath": "art/v61-reference/world/park-map-scenery.png",
+      "uuid": "3a4df5d9-cf38-50cb-b09d-54ae287c78fe",
+      "sourceSize": [
+        1086,
+        1448
+      ],
+      "size": [
+        576,
+        768
+      ],
+      "sourceSHA256": "f5b3f628e4bf8f030f895a99523fb386ecc139ea6602aa6a3da7b9c816822b47",
+      "sha256": "a258b2b2be57c3331615b77f00aab5c40d5d9bd6936e65f7c30774162608ff98",
+      "bytes": 170836,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "reference-pharmacy",
+      "path": "assets/ui-v61/reference-pharmacy.png",
+      "sourcePath": "art/v61-reference/r6-upload/reference-pharmacy.png",
+      "uuid": "b4a7b675-cacc-5cb7-99e5-876e719f2b9f",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "23c36ed0af7438814a1c3873f10f864eb4966ae709db7baa3f2410cdc20a4d31",
+      "sha256": "23c36ed0af7438814a1c3873f10f864eb4966ae709db7baa3f2410cdc20a4d31",
+      "bytes": 2085415,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-harvest",
+      "path": "assets/ui-v61/reference-harvest.png",
+      "sourcePath": "art/v61-reference/r6-upload/reference-harvest.png",
+      "uuid": "62978eeb-287d-50ee-8c52-8b16cdfadaba",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "5faf1081d6d6fbf9ae2faf1c7c4359bcaa291747a7d5908150e12cfc3b3c3d11",
+      "sha256": "5faf1081d6d6fbf9ae2faf1c7c4359bcaa291747a7d5908150e12cfc3b3c3d11",
+      "bytes": 2448029,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-chapters",
+      "path": "assets/ui-v61/reference-chapters.png",
+      "sourcePath": "art/v61-reference/r6-upload/reference-chapters.png",
+      "uuid": "37390c8a-358b-572e-8243-3b646615eb61",
+      "sourceSize": [
+        898,
+        1752
+      ],
+      "size": [
+        898,
+        1752
+      ],
+      "sourceSHA256": "0bb67fb5fbccaaa6f082131db22d4fed5737f7aee776bbaf0966598916fa148e",
+      "sha256": "0bb67fb5fbccaaa6f082131db22d4fed5737f7aee776bbaf0966598916fa148e",
+      "bytes": 2216645,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-collection",
+      "path": "assets/ui-v61/reference-collection.png",
+      "sourcePath": "art/v61-reference/approved/reference-collection.png",
+      "uuid": "2bb6fc58-4e67-5e22-af82-f7e2960b29aa",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "fb15532fdaa249978669623b7136235233a5bf35e8a482430d8e1cba530473e9",
+      "sha256": "fb15532fdaa249978669623b7136235233a5bf35e8a482430d8e1cba530473e9",
+      "bytes": 3065162,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-01",
+      "path": "assets/ui-v61/reference-01.png",
+      "sourcePath": "art/v61-reference/approved/reference-01.png",
+      "uuid": "fd530610-352c-5f85-a9fa-0965c8d43584",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "c063aa5ec92ab6f65898a0e44d14122c9bbee262d9c437ede9f5de0b29a10555",
+      "sha256": "c063aa5ec92ab6f65898a0e44d14122c9bbee262d9c437ede9f5de0b29a10555",
+      "bytes": 2417410,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-02",
+      "path": "assets/ui-v61/reference-02.png",
+      "sourcePath": "art/v61-reference/approved/reference-02.png",
+      "uuid": "63fdaf46-4ff4-5c0a-998a-69228c183383",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "f0f80151ae069d7faeca4ae9e007dc5ac104e4ca807e3f60f350ee8e5259f13c",
+      "sha256": "f0f80151ae069d7faeca4ae9e007dc5ac104e4ca807e3f60f350ee8e5259f13c",
+      "bytes": 2311181,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-03",
+      "path": "assets/ui-v61/reference-03.png",
+      "sourcePath": "art/v61-reference/approved/reference-03.png",
+      "uuid": "f0a24198-107a-5af4-8263-72c556c1ccea",
+      "sourceSize": [
+        830,
+        1896
+      ],
+      "size": [
+        830,
+        1896
+      ],
+      "sourceSHA256": "233a5dfed0b40aaf1e30e6ed106aec7904f14f3a76a4e93085966f0a5c848507",
+      "sha256": "233a5dfed0b40aaf1e30e6ed106aec7904f14f3a76a4e93085966f0a5c848507",
+      "bytes": 2524241,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-04",
+      "path": "assets/ui-v61/reference-04.png",
+      "sourcePath": "art/v61-reference/approved/reference-04.png",
+      "uuid": "155f6f01-f9a1-5ef2-8af9-1b3fec47ee3c",
+      "sourceSize": [
+        830,
+        1894
+      ],
+      "size": [
+        830,
+        1894
+      ],
+      "sourceSHA256": "4566610718d36dc164a2b651d872d28af8cfcdb678c00034196d6ce5c43a7436",
+      "sha256": "4566610718d36dc164a2b651d872d28af8cfcdb678c00034196d6ce5c43a7436",
+      "bytes": 2471173,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-05",
+      "path": "assets/ui-v61/reference-05.png",
+      "sourcePath": "art/v61-reference/approved/reference-05.png",
+      "uuid": "efe0fadf-9542-5b80-8149-5685abf01f3f",
+      "sourceSize": [
+        830,
+        1894
+      ],
+      "size": [
+        830,
+        1894
+      ],
+      "sourceSHA256": "543b1ae2ef30e29aef9d0085b17aa3299f1c8eb9b276fd47e9aa5ca5284d995b",
+      "sha256": "543b1ae2ef30e29aef9d0085b17aa3299f1c8eb9b276fd47e9aa5ca5284d995b",
+      "bytes": 2491704,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-06",
+      "path": "assets/ui-v61/reference-06.png",
+      "sourcePath": "art/v61-reference/approved/reference-06.png",
+      "uuid": "b49cc6e4-935f-5a87-baa2-fcf9991b0ef3",
+      "sourceSize": [
+        830,
+        1895
+      ],
+      "size": [
+        830,
+        1895
+      ],
+      "sourceSHA256": "7806827f99e6a501ee9b4440b135a245bc1283fab230886638bc2b80a6b72888",
+      "sha256": "7806827f99e6a501ee9b4440b135a245bc1283fab230886638bc2b80a6b72888",
+      "bytes": 1853453,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-07",
+      "path": "assets/ui-v61/reference-07.png",
+      "sourcePath": "art/v61-reference/approved/reference-07.png",
+      "uuid": "eab5488d-9ce1-5ca3-bd6e-2feca72842bc",
+      "sourceSize": [
+        830,
+        1895
+      ],
+      "size": [
+        830,
+        1895
+      ],
+      "sourceSHA256": "5e04f80e14a32592315ed6ca4c3e475dab7d40d9d96508e10e87fba40f17a7ac",
+      "sha256": "5e04f80e14a32592315ed6ca4c3e475dab7d40d9d96508e10e87fba40f17a7ac",
+      "bytes": 2193192,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-08",
+      "path": "assets/ui-v61/reference-08.png",
+      "sourcePath": "art/v61-reference/approved/reference-08.png",
+      "uuid": "fb2716d6-4523-5cba-8e96-c53c850089d8",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "206a5ab1f95a4073cd9855ee1f086d61c56bc0a9ad9142237f399fecfc77211f",
+      "sha256": "206a5ab1f95a4073cd9855ee1f086d61c56bc0a9ad9142237f399fecfc77211f",
+      "bytes": 2101108,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-09",
+      "path": "assets/ui-v61/reference-09.png",
+      "sourcePath": "art/v61-reference/approved/reference-09.png",
+      "uuid": "27b05bb8-8b20-558c-bdee-b68b168385bd",
+      "sourceSize": [
+        899,
+        1750
+      ],
+      "size": [
+        899,
+        1750
+      ],
+      "sourceSHA256": "bee2f836c1c83609a7d6bbb1561088f83c3e2743a2a160bb5969f5b3e922999b",
+      "sha256": "bee2f836c1c83609a7d6bbb1561088f83c3e2743a2a160bb5969f5b3e922999b",
+      "bytes": 2012765,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-11",
+      "path": "assets/ui-v61/reference-11.png",
+      "sourcePath": "art/v61-reference/approved/reference-11.png",
+      "uuid": "2ba925e9-7e8b-5396-9eb4-cfa1fa6241b8",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "3850be0a2ff6de8ad3880daaba246ae3bd726678f879bdc256227a00a6cf2aa9",
+      "sha256": "3850be0a2ff6de8ad3880daaba246ae3bd726678f879bdc256227a00a6cf2aa9",
+      "bytes": 2019201,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-12",
+      "path": "assets/ui-v61/reference-12.png",
+      "sourcePath": "art/v61-reference/approved/reference-12.png",
+      "uuid": "35a00740-ead7-5c88-b8ef-0da2e3f5bc0b",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "4574f5f2ab0f9c5d1d0d9b51e58d4c64d894b90073a9456bce5d0b06c74b26f4",
+      "sha256": "4574f5f2ab0f9c5d1d0d9b51e58d4c64d894b90073a9456bce5d0b06c74b26f4",
+      "bytes": 2069747,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-13",
+      "path": "assets/ui-v61/reference-13.png",
+      "sourcePath": "art/v61-reference/approved/reference-13.png",
+      "uuid": "0adafdfe-2cd9-5131-b664-5921cd513266",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "a3b203a8a48b7bbf190004b7e8f274734875b733ea5b23109c856e27382582c6",
+      "sha256": "a3b203a8a48b7bbf190004b7e8f274734875b733ea5b23109c856e27382582c6",
+      "bytes": 2449571,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-15",
+      "path": "assets/ui-v61/reference-15.png",
+      "sourcePath": "art/v61-reference/approved/reference-15.png",
+      "uuid": "7c87365a-2c6a-5195-b93d-98103ea43a0a",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "932c60a85eac207a65ab051b4e63465bf3cd10a6121a4e4206c3ce6f5d6a8655",
+      "sha256": "932c60a85eac207a65ab051b4e63465bf3cd10a6121a4e4206c3ce6f5d6a8655",
+      "bytes": 2232859,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-16",
+      "path": "assets/ui-v61/reference-16.png",
+      "sourcePath": "art/v61-reference/approved/reference-16.png",
+      "uuid": "0908c6c6-d736-5928-94a8-deade2dcbc67",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "5a0f45bf698f0b8818765250d30d0317221de676da1bd6955e7ab4bd08fb6150",
+      "sha256": "5a0f45bf698f0b8818765250d30d0317221de676da1bd6955e7ab4bd08fb6150",
+      "bytes": 2411789,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-18",
+      "path": "assets/ui-v61/reference-18.png",
+      "sourcePath": "art/v61-reference/approved/reference-18.png",
+      "uuid": "4ddefa9c-f421-5942-85f0-659e586da72b",
+      "sourceSize": [
+        898,
+        1751
+      ],
+      "size": [
+        898,
+        1751
+      ],
+      "sourceSHA256": "dca577f30be40b2a881849bcffe4dd6687f0818e23a63cd53dafd2bf3ce6db1b",
+      "sha256": "dca577f30be40b2a881849bcffe4dd6687f0818e23a63cd53dafd2bf3ce6db1b",
+      "bytes": 2593671,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-19",
+      "path": "assets/ui-v61/reference-19.png",
+      "sourcePath": "art/v61-reference/approved/reference-19.png",
+      "uuid": "0f20c4b7-ecf6-58eb-96d5-f9bef0e3ac5a",
+      "sourceSize": [
+        863,
+        1822
+      ],
+      "size": [
+        863,
+        1822
+      ],
+      "sourceSHA256": "c7ec2ed46c8b4b8c9e1c8fa62fe2a7f6487c4150b9897f3d79bfb83d93d07500",
+      "sha256": "c7ec2ed46c8b4b8c9e1c8fa62fe2a7f6487c4150b9897f3d79bfb83d93d07500",
+      "bytes": 2479177,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-20",
+      "path": "assets/ui-v61/reference-20.png",
+      "sourcePath": "art/v61-reference/approved/reference-20.png",
+      "uuid": "2ae00162-9d74-50b3-823a-f698cbb9f02a",
+      "sourceSize": [
+        863,
+        1822
+      ],
+      "size": [
+        863,
+        1822
+      ],
+      "sourceSHA256": "54c3f9068b9b2e1794ae227543b130f9ef134a904067b39d04413cbe9f3c46ee",
+      "sha256": "54c3f9068b9b2e1794ae227543b130f9ef134a904067b39d04413cbe9f3c46ee",
+      "bytes": 2040617,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-21",
+      "path": "assets/ui-v61/reference-21.png",
+      "sourcePath": "art/v61-reference/approved/reference-21.png",
+      "uuid": "567304cd-4e41-5f2d-b17d-6378509596d8",
+      "sourceSize": [
+        862,
+        1824
+      ],
+      "size": [
+        862,
+        1824
+      ],
+      "sourceSHA256": "3c454a1ef4687797bfdd864bef25819aeabae497058514c5b5dd83892a22f333",
+      "sha256": "3c454a1ef4687797bfdd864bef25819aeabae497058514c5b5dd83892a22f333",
+      "bytes": 2214728,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-22",
+      "path": "assets/ui-v61/reference-22.png",
+      "sourcePath": "art/v61-reference/approved/reference-22.png",
+      "uuid": "020cc059-9a30-5eb4-b5f7-e5e6c02490fc",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "3f89c9e239ba72707e113510879ee7ee60a84dfa178645ab681956364c3a89f7",
+      "sha256": "3f89c9e239ba72707e113510879ee7ee60a84dfa178645ab681956364c3a89f7",
+      "bytes": 2278490,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-23",
+      "path": "assets/ui-v61/reference-23.png",
+      "sourcePath": "art/v61-reference/approved/reference-23.png",
+      "uuid": "c8b6ce60-672a-5bc2-a081-1e7afc63f634",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "fae72749ed39f4bb5792e6ddfb8bac891e79fcb002671753370d17d30c379271",
+      "sha256": "fae72749ed39f4bb5792e6ddfb8bac891e79fcb002671753370d17d30c379271",
+      "bytes": 1873897,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-25",
+      "path": "assets/ui-v61/reference-25.png",
+      "sourcePath": "art/v61-reference/approved/reference-25.png",
+      "uuid": "42e91e9a-5e6b-59d5-b84c-a61100885c2b",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "4e02870c36f9cca5bf406359ad371dcac18b21e7233cd3e09def55b4fffdece8",
+      "sha256": "4e02870c36f9cca5bf406359ad371dcac18b21e7233cd3e09def55b4fffdece8",
+      "bytes": 2440618,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-26",
+      "path": "assets/ui-v61/reference-26.png",
+      "sourcePath": "art/v61-reference/approved/reference-26.png",
+      "uuid": "e6f7b205-8986-5dd0-8541-fe06328d455b",
+      "sourceSize": [
+        899,
+        1750
+      ],
+      "size": [
+        899,
+        1750
+      ],
+      "sourceSHA256": "79aea1fcd8cfdcd8adebcd5a1442f3e060ecf0e4ece9c59c020c548ab64b010c",
+      "sha256": "79aea1fcd8cfdcd8adebcd5a1442f3e060ecf0e4ece9c59c020c548ab64b010c",
+      "bytes": 2204855,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-27",
+      "path": "assets/ui-v61/reference-27.png",
+      "sourcePath": "art/v61-reference/approved/reference-27.png",
+      "uuid": "23db42e1-8437-57ff-aa7d-c3652761f67a",
+      "sourceSize": [
+        853,
+        1844
+      ],
+      "size": [
+        853,
+        1844
+      ],
+      "sourceSHA256": "1dd0b1a2f4463e99cea614d4214ae1e4d2e50d15b3dd0ccf8b3061c287ac0c38",
+      "sha256": "1dd0b1a2f4463e99cea614d4214ae1e4d2e50d15b3dd0ccf8b3061c287ac0c38",
+      "bytes": 2317824,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-28",
+      "path": "assets/ui-v61/reference-28.png",
+      "sourcePath": "art/v61-reference/approved/reference-28.png",
+      "uuid": "0dadbf76-06ae-5ba2-95e0-c85d8a77574f",
+      "sourceSize": [
+        830,
+        1894
+      ],
+      "size": [
+        830,
+        1894
+      ],
+      "sourceSHA256": "538deaa3721c565571753ba01f3e4d043f211087184efd4b3f87388b1cf95311",
+      "sha256": "538deaa3721c565571753ba01f3e4d043f211087184efd4b3f87388b1cf95311",
+      "bytes": 1906473,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-29",
+      "path": "assets/ui-v61/reference-29.png",
+      "sourcePath": "art/v61-reference/approved/reference-29.png",
+      "uuid": "2e70b588-d6cd-5b7a-b002-b3c0d3471a28",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "55dd50549e4715a0446b4ab2eea5bec862dbfc41cac8f86acfd96c77743959f5",
+      "sha256": "55dd50549e4715a0446b4ab2eea5bec862dbfc41cac8f86acfd96c77743959f5",
+      "bytes": 2200647,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-30",
+      "path": "assets/ui-v61/reference-30.png",
+      "sourcePath": "art/v61-reference/approved/reference-30.png",
+      "uuid": "31c2c60a-13e2-5584-8ba8-3d2a0a1851b5",
+      "sourceSize": [
+        864,
+        1821
+      ],
+      "size": [
+        864,
+        1821
+      ],
+      "sourceSHA256": "6642c62f4c3e853f81382a35c5bef9c669da0194a6331fa78fcfee610fec5609",
+      "sha256": "6642c62f4c3e853f81382a35c5bef9c669da0194a6331fa78fcfee610fec5609",
+      "bytes": 1732982,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-31",
+      "path": "assets/ui-v61/reference-31.png",
+      "sourcePath": "art/v61-reference/approved/reference-31.png",
+      "uuid": "fff29e86-79ff-5085-9c8a-bca36189ad92",
+      "sourceSize": [
+        863,
+        1823
+      ],
+      "size": [
+        863,
+        1823
+      ],
+      "sourceSHA256": "6fb63ea338954c6f4a829fb11c84204b253931443fae288745bdc548c2a61e25",
+      "sha256": "6fb63ea338954c6f4a829fb11c84204b253931443fae288745bdc548c2a61e25",
+      "bytes": 2332975,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-32",
+      "path": "assets/ui-v61/reference-32.png",
+      "sourcePath": "art/v61-reference/approved/reference-32.png",
+      "uuid": "1e5c69ab-61ab-5b4b-ac73-7dfb68ac04a0",
+      "sourceSize": [
+        830,
+        1894
+      ],
+      "size": [
+        830,
+        1894
+      ],
+      "sourceSHA256": "3aec57a2543904433f870514ab3ca37575e04d205aa7c33337954885feaa151f",
+      "sha256": "3aec57a2543904433f870514ab3ca37575e04d205aa7c33337954885feaa151f",
+      "bytes": 2496826,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-33",
+      "path": "assets/ui-v61/reference-33.png",
+      "sourcePath": "art/v61-reference/approved/reference-33.png",
+      "uuid": "a5117fc4-f8a8-5bec-ae74-8d0deb6a53a8",
+      "sourceSize": [
+        830,
+        1894
+      ],
+      "size": [
+        830,
+        1894
+      ],
+      "sourceSHA256": "9aab3171ee894a0764fa6a7c801e1b7f3193178b12f9f0713de3f86daa91d92b",
+      "sha256": "9aab3171ee894a0764fa6a7c801e1b7f3193178b12f9f0713de3f86daa91d92b",
+      "bytes": 2464472,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-34",
+      "path": "assets/ui-v61/reference-34.png",
+      "sourcePath": "art/v61-reference/approved/reference-34.png",
+      "uuid": "c53794c5-cb19-5bc9-88ca-b57892f4434a",
+      "sourceSize": [
+        852,
+        1847
+      ],
+      "size": [
+        852,
+        1847
+      ],
+      "sourceSHA256": "9717d8f90aa62a45545c9c0e801781f8695ec22a87ced049386252596cb49c4f",
+      "sha256": "9717d8f90aa62a45545c9c0e801781f8695ec22a87ced049386252596cb49c4f",
+      "bytes": 2243526,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-35",
+      "path": "assets/ui-v61/reference-35.png",
+      "sourcePath": "art/v61-reference/approved/reference-35.png",
+      "uuid": "6c71bf6c-d456-5dc8-b2bc-203490f61b1e",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "bcc4ad5b12b124db7094edbd4f82c50f24a9be0ab63893ea5a0cde2839e8c5a2",
+      "sha256": "bcc4ad5b12b124db7094edbd4f82c50f24a9be0ab63893ea5a0cde2839e8c5a2",
+      "bytes": 2268851,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-36",
+      "path": "assets/ui-v61/reference-36.png",
+      "sourcePath": "art/v61-reference/approved/reference-36.png",
+      "uuid": "a3957e4d-5228-5016-bc11-1a4be7a9c7f8",
+      "sourceSize": [
+        830,
+        1896
+      ],
+      "size": [
+        830,
+        1896
+      ],
+      "sourceSHA256": "babeca7b15e4562e4804abb65bd95e10658cf153950317d4cacc239bab004a41",
+      "sha256": "babeca7b15e4562e4804abb65bd95e10658cf153950317d4cacc239bab004a41",
+      "bytes": 2004016,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-37",
+      "path": "assets/ui-v61/reference-37.png",
+      "sourcePath": "art/v61-reference/approved/reference-37.png",
+      "uuid": "8b659a87-6c16-5b7c-ad93-1bbb58595174",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "0699a0d97bdea0f2da14a47e84740c9094dcf993cf01ef17dcf8e165a1c7a597",
+      "sha256": "0699a0d97bdea0f2da14a47e84740c9094dcf993cf01ef17dcf8e165a1c7a597",
+      "bytes": 2455126,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-38",
+      "path": "assets/ui-v61/reference-38.png",
+      "sourcePath": "art/v61-reference/approved/reference-38.png",
+      "uuid": "22551708-8c4b-5445-a1ca-e8485207d1a9",
+      "sourceSize": [
+        934,
+        1684
+      ],
+      "size": [
+        934,
+        1684
+      ],
+      "sourceSHA256": "f2eacdc14f5eb196f1b8daf37071d91aa2c9375dddae6cbc834605f558678e48",
+      "sha256": "f2eacdc14f5eb196f1b8daf37071d91aa2c9375dddae6cbc834605f558678e48",
+      "bytes": 2462823,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "cosmetic-illustrations",
+      "path": "assets/ui-v61/cosmetic-illustrations.png",
+      "sourcePath": "art/v61-reference/cosmetics/cosmetic-illustrations.png",
+      "uuid": "cb135d09-ff5d-56dc-9ee6-59d0b448884e",
+      "sourceSize": [
+        2048,
+        864
+      ],
+      "size": [
+        2048,
+        864
+      ],
+      "sourceSHA256": "c7b96ecb30107b99173acdc35df1258b8043c6952a7dfb4b832ca7b6ec6dff94",
+      "sha256": "c7b96ecb30107b99173acdc35df1258b8043c6952a7dfb4b832ca7b6ec6dff94",
+      "bytes": 948157,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "bell-porch-unselected",
+      "path": "assets/ui-v61/bell-porch-unselected.png",
+      "sourcePath": "art/v61-reference/world/bell-porch-unselected.png",
+      "uuid": "3ee8963a-5498-5b06-92a4-502b1b9af43c",
+      "sourceSize": [
+        1489,
+        1056
+      ],
+      "size": [
+        354,
+        251
+      ],
+      "sourceSHA256": "ffffb98ebaf8d099a29d10a05ef378f08999299aa186c073e2c351a16be49e54",
+      "sha256": "4e5e8ed7d39770ed75e6ad88d803f01dfbad0dd567689fc821f569bcc3681f7e",
+      "bytes": 132075,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "campaign-brand-cutout",
+      "path": "assets/ui-v61/campaign-brand-cutout.png",
+      "sourcePath": "art/v61-reference/campaign/campaign-brand-cutout.png",
+      "uuid": "a0e5aa22-2846-557a-b4ce-a75d2404e970",
+      "sourceSize": [
+        2126,
+        740
+      ],
+      "size": [
+        662,
+        230
+      ],
+      "sourceSHA256": "98625609f09a41a534ede56ba274cfeb31f49f70fbe262c0024d0d715176dc82",
+      "sha256": "6fe9e7626e73b84a680760ad0e559ea8f56250d2c28d422a20e24c5cddf20192",
+      "bytes": 198979,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "hint-crown-cutout",
+      "path": "assets/ui-v61/hint-crown-cutout.png",
+      "sourcePath": "art/v61-reference/campaign/hint-crown-cutout.png",
+      "uuid": "36f46da7-03cc-510a-aaa1-ded7061fae86",
+      "sourceSize": [
+        2204,
+        713
+      ],
+      "size": [
+        612,
+        192
+      ],
+      "sourceSHA256": "f2f5b157f25105151e2eec10cf39365af77c7d765bde56fba49a9ea2b0ee92de",
+      "sha256": "e382ceb8f5007dfd6440b9654ea9c50b66bbff477a58777b3881de1d210bb291",
+      "bytes": 130222,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "campaign-reference-scenery",
+      "path": "assets/ui-v61/campaign-reference-scenery.jpg",
+      "sourcePath": "art/v61-reference/r5/campaign/campaign-reference-scenery.png",
+      "uuid": "74d67a0e-c2df-575c-a97e-aa8af1a38534",
+      "sourceSize": [
+        863,
+        1822
+      ],
+      "size": [
+        863,
+        1822
+      ],
+      "sourceSHA256": "757f4bc8be0320647a226fc3ff9c5a4eb1fddb6f0b74e4b3d7b888a8a57dd8ad",
+      "sha256": "9e7072da130beec13fb2c9c8d42bff2a4184f0d20a535bcd6cf39d69f1846f27",
+      "bytes": 352615,
+      "encoding": "JPEG Q84 4:2:0"
+    },
+    {
+      "name": "campaign-reference-actors",
+      "path": "assets/ui-v61/campaign-reference-actors.png",
+      "sourcePath": "art/v61-reference/r5/campaign/campaign-reference-actors.png",
+      "uuid": "e9b86593-19d0-5ca4-a713-a65de14b58e9",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "size": [
+        1774,
+        887
+      ],
+      "sourceSHA256": "aa31d8b77cffeab92d9703a009440ad2115bd9bfb98d5b7ee5d5eb1297977170",
+      "sha256": "aa31d8b77cffeab92d9703a009440ad2115bd9bfb98d5b7ee5d5eb1297977170",
+      "bytes": 1259026,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "reference-r5-dialogue-zhou",
+      "path": "assets/ui-v61/reference-r5-dialogue-zhou.png",
+      "sourcePath": "art/v61-reference/r5/life/dialogue-zhou.png",
+      "uuid": "0d39eecf-48ea-5c9c-ad32-635e27e53079",
+      "sourceSize": [
+        830,
+        1894
+      ],
+      "size": [
+        830,
+        1894
+      ],
+      "sourceSHA256": "264bc29b72cd01a82bf3b4aacdb3630b274f1527e93782af7e4e3faa7566f3ac",
+      "sha256": "264bc29b72cd01a82bf3b4aacdb3630b274f1527e93782af7e4e3faa7566f3ac",
+      "bytes": 2210210,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-r5-inventory-empty",
+      "path": "assets/ui-v61/reference-r5-inventory-empty.png",
+      "sourcePath": "art/v61-reference/r5/life/inventory-empty.png",
+      "uuid": "e391b199-8226-5867-88eb-c2f0889ecd42",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "d4d1d1dc67fca632dc77355e5313acb07f7e9bb182dae83fc0e00c770d380051",
+      "sha256": "d4d1d1dc67fca632dc77355e5313acb07f7e9bb182dae83fc0e00c770d380051",
+      "bytes": 1987114,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-r5-diary-empty",
+      "path": "assets/ui-v61/reference-r5-diary-empty.png",
+      "sourcePath": "art/v61-reference/r5/life/diary-empty.png",
+      "uuid": "8bb0ad24-fbb7-52fa-8cae-e9a1ae6175b9",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "fec737319ae1b5a108eb5b11afbc678c95784e2a8ca0cf580d5383673ccf2b11",
+      "sha256": "fec737319ae1b5a108eb5b11afbc678c95784e2a8ca0cf580d5383673ccf2b11",
+      "bytes": 2204757,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "reference-r5-journal-history",
+      "path": "assets/ui-v61/reference-r5-journal-history.png",
+      "sourcePath": "art/v61-reference/r5/life/journal-history.png",
+      "uuid": "0d22d2f3-65ec-58f4-91fd-659071b77051",
+      "sourceSize": [
+        852,
+        1846
+      ],
+      "size": [
+        852,
+        1846
+      ],
+      "sourceSHA256": "b5802abfe457da5b3af6cc59d51eb04c801ecaa831c7291ab211497b035a4723",
+      "sha256": "b5802abfe457da5b3af6cc59d51eb04c801ecaa831c7291ab211497b035a4723",
+      "bytes": 2167943,
+      "encoding": "Original reference PNG, byte-identical source"
+    },
+    {
+      "name": "r6-queue-rabbit",
+      "path": "assets/ui-v61/r6-queue-rabbit.png",
+      "sourcePath": "art/v61-reference/r6/campaign/r6-queue-rabbit.png",
+      "uuid": "61d0ca6a-5fca-598f-b154-ad04a6c10878",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "sourceSHA256": "1fbb8b6e0cb7288837542b4d0c679355035c501ee37b32b06bd3e96b365092ab",
+      "sha256": "cb896e8cf91f93e14f7aef4033d1ed61f78472b38c10955894e973e5967c6cbc",
+      "bytes": 934323,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "r6-queue-penguin",
+      "path": "assets/ui-v61/r6-queue-penguin.png",
+      "sourcePath": "art/v61-reference/r6/campaign/r6-queue-penguin.png",
+      "uuid": "c29bac45-f5eb-5596-a638-07a024f74627",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "sourceSHA256": "ccd8d2c884dd961f5582819cc3bdc1207c173f63154b6c927ae1122aaa143c3b",
+      "sha256": "4216446c43ac8fb637ffd06a6a4ebf6ad0fa41c1ac5cf8614acd0438a09762ac",
+      "bytes": 791940,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "r6-queue-monkey",
+      "path": "assets/ui-v61/r6-queue-monkey.png",
+      "sourcePath": "art/v61-reference/r6/campaign/r6-queue-monkey.png",
+      "uuid": "6a8767a5-26c7-536d-b055-78df0f7ca6ae",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "sourceSHA256": "df9fbf47f5e52cd964ec2cb3fa3a79f8312293e2816fcbd2aa2d7073fd55ca5b",
+      "sha256": "ee5d95d685626d96524f7a84652473782b14ab5ac4d04e8311209ab665f3162c",
+      "bytes": 981831,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    },
+    {
+      "name": "r6-queue-paper",
+      "path": "assets/ui-v61/r6-queue-paper.png",
+      "sourcePath": "art/v61-reference/r6/campaign/r6-queue-paper.png",
+      "uuid": "22397eee-a8b6-5745-9a60-c51072695cb8",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "size": [
+        2172,
+        724
+      ],
+      "sourceSHA256": "2075757455cc8e116b82255b525f63a4695bd4a6a7f9459317197122fe9dc799",
+      "sha256": "a0f3f40f4db34da9ff61209755ebcd913e17337b1fc00eeb2215f45015b3bc81",
+      "bytes": 903467,
+      "encoding": "PNG RGBA8 lossless, continuous alpha; no palette quantization"
+    }
+  ],
+  "totalBytes": 110123169
+}

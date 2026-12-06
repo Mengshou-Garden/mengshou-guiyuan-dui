@@ -1,0 +1,17 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "981268fa-df8a-5aa0-a769-9bf4b80002ce",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {},
+  "userData": {
+    "type": "raw",
+    "hasAlpha": true,
+    "redirect": "",
+    "fixAlphaTransparencyArtifacts": false
+  }
+}

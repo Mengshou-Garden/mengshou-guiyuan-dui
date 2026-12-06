@@ -1,0 +1,17 @@
+{
+  "name": "mengshou-guiyuan-dui",
+  "uuid": "fb740b79-61c2-4a80-91c2-fc8f1d857b93",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --import ./tools/test-ts-resolver.mjs --test \"tests/core/*.test.mjs\" \"tests/world-v4/*.test.mjs\"",
+    "check:levels": "node --experimental-strip-types tools/solver/solve.mjs --data"
+  },
+  "devDependencies": {
+    "@babel/core": "7.28.5",
+    "@babel/preset-env": "7.28.5",
+    "terser": "5.44.1",
+    "typescript": "5.8.3"
+  }
+}

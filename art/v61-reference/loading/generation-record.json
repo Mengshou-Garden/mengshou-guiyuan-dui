@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "file": "loading-scenery.png",
+      "reference": "02_品牌加载页.png",
+      "generator": "image_gen.imagegen",
+      "generationOutput": "exec-6e8b82dc-be2f-4321-9353-5d5b34e46a8f.png",
+      "transparent_background": false,
+      "size": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "sha256": "1ef37330b46a9e547d73b59d8c0a23aa653e2d0d3106bc9ee75b9a03e5baa54c",
+      "prompt": "Use case: precise-object-edit / background-extraction. Asset type: clean layered mobile game loading BACKGROUND for 萌兽归园队. Edit the supplied approved 02 loading screen, preserving the existing illustration composition and every scene/character/object: leafy canopy, sunbeams, paw lantern on upper left, distant hills, tiny green bus left, garden gate middle, warm cottage right, smiling rabbit, monkey and penguin riding together in the SAME wooden wheeled cart with luggage at the SAME middle-lower positions. Critical edit ONLY: remove the entire Chinese title/logo near the top and inpaint the forest/sky behind it; remove the entire cream loading UI panel, its title, progress bar, paw marker, percentage and all text at the lower portion, replacing that panel area with a clean softly glowing cream-gold negative-space clearing that blends with the side plants and bottom flowers. Keep the cart exactly and fully visible, including all wheels; keep its original scale and position (cart/animals mainly from 36% to 65% of total canvas height); retain original leafy edge framing and bottom flower corners. The bottom 30% must remain visually quiet for native UI to be placed later. NO UI, NO labels, NO logo, NO text, NO numbers, NO buttons, NO progress bar, NO border around the image. Keep the original tall 852:1846 aspect ratio and original color/material/lighting quality. This is a cleaning pass of the approved image, not a new scene or redesign.",
+      "use": "Clean art component behind independent live controls; not an interactive full-page screenshot."
+    }
+  ],
+  "review": "Original generated assets visually inspected. Runtime pixel parity has not been certified."
+}

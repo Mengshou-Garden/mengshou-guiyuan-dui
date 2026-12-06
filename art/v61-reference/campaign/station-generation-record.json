@@ -1,0 +1,7 @@
+{
+  "name": "campaign-station-scenery",
+  "prompt": "Edit the attached approved mobile game UI reference into a clean reusable environment art asset for the game 萌兽归园队. Preserve precisely the warm polished 3D cartoon forest style, camera, wooden paw arch gate in the upper middle, little green-roof cottage at right, stream and rocks at left, stone drive paths, central rounded rectangular empty parking pad, and three EMPTY wooden green-tile-roof garage shelters aligned along the lower middle. REMOVE every animal, every vehicle, every logo, every heading, number, letter, text, capacity badge, instruction card, UI panel, button and reward effect. The upper 25 percent should remain quiet blue forest sky/canopy with no UI, reserved for native title and queue controls. The arch entrance should sit around 34% height, central parking pad around 48%, and three empty garages around 62% height. Leave the bottom 20% as quiet pale yellow-green garden foreground with border leaves and tiny flowers, so native controls can be layered there. Gates and garage signs have BLANK wooden plaques only, no letters or symbols. Roads and garage bodies are static scene scenery, absolutely no fake game controls. Portrait 390:844 composition. Match the actual source scene style closely; avoid flat vector shapes, avoid a different perspective, avoid stretching. Produce only the clean background environment.",
+  "width": 852,
+  "height": 1846,
+  "bytes": 2242401
+}

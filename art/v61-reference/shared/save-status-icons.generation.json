@@ -1,0 +1,15 @@
+{
+  "referenceScreens": [
+    "23_设置与存档.png",
+    "28_保存失败提示.png"
+  ],
+  "file": "save-status-icons.png",
+  "sha256": "7109602647ca0f0a798c03cefca7abdcf1aa81947ca801110fa35c0d69895294",
+  "sourceSize": [
+    1774,
+    887
+  ],
+  "layout": "2 x 1 transparent atlas: saved folder / pending-save folder",
+  "generation": "ImageGen based on the two approved reference screens. Golden folders with paper and green leaves, green check badge at left; paw-stamped folder with golden exclamation badge at right. No UI panels or text.",
+  "purpose": "Independent production asset; not a flattened UI screen."
+}

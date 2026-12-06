@@ -1,0 +1,282 @@
+{
+  "referencePages": [
+    {
+      "asset": "reference-01",
+      "sourceFilename": "01_双玩法首页.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-02",
+      "sourceFilename": "02_品牌加载页.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-03",
+      "sourceFilename": "03_3D新手引导.png",
+      "size": [
+        830,
+        1896
+      ]
+    },
+    {
+      "asset": "reference-04",
+      "sourceFilename": "04_3D常态与自由镜头.png",
+      "size": [
+        830,
+        1894
+      ]
+    },
+    {
+      "asset": "reference-05",
+      "sourceFilename": "05_3D全部收起.png",
+      "size": [
+        830,
+        1894
+      ]
+    },
+    {
+      "asset": "reference-06",
+      "sourceFilename": "06_园务与当前目标.png",
+      "size": [
+        830,
+        1895
+      ]
+    },
+    {
+      "asset": "reference-07",
+      "sourceFilename": "07_NPC剧情对话.png",
+      "size": [
+        830,
+        1895
+      ]
+    },
+    {
+      "asset": "reference-08",
+      "sourceFilename": "08_伙伴总览.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-09",
+      "sourceFilename": "09_动物照护记录.png",
+      "size": [
+        899,
+        1750
+      ]
+    },
+    {
+      "asset": "reference-11",
+      "sourceFilename": "11_背包与物品用途.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-12",
+      "sourceFilename": "12_建造项目目录.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-13",
+      "sourceFilename": "13_现场放置建造.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-15",
+      "sourceFilename": "15_游客导览经营.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-16",
+      "sourceFilename": "16_归园日记.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-18",
+      "sourceFilename": "18_单章20关选关.png",
+      "size": [
+        898,
+        1751
+      ]
+    },
+    {
+      "asset": "reference-19",
+      "sourceFilename": "19_闯关实际操作.png",
+      "size": [
+        863,
+        1822
+      ]
+    },
+    {
+      "asset": "reference-20",
+      "sourceFilename": "20_自愿广告提示.png",
+      "size": [
+        863,
+        1822
+      ]
+    },
+    {
+      "asset": "reference-21",
+      "sourceFilename": "21_受阻免费撤回.png",
+      "size": [
+        862,
+        1824
+      ]
+    },
+    {
+      "asset": "reference-22",
+      "sourceFilename": "22_成功结算.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-23",
+      "sourceFilename": "23_设置与存档.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-25",
+      "sourceFilename": "25_园区导航地图.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-26",
+      "sourceFilename": "26_NPC关系与日程.png",
+      "size": [
+        899,
+        1750
+      ]
+    },
+    {
+      "asset": "reference-27",
+      "sourceFilename": "27_加载失败重试.png",
+      "size": [
+        853,
+        1844
+      ]
+    },
+    {
+      "asset": "reference-28",
+      "sourceFilename": "28_保存失败提示.png",
+      "size": [
+        830,
+        1894
+      ]
+    },
+    {
+      "asset": "reference-29",
+      "sourceFilename": "29_固定价外观商店.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-30",
+      "sourceFilename": "30_双设施车辆教学.png",
+      "size": [
+        864,
+        1821
+      ]
+    },
+    {
+      "asset": "reference-31",
+      "sourceFilename": "31_联动闸门教学.png",
+      "size": [
+        863,
+        1823
+      ]
+    },
+    {
+      "asset": "reference-32",
+      "sourceFilename": "32_清屏后的局部互动.png",
+      "size": [
+        830,
+        1894
+      ]
+    },
+    {
+      "asset": "reference-33",
+      "sourceFilename": "33_锁定镜头状态.png",
+      "size": [
+        830,
+        1894
+      ]
+    },
+    {
+      "asset": "reference-34",
+      "sourceFilename": "34_剧情选择与场景后果.png",
+      "size": [
+        852,
+        1847
+      ]
+    },
+    {
+      "asset": "reference-35",
+      "sourceFilename": "35_通关自愿补领奖励.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-36",
+      "sourceFilename": "36_闯关设置弹窗.png",
+      "size": [
+        830,
+        1896
+      ]
+    },
+    {
+      "asset": "reference-37",
+      "sourceFilename": "37_前20关教学展开态.png",
+      "size": [
+        852,
+        1846
+      ]
+    },
+    {
+      "asset": "reference-38",
+      "sourceFilename": "38_前20关教学收起态.png",
+      "size": [
+        934,
+        1684
+      ]
+    }
+  ],
+  "existingLatestPages": {
+    "10": "reference-pharmacy",
+    "14": "reference-harvest",
+    "17": "reference-chapters",
+    "24": "reference-collection"
+  }
+}

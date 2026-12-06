@@ -1,0 +1,684 @@
+{
+  "version": 1,
+  "campaignHash": "40c39a84d90474d6346f11c23e85de04cc35c799cadb61ad6dfbf7e08b256f03",
+  "method": "实际completeMission + ParkSave v2 + 固定价购买/装备/重新读档的确定性模拟",
+  "goods": [
+    {
+      "id": "forest-postman",
+      "title": "森林邮差涂装",
+      "category": "vehicle",
+      "price": 40,
+      "unlockAt": 0
+    },
+    {
+      "id": "mint-sprout",
+      "title": "薄荷新芽涂装",
+      "category": "vehicle",
+      "price": 60,
+      "unlockAt": 20
+    },
+    {
+      "id": "sunflower",
+      "title": "向日葵涂装",
+      "category": "vehicle",
+      "price": 80,
+      "unlockAt": 40
+    },
+    {
+      "id": "river-breeze",
+      "title": "河湾微风涂装",
+      "category": "vehicle",
+      "price": 100,
+      "unlockAt": 60
+    },
+    {
+      "id": "peach-cloud",
+      "title": "桃色云朵涂装",
+      "category": "vehicle",
+      "price": 120,
+      "unlockAt": 100
+    },
+    {
+      "id": "pine-night",
+      "title": "松林夜行涂装",
+      "category": "vehicle",
+      "price": 160,
+      "unlockAt": 140
+    },
+    {
+      "id": "autumn-harvest",
+      "title": "秋收礼车涂装",
+      "category": "vehicle",
+      "price": 200,
+      "unlockAt": 180
+    },
+    {
+      "id": "snow-valley",
+      "title": "雪谷来信涂装",
+      "category": "vehicle",
+      "price": 240,
+      "unlockAt": 240
+    },
+    {
+      "id": "starlight-platform",
+      "title": "星光站台主题",
+      "category": "platform",
+      "price": 280,
+      "unlockAt": 300
+    },
+    {
+      "id": "orchard-platform",
+      "title": "果园站台主题",
+      "category": "platform",
+      "price": 320,
+      "unlockAt": 360
+    },
+    {
+      "id": "park-anniversary-cheer",
+      "title": "周年庆欢呼",
+      "category": "cheer",
+      "price": 360,
+      "unlockAt": 420
+    },
+    {
+      "id": "homecoming-frame",
+      "title": "归园纪念相框",
+      "category": "frame",
+      "price": 440,
+      "unlockAt": 480
+    }
+  ],
+  "pricePool": 2400,
+  "currenciesSeparated": true,
+  "cosmeticsChangeRules": false,
+  "scenarios": [
+    {
+      "name": "free",
+      "completed": 500,
+      "baseStarCoins": 1500,
+      "bonusClaims": 0,
+      "bonusCoins": 0,
+      "gross": 1500,
+      "legacyGardenSpend": 52,
+      "ascendingPriceStrategy": {
+        "owned": [
+          "forest-postman",
+          "mint-sprout",
+          "sunflower",
+          "river-breeze",
+          "peach-cloud",
+          "pine-night",
+          "autumn-harvest",
+          "snow-valley",
+          "starlight-platform"
+        ],
+        "ownedCount": 9,
+        "cosmeticSpend": 1280,
+        "remaining": 168
+      },
+      "fourCategoryOutfit": {
+        "ids": [
+          "forest-postman",
+          "starlight-platform",
+          "park-anniversary-cheer",
+          "homecoming-frame"
+        ],
+        "cosmeticSpend": 1120,
+        "remaining": 328,
+        "equipped": {
+          "vehicle": "forest-postman",
+          "platform": "starlight-platform",
+          "cheer": "park-anniversary-cheer",
+          "frame": "homecoming-frame"
+        }
+      },
+      "milestones": [
+        {
+          "cleared": 20,
+          "starCoins": 60,
+          "bonusClaims": 0,
+          "gross": 60
+        },
+        {
+          "cleared": 40,
+          "starCoins": 120,
+          "bonusClaims": 0,
+          "gross": 120
+        },
+        {
+          "cleared": 60,
+          "starCoins": 180,
+          "bonusClaims": 0,
+          "gross": 180
+        },
+        {
+          "cleared": 80,
+          "starCoins": 240,
+          "bonusClaims": 0,
+          "gross": 240
+        },
+        {
+          "cleared": 100,
+          "starCoins": 300,
+          "bonusClaims": 0,
+          "gross": 300
+        },
+        {
+          "cleared": 120,
+          "starCoins": 360,
+          "bonusClaims": 0,
+          "gross": 360
+        },
+        {
+          "cleared": 140,
+          "starCoins": 420,
+          "bonusClaims": 0,
+          "gross": 420
+        },
+        {
+          "cleared": 160,
+          "starCoins": 480,
+          "bonusClaims": 0,
+          "gross": 480
+        },
+        {
+          "cleared": 180,
+          "starCoins": 540,
+          "bonusClaims": 0,
+          "gross": 540
+        },
+        {
+          "cleared": 200,
+          "starCoins": 600,
+          "bonusClaims": 0,
+          "gross": 600
+        },
+        {
+          "cleared": 220,
+          "starCoins": 660,
+          "bonusClaims": 0,
+          "gross": 660
+        },
+        {
+          "cleared": 240,
+          "starCoins": 720,
+          "bonusClaims": 0,
+          "gross": 720
+        },
+        {
+          "cleared": 260,
+          "starCoins": 780,
+          "bonusClaims": 0,
+          "gross": 780
+        },
+        {
+          "cleared": 280,
+          "starCoins": 840,
+          "bonusClaims": 0,
+          "gross": 840
+        },
+        {
+          "cleared": 300,
+          "starCoins": 900,
+          "bonusClaims": 0,
+          "gross": 900
+        },
+        {
+          "cleared": 320,
+          "starCoins": 960,
+          "bonusClaims": 0,
+          "gross": 960
+        },
+        {
+          "cleared": 340,
+          "starCoins": 1020,
+          "bonusClaims": 0,
+          "gross": 1020
+        },
+        {
+          "cleared": 360,
+          "starCoins": 1080,
+          "bonusClaims": 0,
+          "gross": 1080
+        },
+        {
+          "cleared": 380,
+          "starCoins": 1140,
+          "bonusClaims": 0,
+          "gross": 1140
+        },
+        {
+          "cleared": 400,
+          "starCoins": 1200,
+          "bonusClaims": 0,
+          "gross": 1200
+        },
+        {
+          "cleared": 420,
+          "starCoins": 1260,
+          "bonusClaims": 0,
+          "gross": 1260
+        },
+        {
+          "cleared": 440,
+          "starCoins": 1320,
+          "bonusClaims": 0,
+          "gross": 1320
+        },
+        {
+          "cleared": 460,
+          "starCoins": 1380,
+          "bonusClaims": 0,
+          "gross": 1380
+        },
+        {
+          "cleared": 480,
+          "starCoins": 1440,
+          "bonusClaims": 0,
+          "gross": 1440
+        },
+        {
+          "cleared": 500,
+          "starCoins": 1500,
+          "bonusClaims": 0,
+          "gross": 1500
+        }
+      ]
+    },
+    {
+      "name": "thirty-percent-optional-bonus",
+      "completed": 500,
+      "baseStarCoins": 1500,
+      "bonusClaims": 150,
+      "bonusCoins": 300,
+      "gross": 1800,
+      "legacyGardenSpend": 52,
+      "ascendingPriceStrategy": {
+        "owned": [
+          "forest-postman",
+          "mint-sprout",
+          "sunflower",
+          "river-breeze",
+          "peach-cloud",
+          "pine-night",
+          "autumn-harvest",
+          "snow-valley",
+          "starlight-platform",
+          "orchard-platform"
+        ],
+        "ownedCount": 10,
+        "cosmeticSpend": 1600,
+        "remaining": 148
+      },
+      "fourCategoryOutfit": {
+        "ids": [
+          "forest-postman",
+          "starlight-platform",
+          "park-anniversary-cheer",
+          "homecoming-frame"
+        ],
+        "cosmeticSpend": 1120,
+        "remaining": 628,
+        "equipped": {
+          "vehicle": "forest-postman",
+          "platform": "starlight-platform",
+          "cheer": "park-anniversary-cheer",
+          "frame": "homecoming-frame"
+        }
+      },
+      "milestones": [
+        {
+          "cleared": 20,
+          "starCoins": 60,
+          "bonusClaims": 6,
+          "gross": 72
+        },
+        {
+          "cleared": 40,
+          "starCoins": 120,
+          "bonusClaims": 12,
+          "gross": 144
+        },
+        {
+          "cleared": 60,
+          "starCoins": 180,
+          "bonusClaims": 18,
+          "gross": 216
+        },
+        {
+          "cleared": 80,
+          "starCoins": 240,
+          "bonusClaims": 24,
+          "gross": 288
+        },
+        {
+          "cleared": 100,
+          "starCoins": 300,
+          "bonusClaims": 30,
+          "gross": 360
+        },
+        {
+          "cleared": 120,
+          "starCoins": 360,
+          "bonusClaims": 36,
+          "gross": 432
+        },
+        {
+          "cleared": 140,
+          "starCoins": 420,
+          "bonusClaims": 42,
+          "gross": 504
+        },
+        {
+          "cleared": 160,
+          "starCoins": 480,
+          "bonusClaims": 48,
+          "gross": 576
+        },
+        {
+          "cleared": 180,
+          "starCoins": 540,
+          "bonusClaims": 54,
+          "gross": 648
+        },
+        {
+          "cleared": 200,
+          "starCoins": 600,
+          "bonusClaims": 60,
+          "gross": 720
+        },
+        {
+          "cleared": 220,
+          "starCoins": 660,
+          "bonusClaims": 66,
+          "gross": 792
+        },
+        {
+          "cleared": 240,
+          "starCoins": 720,
+          "bonusClaims": 72,
+          "gross": 864
+        },
+        {
+          "cleared": 260,
+          "starCoins": 780,
+          "bonusClaims": 78,
+          "gross": 936
+        },
+        {
+          "cleared": 280,
+          "starCoins": 840,
+          "bonusClaims": 84,
+          "gross": 1008
+        },
+        {
+          "cleared": 300,
+          "starCoins": 900,
+          "bonusClaims": 90,
+          "gross": 1080
+        },
+        {
+          "cleared": 320,
+          "starCoins": 960,
+          "bonusClaims": 96,
+          "gross": 1152
+        },
+        {
+          "cleared": 340,
+          "starCoins": 1020,
+          "bonusClaims": 102,
+          "gross": 1224
+        },
+        {
+          "cleared": 360,
+          "starCoins": 1080,
+          "bonusClaims": 108,
+          "gross": 1296
+        },
+        {
+          "cleared": 380,
+          "starCoins": 1140,
+          "bonusClaims": 114,
+          "gross": 1368
+        },
+        {
+          "cleared": 400,
+          "starCoins": 1200,
+          "bonusClaims": 120,
+          "gross": 1440
+        },
+        {
+          "cleared": 420,
+          "starCoins": 1260,
+          "bonusClaims": 126,
+          "gross": 1512
+        },
+        {
+          "cleared": 440,
+          "starCoins": 1320,
+          "bonusClaims": 132,
+          "gross": 1584
+        },
+        {
+          "cleared": 460,
+          "starCoins": 1380,
+          "bonusClaims": 138,
+          "gross": 1656
+        },
+        {
+          "cleared": 480,
+          "starCoins": 1440,
+          "bonusClaims": 144,
+          "gross": 1728
+        },
+        {
+          "cleared": 500,
+          "starCoins": 1500,
+          "bonusClaims": 150,
+          "gross": 1800
+        }
+      ]
+    },
+    {
+      "name": "all-optional-bonus",
+      "completed": 500,
+      "baseStarCoins": 1500,
+      "bonusClaims": 500,
+      "bonusCoins": 1000,
+      "gross": 2500,
+      "legacyGardenSpend": 52,
+      "ascendingPriceStrategy": {
+        "owned": [
+          "forest-postman",
+          "mint-sprout",
+          "sunflower",
+          "river-breeze",
+          "peach-cloud",
+          "pine-night",
+          "autumn-harvest",
+          "snow-valley",
+          "starlight-platform",
+          "orchard-platform",
+          "park-anniversary-cheer",
+          "homecoming-frame"
+        ],
+        "ownedCount": 12,
+        "cosmeticSpend": 2400,
+        "remaining": 48
+      },
+      "fourCategoryOutfit": {
+        "ids": [
+          "forest-postman",
+          "starlight-platform",
+          "park-anniversary-cheer",
+          "homecoming-frame"
+        ],
+        "cosmeticSpend": 1120,
+        "remaining": 1328,
+        "equipped": {
+          "vehicle": "forest-postman",
+          "platform": "starlight-platform",
+          "cheer": "park-anniversary-cheer",
+          "frame": "homecoming-frame"
+        }
+      },
+      "milestones": [
+        {
+          "cleared": 20,
+          "starCoins": 60,
+          "bonusClaims": 20,
+          "gross": 100
+        },
+        {
+          "cleared": 40,
+          "starCoins": 120,
+          "bonusClaims": 40,
+          "gross": 200
+        },
+        {
+          "cleared": 60,
+          "starCoins": 180,
+          "bonusClaims": 60,
+          "gross": 300
+        },
+        {
+          "cleared": 80,
+          "starCoins": 240,
+          "bonusClaims": 80,
+          "gross": 400
+        },
+        {
+          "cleared": 100,
+          "starCoins": 300,
+          "bonusClaims": 100,
+          "gross": 500
+        },
+        {
+          "cleared": 120,
+          "starCoins": 360,
+          "bonusClaims": 120,
+          "gross": 600
+        },
+        {
+          "cleared": 140,
+          "starCoins": 420,
+          "bonusClaims": 140,
+          "gross": 700
+        },
+        {
+          "cleared": 160,
+          "starCoins": 480,
+          "bonusClaims": 160,
+          "gross": 800
+        },
+        {
+          "cleared": 180,
+          "starCoins": 540,
+          "bonusClaims": 180,
+          "gross": 900
+        },
+        {
+          "cleared": 200,
+          "starCoins": 600,
+          "bonusClaims": 200,
+          "gross": 1000
+        },
+        {
+          "cleared": 220,
+          "starCoins": 660,
+          "bonusClaims": 220,
+          "gross": 1100
+        },
+        {
+          "cleared": 240,
+          "starCoins": 720,
+          "bonusClaims": 240,
+          "gross": 1200
+        },
+        {
+          "cleared": 260,
+          "starCoins": 780,
+          "bonusClaims": 260,
+          "gross": 1300
+        },
+        {
+          "cleared": 280,
+          "starCoins": 840,
+          "bonusClaims": 280,
+          "gross": 1400
+        },
+        {
+          "cleared": 300,
+          "starCoins": 900,
+          "bonusClaims": 300,
+          "gross": 1500
+        },
+        {
+          "cleared": 320,
+          "starCoins": 960,
+          "bonusClaims": 320,
+          "gross": 1600
+        },
+        {
+          "cleared": 340,
+          "starCoins": 1020,
+          "bonusClaims": 340,
+          "gross": 1700
+        },
+        {
+          "cleared": 360,
+          "starCoins": 1080,
+          "bonusClaims": 360,
+          "gross": 1800
+        },
+        {
+          "cleared": 380,
+          "starCoins": 1140,
+          "bonusClaims": 380,
+          "gross": 1900
+        },
+        {
+          "cleared": 400,
+          "starCoins": 1200,
+          "bonusClaims": 400,
+          "gross": 2000
+        },
+        {
+          "cleared": 420,
+          "starCoins": 1260,
+          "bonusClaims": 420,
+          "gross": 2100
+        },
+        {
+          "cleared": 440,
+          "starCoins": 1320,
+          "bonusClaims": 440,
+          "gross": 2200
+        },
+        {
+          "cleared": 460,
+          "starCoins": 1380,
+          "bonusClaims": 460,
+          "gross": 2300
+        },
+        {
+          "cleared": 480,
+          "starCoins": 1440,
+          "bonusClaims": 480,
+          "gross": 2400
+        },
+        {
+          "cleared": 500,
+          "starCoins": 1500,
+          "bonusClaims": 500,
+          "gross": 2500
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "500关均为最优三星完成的收入上界；并非一般玩家完成进度预测。",
+    "补领比例是模型输入，不是已测广告观看率。",
+    "未预测eCPM、广告填充、收入、留存或真人游玩时长。"
+  ]
+}

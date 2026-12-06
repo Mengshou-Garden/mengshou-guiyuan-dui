@@ -1,0 +1,1069 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "01",
+      "title": "双玩法首页",
+      "counts": {
+        "nodes": 109,
+        "sprites": 101,
+        "labels": 0,
+        "buttons": 6,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "02",
+      "title": "品牌加载页",
+      "counts": {
+        "nodes": 55,
+        "sprites": 45,
+        "labels": 1,
+        "buttons": 1,
+        "masks": 1
+      },
+      "supplemental": false
+    },
+    {
+      "id": "03",
+      "title": "3D新手引导",
+      "counts": {
+        "nodes": 28,
+        "sprites": 9,
+        "labels": 4,
+        "buttons": 4,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "04",
+      "title": "3D常态与自由镜头",
+      "counts": {
+        "nodes": 35,
+        "sprites": 10,
+        "labels": 4,
+        "buttons": 11,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "05",
+      "title": "3D全部收起",
+      "counts": {
+        "nodes": 8,
+        "sprites": 1,
+        "labels": 0,
+        "buttons": 1,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "06",
+      "title": "园务与当前目标",
+      "counts": {
+        "nodes": 148,
+        "sprites": 113,
+        "labels": 7,
+        "buttons": 10,
+        "masks": 2
+      },
+      "supplemental": false
+    },
+    {
+      "id": "07",
+      "title": "NPC剧情对话",
+      "counts": {
+        "nodes": 68,
+        "sprites": 51,
+        "labels": 4,
+        "buttons": 5,
+        "masks": 3
+      },
+      "supplemental": false
+    },
+    {
+      "id": "08",
+      "title": "伙伴总览",
+      "counts": {
+        "nodes": 92,
+        "sprites": 63,
+        "labels": 5,
+        "buttons": 12,
+        "masks": 1
+      },
+      "supplemental": false
+    },
+    {
+      "id": "09",
+      "title": "动物照护记录",
+      "counts": {
+        "nodes": 147,
+        "sprites": 117,
+        "labels": 7,
+        "buttons": 11,
+        "masks": 2
+      },
+      "supplemental": false
+    },
+    {
+      "id": "10",
+      "title": "药房采购",
+      "counts": {
+        "nodes": 172,
+        "sprites": 123,
+        "labels": 25,
+        "buttons": 19,
+        "masks": 1
+      },
+      "supplemental": false
+    },
+    {
+      "id": "11",
+      "title": "背包与物品用途",
+      "counts": {
+        "nodes": 199,
+        "sprites": 163,
+        "labels": 5,
+        "buttons": 15,
+        "masks": 1
+      },
+      "supplemental": false
+    },
+    {
+      "id": "12",
+      "title": "建造项目目录",
+      "counts": {
+        "nodes": 187,
+        "sprites": 138,
+        "labels": 15,
+        "buttons": 12,
+        "masks": 2
+      },
+      "supplemental": false
+    },
+    {
+      "id": "13",
+      "title": "现场放置建造",
+      "counts": {
+        "nodes": 19,
+        "sprites": 7,
+        "labels": 0,
+        "buttons": 5,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "14",
+      "title": "第一畦鲜菜分配",
+      "counts": {
+        "nodes": 42,
+        "sprites": 25,
+        "labels": 0,
+        "buttons": 6,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "15",
+      "title": "游客导览经营",
+      "counts": {
+        "nodes": 122,
+        "sprites": 68,
+        "labels": 26,
+        "buttons": 17,
+        "masks": 1
+      },
+      "supplemental": false
+    },
+    {
+      "id": "16",
+      "title": "归园日记",
+      "counts": {
+        "nodes": 135,
+        "sprites": 65,
+        "labels": 37,
+        "buttons": 8,
+        "masks": 4
+      },
+      "supplemental": false
+    },
+    {
+      "id": "17",
+      "title": "500关章节目录",
+      "counts": {
+        "nodes": 421,
+        "sprites": 289,
+        "labels": 69,
+        "buttons": 29,
+        "masks": 23
+      },
+      "supplemental": false
+    },
+    {
+      "id": "18",
+      "title": "单章20关选关",
+      "counts": {
+        "nodes": 111,
+        "sprites": 77,
+        "labels": 4,
+        "buttons": 6,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "19",
+      "title": "闯关实际操作",
+      "counts": {
+        "nodes": 209,
+        "sprites": 96,
+        "labels": 28,
+        "buttons": 13,
+        "masks": 3
+      },
+      "supplemental": false
+    },
+    {
+      "id": "20",
+      "title": "自愿广告提示",
+      "counts": {
+        "nodes": 212,
+        "sprites": 104,
+        "labels": 23,
+        "buttons": 16,
+        "masks": 5
+      },
+      "supplemental": false
+    },
+    {
+      "id": "21",
+      "title": "受阻免费撤回",
+      "counts": {
+        "nodes": 155,
+        "sprites": 81,
+        "labels": 10,
+        "buttons": 14,
+        "masks": 4
+      },
+      "supplemental": false
+    },
+    {
+      "id": "22",
+      "title": "成功结算",
+      "counts": {
+        "nodes": 116,
+        "sprites": 89,
+        "labels": 4,
+        "buttons": 4,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "23",
+      "title": "设置与存档",
+      "counts": {
+        "nodes": 127,
+        "sprites": 101,
+        "labels": 2,
+        "buttons": 11,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "24",
+      "title": "挑战收藏",
+      "counts": {
+        "nodes": 154,
+        "sprites": 125,
+        "labels": 2,
+        "buttons": 5,
+        "masks": 1
+      },
+      "supplemental": false
+    },
+    {
+      "id": "25",
+      "title": "园区导航地图",
+      "counts": {
+        "nodes": 72,
+        "sprites": 49,
+        "labels": 6,
+        "buttons": 9,
+        "masks": 1
+      },
+      "supplemental": false
+    },
+    {
+      "id": "26",
+      "title": "NPC关系与日程",
+      "counts": {
+        "nodes": 81,
+        "sprites": 63,
+        "labels": 4,
+        "buttons": 12,
+        "masks": 1
+      },
+      "supplemental": false
+    },
+    {
+      "id": "27",
+      "title": "加载失败重试",
+      "counts": {
+        "nodes": 47,
+        "sprites": 40,
+        "labels": 1,
+        "buttons": 2,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "28",
+      "title": "保存失败提示",
+      "counts": {
+        "nodes": 86,
+        "sprites": 38,
+        "labels": 5,
+        "buttons": 12,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "29",
+      "title": "固定价外观商店",
+      "counts": {
+        "nodes": 117,
+        "sprites": 76,
+        "labels": 8,
+        "buttons": 15,
+        "masks": 1
+      },
+      "supplemental": false
+    },
+    {
+      "id": "30",
+      "title": "双设施车辆教学",
+      "counts": {
+        "nodes": 242,
+        "sprites": 110,
+        "labels": 32,
+        "buttons": 14,
+        "masks": 5
+      },
+      "supplemental": false
+    },
+    {
+      "id": "31",
+      "title": "联动闸门教学",
+      "counts": {
+        "nodes": 200,
+        "sprites": 93,
+        "labels": 25,
+        "buttons": 13,
+        "masks": 3
+      },
+      "supplemental": false
+    },
+    {
+      "id": "32",
+      "title": "清屏后的局部互动",
+      "counts": {
+        "nodes": 15,
+        "sprites": 4,
+        "labels": 1,
+        "buttons": 3,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "33",
+      "title": "锁定镜头状态",
+      "counts": {
+        "nodes": 35,
+        "sprites": 10,
+        "labels": 4,
+        "buttons": 11,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "34",
+      "title": "剧情选择与场景后果",
+      "counts": {
+        "nodes": 47,
+        "sprites": 38,
+        "labels": 3,
+        "buttons": 4,
+        "masks": 0
+      },
+      "supplemental": false
+    },
+    {
+      "id": "35",
+      "title": "通关自愿补领奖励",
+      "counts": {
+        "nodes": 137,
+        "sprites": 96,
+        "labels": 6,
+        "buttons": 4,
+        "masks": 1
+      },
+      "supplemental": false
+    },
+    {
+      "id": "36",
+      "title": "闯关设置弹窗",
+      "counts": {
+        "nodes": 165,
+        "sprites": 91,
+        "labels": 7,
+        "buttons": 17,
+        "masks": 3
+      },
+      "supplemental": false
+    },
+    {
+      "id": "37",
+      "title": "前20关教学展开态",
+      "counts": {
+        "nodes": 125,
+        "sprites": 63,
+        "labels": 7,
+        "buttons": 12,
+        "masks": 3
+      },
+      "supplemental": false
+    },
+    {
+      "id": "38",
+      "title": "前20关教学收起态",
+      "counts": {
+        "nodes": 118,
+        "sprites": 60,
+        "labels": 7,
+        "buttons": 12,
+        "masks": 2
+      },
+      "supplemental": false
+    },
+    {
+      "id": "39",
+      "title": "周伯交钥匙对话",
+      "counts": {
+        "nodes": 61,
+        "sprites": 49,
+        "labels": 2,
+        "buttons": 4,
+        "masks": 1
+      },
+      "supplemental": true
+    },
+    {
+      "id": "40",
+      "title": "空纪念物背包",
+      "counts": {
+        "nodes": 106,
+        "sprites": 81,
+        "labels": 5,
+        "buttons": 10,
+        "masks": 3
+      },
+      "supplemental": true
+    },
+    {
+      "id": "41",
+      "title": "未解锁的空日记",
+      "counts": {
+        "nodes": 82,
+        "sprites": 53,
+        "labels": 10,
+        "buttons": 8,
+        "masks": 4
+      },
+      "supplemental": true
+    },
+    {
+      "id": "42",
+      "title": "剧情历史与章节回顾",
+      "counts": {
+        "nodes": 927,
+        "sprites": 751,
+        "labels": 100,
+        "buttons": 22,
+        "masks": 1
+      },
+      "supplemental": true
+    }
+  ],
+  "counts": {
+    "pages": 42,
+    "uniqueSlices": 2335,
+    "components": 5039,
+    "sprites": 3826,
+    "labels": 515,
+    "buttons": 425,
+    "sliceBytes": 120861714
+  },
+  "sourceFingerprint": "a0012edba9e44edf6af59ab9e2e2ec055d7854c286453983a34debb3dcfbfda8",
+  "scope": "42 original-PNG/component comparisons. Right-hand renders are offline production UI fixtures, not GPU screenshots. A browser homepage image is included only when browserHomepage is non-null.",
+  "browserHomepage": null,
+  "receipts": [
+    {
+      "id": "01",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/01-home-390x844.png",
+      "sourceSha256": "60345a9255506ebb736e1961e3289b90d1d3cd09cd0e82098fe89c72b6d71095",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "bea2e58e2d613948a0f81a9c508fbb31ed8b4c4934ab15846b30946e818ca10c",
+      "referenceOriginalSha256": "c063aa5ec92ab6f65898a0e44d14122c9bbee262d9c437ede9f5de0b29a10555",
+      "referenceRuntimeSha256": "c063aa5ec92ab6f65898a0e44d14122c9bbee262d9c437ede9f5de0b29a10555"
+    },
+    {
+      "id": "02",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/02-loading-72-390x844.png",
+      "sourceSha256": "75a490f0c87f1d0030597c9ac53982a43f95d2704986dc700eb039bb39140c7a",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "7fd599e5a7f4ca3efe2e289431c04849aed88ade65c0c2618115c98db9b5b694",
+      "referenceOriginalSha256": "f0f80151ae069d7faeca4ae9e007dc5ac104e4ca807e3f60f350ee8e5259f13c",
+      "referenceRuntimeSha256": "f0f80151ae069d7faeca4ae9e007dc5ac104e4ca807e3f60f350ee8e5259f13c"
+    },
+    {
+      "id": "03",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/03-newcomer-390x844.png",
+      "sourceSha256": "0c307eb03bff1d5aeae65d121ede829051ff23b1aa908824c7575fc2eeaae7ef",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "0ceb8a6f9339c2c292202e30455b01544e52d367efa1f8a8071daf95eb36350c",
+      "referenceOriginalSha256": "233a5dfed0b40aaf1e30e6ed106aec7904f14f3a76a4e93085966f0a5c848507",
+      "referenceRuntimeSha256": "233a5dfed0b40aaf1e30e6ed106aec7904f14f3a76a4e93085966f0a5c848507"
+    },
+    {
+      "id": "04",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/04-world-390x844.png",
+      "sourceSha256": "595057a08841e6890111263e6577e00a5b5ddf34cbd136763367baad75d04570",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "1a6b52bc913edb76c2326d6dd9be5cde5d3cf1c80450cbb1cc6aaf112d2b851c",
+      "referenceOriginalSha256": "4566610718d36dc164a2b651d872d28af8cfcdb678c00034196d6ce5c43a7436",
+      "referenceRuntimeSha256": "4566610718d36dc164a2b651d872d28af8cfcdb678c00034196d6ce5c43a7436"
+    },
+    {
+      "id": "05",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/05-folded-390x844.png",
+      "sourceSha256": "ea0953f4ef3c8f45d7f24aef6f9d5556b83ad0f145ad39993c873f42f6dcc01f",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "715260ccb98964c23b3a3dfebb5cc4fb7c1d7fed54ff7906e525e3a337035be9",
+      "referenceOriginalSha256": "543b1ae2ef30e29aef9d0085b17aa3299f1c8eb9b276fd47e9aa5ca5284d995b",
+      "referenceRuntimeSha256": "543b1ae2ef30e29aef9d0085b17aa3299f1c8eb9b276fd47e9aa5ca5284d995b"
+    },
+    {
+      "id": "06",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/06-life-tasks-390x844.png",
+      "sourceSha256": "4063ca6c3f0f28018758d84d67d8d13a7daac00130df4b3eacb75e2fc3e9ad15",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "8f14271ab9444b53c2d128b129eab6f43136a813e9ab10d760a24cc0eb8d7101",
+      "referenceOriginalSha256": "7806827f99e6a501ee9b4440b135a245bc1283fab230886638bc2b80a6b72888",
+      "referenceRuntimeSha256": "7806827f99e6a501ee9b4440b135a245bc1283fab230886638bc2b80a6b72888"
+    },
+    {
+      "id": "07",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/07-diagnosis-390x844.png",
+      "sourceSha256": "8936cfbb37c664d8cab0dd4d9e624fd93139bd1850ac262655e1fda47c0ca068",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "6ec1e4270472b3cdf2068f6e2275bc5e60040dcca006cc9e453c4deb6d5b69ff",
+      "referenceOriginalSha256": "5e04f80e14a32592315ed6ca4c3e475dab7d40d9d96508e10e87fba40f17a7ac",
+      "referenceRuntimeSha256": "5e04f80e14a32592315ed6ca4c3e475dab7d40d9d96508e10e87fba40f17a7ac"
+    },
+    {
+      "id": "08",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/08-companions-390x844.png",
+      "sourceSha256": "8e4a49ee2c8f62bba6799cbe542fe1b210d4cc1e0da108c5808f85ea3e76ae4d",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "f3a2db9ddeb57cd2db94f542922a6c5261606e73c68fa40618770c761bd4312f",
+      "referenceOriginalSha256": "206a5ab1f95a4073cd9855ee1f086d61c56bc0a9ad9142237f399fecfc77211f",
+      "referenceRuntimeSha256": "206a5ab1f95a4073cd9855ee1f086d61c56bc0a9ad9142237f399fecfc77211f"
+    },
+    {
+      "id": "09",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/09-care-record-390x844.png",
+      "sourceSha256": "47a32736ace512c64bad7b9a4bf6ba1ae51ec13d0648200311be0db7e7fc30fe",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "bd344361a864aa98b70662943fc60ad91100667ea90f5ef2f9b1c32ad56a6c56",
+      "referenceOriginalSha256": "bee2f836c1c83609a7d6bbb1561088f83c3e2743a2a160bb5969f5b3e922999b",
+      "referenceRuntimeSha256": "bee2f836c1c83609a7d6bbb1561088f83c3e2743a2a160bb5969f5b3e922999b"
+    },
+    {
+      "id": "10",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/10-pharmacy-390x844.png",
+      "sourceSha256": "20845807b89ee188ef4199ffc6a9da3ff2933506cfff9b6f07bb8f2da0959520",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "b433edb719b5d657f0294cef9a4969ff4e8dd55f11da31dc7ccae82f18f7af6f",
+      "referenceOriginalSha256": "23c36ed0af7438814a1c3873f10f864eb4966ae709db7baa3f2410cdc20a4d31",
+      "referenceRuntimeSha256": "23c36ed0af7438814a1c3873f10f864eb4966ae709db7baa3f2410cdc20a4d31"
+    },
+    {
+      "id": "11",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/11-inventory-390x844.png",
+      "sourceSha256": "0cfa6ee9335631641c2890a7a1514cddeb0f7f812c7442feb50cb3e5967dac08",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "9104aa6ef125036629df35959b030924460585f749ba44e253fd5f737015dfd9",
+      "referenceOriginalSha256": "3850be0a2ff6de8ad3880daaba246ae3bd726678f879bdc256227a00a6cf2aa9",
+      "referenceRuntimeSha256": "3850be0a2ff6de8ad3880daaba246ae3bd726678f879bdc256227a00a6cf2aa9"
+    },
+    {
+      "id": "12",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/12-building-390x844.png",
+      "sourceSha256": "5f05a0915b260fac757962abc5d82891f388bb6beeaa7e276bba37d1cf858c49",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "134db421391637915131aa1e017780334fe90ffcee81a1b96f402f6e9bd55dd6",
+      "referenceOriginalSha256": "4574f5f2ab0f9c5d1d0d9b51e58d4c64d894b90073a9456bce5d0b06c74b26f4",
+      "referenceRuntimeSha256": "4574f5f2ab0f9c5d1d0d9b51e58d4c64d894b90073a9456bce5d0b06c74b26f4"
+    },
+    {
+      "id": "13",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/13-placement-390x844.png",
+      "sourceSha256": "63bd8c425ab7d91575deb3700ce31c14ed31b70879dd52d5776a66aefcc4d5e6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "1e11deaa33790f098d200c733f0f8349d372a3fff639c0bc36b573de91ddab5f",
+      "referenceOriginalSha256": "a3b203a8a48b7bbf190004b7e8f274734875b733ea5b23109c856e27382582c6",
+      "referenceRuntimeSha256": "a3b203a8a48b7bbf190004b7e8f274734875b733ea5b23109c856e27382582c6"
+    },
+    {
+      "id": "14",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/14-first-harvest-390x844.png",
+      "sourceSha256": "b8ab682ac8960613fce2dd23c09940d247da2b34a24654655bb3496038bd869d",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "d4cbb64ebb635b51dcd38b9fffb4ccada99ab60dace5fe8ed63f05f50f8591f6",
+      "referenceOriginalSha256": "5faf1081d6d6fbf9ae2faf1c7c4359bcaa291747a7d5908150e12cfc3b3c3d11",
+      "referenceRuntimeSha256": "5faf1081d6d6fbf9ae2faf1c7c4359bcaa291747a7d5908150e12cfc3b3c3d11"
+    },
+    {
+      "id": "15",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/15-visitors-390x844.png",
+      "sourceSha256": "1d7fb98b14338de21b04205ab13677a0485676923f9b3508aea78459bbb6ef93",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "6610d9bc7909ee1f17f5b385a1b95142ac5688e65785a0f42e16ef6db1f62024",
+      "referenceOriginalSha256": "932c60a85eac207a65ab051b4e63465bf3cd10a6121a4e4206c3ce6f5d6a8655",
+      "referenceRuntimeSha256": "932c60a85eac207a65ab051b4e63465bf3cd10a6121a4e4206c3ce6f5d6a8655"
+    },
+    {
+      "id": "16",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/16-diary-390x844.png",
+      "sourceSha256": "fb697f3d2ae69097da4377cdbde3e3e7bfd8ce8e01f7b386ed7d9583b0c13418",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "94f2ddafb53b767da8e6da60ccbca5da0ad2a9b4525cc6a459961001ed63e71f",
+      "referenceOriginalSha256": "5a0f45bf698f0b8818765250d30d0317221de676da1bd6955e7ab4bd08fb6150",
+      "referenceRuntimeSha256": "5a0f45bf698f0b8818765250d30d0317221de676da1bd6955e7ab4bd08fb6150"
+    },
+    {
+      "id": "17",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/17-chapters-390x844.png",
+      "sourceSha256": "1460c1dba6a28a87f0953111c62fa0f87a0c065e84b091858323ec0a9dd0d8af",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "412e83be0eac1269e278371cda183c63dd75519d250804b2cb26dfcaacc49cbc",
+      "referenceOriginalSha256": "0bb67fb5fbccaaa6f082131db22d4fed5737f7aee776bbaf0966598916fa148e",
+      "referenceRuntimeSha256": "0bb67fb5fbccaaa6f082131db22d4fed5737f7aee776bbaf0966598916fa148e"
+    },
+    {
+      "id": "18",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/18-map-390x844.png",
+      "sourceSha256": "8085dee11c2a2f404247e80b3ccf64e77ca1f0d14412dc4dd58ae3a956885619",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "7eb1a72270bfa34da2a7d623752b1714236b435136c6177fd1049ca4d7202b3d",
+      "referenceOriginalSha256": "dca577f30be40b2a881849bcffe4dd6687f0818e23a63cd53dafd2bf3ce6db1b",
+      "referenceRuntimeSha256": "dca577f30be40b2a881849bcffe4dd6687f0818e23a63cd53dafd2bf3ce6db1b"
+    },
+    {
+      "id": "19",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/19-puzzle-390x844.png",
+      "sourceSha256": "52011d27f0a6200283b3081c4604ebca189a2aaade9daa54726b0ccd361c9517",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "3eac644426c8d59cb770b52e4cde323a477e68d3b699337c74b9a0e8c32f0901",
+      "referenceOriginalSha256": "c7ec2ed46c8b4b8c9e1c8fa62fe2a7f6487c4150b9897f3d79bfb83d93d07500",
+      "referenceRuntimeSha256": "c7ec2ed46c8b4b8c9e1c8fa62fe2a7f6487c4150b9897f3d79bfb83d93d07500"
+    },
+    {
+      "id": "20",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/20-hint-390x844.png",
+      "sourceSha256": "2266188e7eeb238a0eec5eeb1d82cf2869849275dc3abdd36554b2c21adb2eac",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "fdc5443b5a87bde348d83989d0e3910803aa540eb4afba93463a8325bf3d3b3f",
+      "referenceOriginalSha256": "54c3f9068b9b2e1794ae227543b130f9ef134a904067b39d04413cbe9f3c46ee",
+      "referenceRuntimeSha256": "54c3f9068b9b2e1794ae227543b130f9ef134a904067b39d04413cbe9f3c46ee"
+    },
+    {
+      "id": "21",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/21-stuck-390x844.png",
+      "sourceSha256": "b9cdcbafccb38a7468c8453e8901a5cc6b9a996e2cf8a02e6304d439a00858bf",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "80f2934e55feb6b24cbf14ef013f20bd980100939cea3dbe63321b5574eeb02d",
+      "referenceOriginalSha256": "3c454a1ef4687797bfdd864bef25819aeabae497058514c5b5dd83892a22f333",
+      "referenceRuntimeSha256": "3c454a1ef4687797bfdd864bef25819aeabae497058514c5b5dd83892a22f333"
+    },
+    {
+      "id": "22",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/22-victory-390x844.png",
+      "sourceSha256": "f4bf9ef9d994196d4ad50338bdb52245a38715f4f990e26dde546d66164de499",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "b5f1bceebc6c1df265cfa0b3c285f200da9813511f0269fcb373965da7f6b5a9",
+      "referenceOriginalSha256": "3f89c9e239ba72707e113510879ee7ee60a84dfa178645ab681956364c3a89f7",
+      "referenceRuntimeSha256": "3f89c9e239ba72707e113510879ee7ee60a84dfa178645ab681956364c3a89f7"
+    },
+    {
+      "id": "23",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/23-settings-390x844.png",
+      "sourceSha256": "8e35023cb7e4c557b8ea8ca35028d1472db257a4d29fc61b5ac8282dbda98c57",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "4cd8e2c68ec18d3108052620178d09f4de61e0d717a55ed8bd444e75df7722a2",
+      "referenceOriginalSha256": "fae72749ed39f4bb5792e6ddfb8bac891e79fcb002671753370d17d30c379271",
+      "referenceRuntimeSha256": "fae72749ed39f4bb5792e6ddfb8bac891e79fcb002671753370d17d30c379271"
+    },
+    {
+      "id": "24",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/24-collection-390x844.png",
+      "sourceSha256": "c4e54a315e27499ff5b04a03d153b769e283b6bb92266bed640c6b5c44eff1bd",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "ad6c10902b72c9f29fb5d272f179590c5fb5ed790a05a4c65032bfdfbeb3aa48",
+      "referenceOriginalSha256": "fb15532fdaa249978669623b7136235233a5bf35e8a482430d8e1cba530473e9",
+      "referenceRuntimeSha256": "fb15532fdaa249978669623b7136235233a5bf35e8a482430d8e1cba530473e9"
+    },
+    {
+      "id": "25",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/25-map-390x844.png",
+      "sourceSha256": "f3ff60492ecac2fe0dff580d8f802d09f327fb14747b5294a8abcf18ac70f21b",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "23b8725b6f4ee6eafb9ac18f8e462a42d82f1fcca50360e0bcb02f912e924345",
+      "referenceOriginalSha256": "4e02870c36f9cca5bf406359ad371dcac18b21e7233cd3e09def55b4fffdece8",
+      "referenceRuntimeSha256": "4e02870c36f9cca5bf406359ad371dcac18b21e7233cd3e09def55b4fffdece8"
+    },
+    {
+      "id": "26",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/26-npc-390x844.png",
+      "sourceSha256": "5bb57bff15f59234e09987904c577ac311b613a5b190585b75e9ff8728cbbaed",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "6bdbdab8059ebba4554410dd2114c4c3460521a8342d62e278e801fb6b905fc4",
+      "referenceOriginalSha256": "79aea1fcd8cfdcd8adebcd5a1442f3e060ecf0e4ece9c59c020c548ab64b010c",
+      "referenceRuntimeSha256": "79aea1fcd8cfdcd8adebcd5a1442f3e060ecf0e4ece9c59c020c548ab64b010c"
+    },
+    {
+      "id": "27",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/27-loading-error-390x844.png",
+      "sourceSha256": "f36f820ed26ea93c97030c9ff3219c4dcc52620f4dd1fafd6a27ba971caaab85",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "eee12351d997990bf30c43ffbfc1739536d8dacc874ee7391ba4ccc6405aff6e",
+      "referenceOriginalSha256": "1dd0b1a2f4463e99cea614d4214ae1e4d2e50d15b3dd0ccf8b3061c287ac0c38",
+      "referenceRuntimeSha256": "1dd0b1a2f4463e99cea614d4214ae1e4d2e50d15b3dd0ccf8b3061c287ac0c38"
+    },
+    {
+      "id": "28",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/28-save-failure-390x844.png",
+      "sourceSha256": "11c9270c2bcea3cd08bae1500a29f20d230658dfe50b4ad5ff486b25300ac0c3",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "296e1819548f0555ca9a23fefa7fff8405b3242d5974965f712fc01a5d63010d",
+      "referenceOriginalSha256": "538deaa3721c565571753ba01f3e4d043f211087184efd4b3f87388b1cf95311",
+      "referenceRuntimeSha256": "538deaa3721c565571753ba01f3e4d043f211087184efd4b3f87388b1cf95311"
+    },
+    {
+      "id": "29",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/29-shop-390x844.png",
+      "sourceSha256": "4bd25738d0a1ef26150fc7b3472022d79e6e1c690ebb6a5c23f05e087ebf7760",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "ff8e850be47d5ddbf58fbd36cd427283575705452de6ee3f496871ccf4d2d74f",
+      "referenceOriginalSha256": "55dd50549e4715a0446b4ab2eea5bec862dbfc41cac8f86acfd96c77743959f5",
+      "referenceRuntimeSha256": "55dd50549e4715a0446b4ab2eea5bec862dbfc41cac8f86acfd96c77743959f5"
+    },
+    {
+      "id": "30",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/30-dual-390x844.png",
+      "sourceSha256": "fcc9230ce4a544542e6ebc9e8353bdb57014facaaceb468e251a4ba5681643e9",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "4976d4d44f22dde5e09ddeb0fb7d19637575b3cc979e1fc707d016522a89a944",
+      "referenceOriginalSha256": "6642c62f4c3e853f81382a35c5bef9c669da0194a6331fa78fcfee610fec5609",
+      "referenceRuntimeSha256": "6642c62f4c3e853f81382a35c5bef9c669da0194a6331fa78fcfee610fec5609"
+    },
+    {
+      "id": "31",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/31-gate-390x844.png",
+      "sourceSha256": "aefa3ccb2c80b8a90a5b2605ab64d71340cce3c0553542a364212680bcbb2106",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "da218e08099c6fb4e716aecf868be6845c527347963370bf1e339c5685504c27",
+      "referenceOriginalSha256": "6fb63ea338954c6f4a829fb11c84204b253931443fae288745bdc548c2a61e25",
+      "referenceRuntimeSha256": "6fb63ea338954c6f4a829fb11c84204b253931443fae288745bdc548c2a61e25"
+    },
+    {
+      "id": "32",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/32-folded-interaction-390x844.png",
+      "sourceSha256": "08e288de7afc1e6d2e1feb80ba2bb1bbef0c30970e2855d0b51515d24df261ec",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "da176ded98793cab696eaf19b25be892ea1ca7ab42939a4d33af8d5f0f9961a0",
+      "referenceOriginalSha256": "3aec57a2543904433f870514ab3ca37575e04d205aa7c33337954885feaa151f",
+      "referenceRuntimeSha256": "3aec57a2543904433f870514ab3ca37575e04d205aa7c33337954885feaa151f"
+    },
+    {
+      "id": "33",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/33-camera-locked-390x844.png",
+      "sourceSha256": "e2ff66e6939c9a92a9d7ceb995fbde8d8f10f625084703cedebcbcb33e586dc1",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "7daa2b64cd7f7ef7e6387b878f2cf21c017955f830675ff69103a9ca1d3570d6",
+      "referenceOriginalSha256": "9aab3171ee894a0764fa6a7c801e1b7f3193178b12f9f0713de3f86daa91d92b",
+      "referenceRuntimeSha256": "9aab3171ee894a0764fa6a7c801e1b7f3193178b12f9f0713de3f86daa91d92b"
+    },
+    {
+      "id": "34",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/34-bell-choice-390x844.png",
+      "sourceSha256": "c45eb2f2aa7d3259169235ec1b3fb7ad7cffda4602fd2d6c352bbc72815a0111",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "a78356cc24a06e56d62d4957b85a6b861d437d0369b367409198ed5982ec9622",
+      "referenceOriginalSha256": "9717d8f90aa62a45545c9c0e801781f8695ec22a87ced049386252596cb49c4f",
+      "referenceRuntimeSha256": "9717d8f90aa62a45545c9c0e801781f8695ec22a87ced049386252596cb49c4f"
+    },
+    {
+      "id": "35",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/35-bonus-390x844.png",
+      "sourceSha256": "aae5ba8ae8a43596ea29866db6af5c3e2cf7c1dffee41c1cbce56b8f2dd9938b",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "abea7d92c4000fa16255aabdc67643e49023e35a3c12f201c01db0f884b003ea",
+      "referenceOriginalSha256": "bcc4ad5b12b124db7094edbd4f82c50f24a9be0ab63893ea5a0cde2839e8c5a2",
+      "referenceRuntimeSha256": "bcc4ad5b12b124db7094edbd4f82c50f24a9be0ab63893ea5a0cde2839e8c5a2"
+    },
+    {
+      "id": "36",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/36-settings-390x844.png",
+      "sourceSha256": "e861f9b01a580222f769c7ba205c1d278315db35cb0831d76e525d9383ba3255",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "234706b79a60aae60bb4d60c089dd12d3a2554542e0d7b8e5c253277da893b93",
+      "referenceOriginalSha256": "babeca7b15e4562e4804abb65bd95e10658cf153950317d4cacc239bab004a41",
+      "referenceRuntimeSha256": "babeca7b15e4562e4804abb65bd95e10658cf153950317d4cacc239bab004a41"
+    },
+    {
+      "id": "37",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/37-tutorial-open-390x844.png",
+      "sourceSha256": "0d7bc78065ccb9eaf5240db342eca22821fac45807562e80c2b94827deaf2ada",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "c931bc8f4790968511d73ce8ed303ee7d7b656113fd6c808ff37194e2aac39d3",
+      "referenceOriginalSha256": "0699a0d97bdea0f2da14a47e84740c9094dcf993cf01ef17dcf8e165a1c7a597",
+      "referenceRuntimeSha256": "0699a0d97bdea0f2da14a47e84740c9094dcf993cf01ef17dcf8e165a1c7a597"
+    },
+    {
+      "id": "38",
+      "source": "evidence/v6.1-r12/screens/review/campaign-ui/38-tutorial-closed-390x844.png",
+      "sourceSha256": "01fac6b37a2d403bbd0580d1d818abab2be485e1acc3108e1bbab600da62da26",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "959c6058b69db1ee8db325a66948d954f7cfd6dab07fa897834617a88717a2f0",
+      "referenceOriginalSha256": "f2eacdc14f5eb196f1b8daf37071d91aa2c9375dddae6cbc834605f558678e48",
+      "referenceRuntimeSha256": "f2eacdc14f5eb196f1b8daf37071d91aa2c9375dddae6cbc834605f558678e48"
+    },
+    {
+      "id": "39",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/07-zhou-dialogue-390x844.png",
+      "sourceSha256": "d070db2288cd19860c562813246cf6119660df9189f9d83561cbde36ac214949",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "33d3ede0d089246f8b8c69f685f7123dd3296ad2eca983b0c50e5672e4c548eb",
+      "referenceOriginalSha256": "264bc29b72cd01a82bf3b4aacdb3630b274f1527e93782af7e4e3faa7566f3ac",
+      "referenceRuntimeSha256": "264bc29b72cd01a82bf3b4aacdb3630b274f1527e93782af7e4e3faa7566f3ac"
+    },
+    {
+      "id": "40",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/11-inventory-empty-390x844.png",
+      "sourceSha256": "1ca9a0222bbfee180923698083bb34b2ca199dac10f9e54c43a34eb697917d28",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "c9ff612aa0b45c3d76fde8576c1e7f3b4df83c5108218c114e3cd7a8630704d4",
+      "referenceOriginalSha256": "d4d1d1dc67fca632dc77355e5313acb07f7e9bb182dae83fc0e00c770d380051",
+      "referenceRuntimeSha256": "d4d1d1dc67fca632dc77355e5313acb07f7e9bb182dae83fc0e00c770d380051"
+    },
+    {
+      "id": "41",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/16-diary-empty-390x844.png",
+      "sourceSha256": "cb8be32cf7cd6ff73c83ac5d2b8be00de89e32ae5ee259ab14ad74e9ff8d99e9",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "48219dc798e15c0cb7188d740eb2a92820aacf2ab76bf64f89229c5ab3fd312b",
+      "referenceOriginalSha256": "fec737319ae1b5a108eb5b11afbc678c95784e2a8ca0cf580d5383673ccf2b11",
+      "referenceRuntimeSha256": "fec737319ae1b5a108eb5b11afbc678c95784e2a8ca0cf580d5383673ccf2b11"
+    },
+    {
+      "id": "42",
+      "source": "evidence/v6.1-r12/screens/review/life-ui/16-history-chapters-390x844.png",
+      "sourceSha256": "d4ce9543667980ba6227207213a3caece76f2a58b8bacaa0868da54fb012c97c",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerRemoved": true,
+      "outputSha256": "db54f55351588db5ffda6fe6e4f77cf0b44dd5f90c501881308be1b5f3217a0c",
+      "referenceOriginalSha256": "b5802abfe457da5b3af6cc59d51eb04c801ecaa831c7291ab211497b035a4723",
+      "referenceRuntimeSha256": "b5802abfe457da5b3af6cc59d51eb04c801ecaa831c7291ab211497b035a4723"
+    }
+  ]
+}

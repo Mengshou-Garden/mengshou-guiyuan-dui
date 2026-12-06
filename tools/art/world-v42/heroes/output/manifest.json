@@ -1,0 +1,46 @@
+{
+  "formatVersion": 2,
+  "productionFile": "assets/resources/world-v42/heroes.json",
+  "libraryBytes": 691131,
+  "sha256": "2145a4469f5aad07d8b35055f30099437e6c5e5a6d3d387cc3ac6fbf5619d36d",
+  "unpackedBytes": 2002226,
+  "compressedBytes": 506025,
+  "heroes": {
+    "rabbit": {
+      "vertices": 7610,
+      "triangles": 13273,
+      "meshGroups": 16,
+      "rigNodes": 9
+    },
+    "monkey": {
+      "vertices": 9778,
+      "triangles": 17330,
+      "meshGroups": 18,
+      "rigNodes": 9
+    },
+    "penguin": {
+      "vertices": 5272,
+      "triangles": 9100,
+      "meshGroups": 8,
+      "rigNodes": 6
+    },
+    "ranger": {
+      "vertices": 18190,
+      "triangles": 33434,
+      "meshGroups": 18,
+      "rigNodes": 8
+    },
+    "bus": {
+      "vertices": 31370,
+      "triangles": 55944,
+      "meshGroups": 26,
+      "rigNodes": 17
+    }
+  },
+  "referenceImages": [
+    "exec-0d48be40-e437-4701-adb4-68d19e847ae4.png",
+    "exec-cac209d9-157d-490c-b70b-bdfaa11a34ad.png",
+    "exec-83a0d4b5-6a96-4820-a651-fd5034d70d3d.png"
+  ],
+  "authoring": "Original continuous parametric sculpt + rounded manufactured surfaces; no third-party mesh assets; independent animation joints."
+}

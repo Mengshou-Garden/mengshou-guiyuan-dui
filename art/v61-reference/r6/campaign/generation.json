@@ -1,0 +1,32 @@
+{
+  "tool": "image_gen.imagegen",
+  "source": "效果图/19_闯关实际操作.png",
+  "transparent_background": true,
+  "assets": [
+    {
+      "name": "r6-queue-rabbit",
+      "prompt": "Use case: background-extraction. Edit target: the attached approved game UI screenshot. Extract ONLY the white rabbit queue portrait in the upper cream queue panel (the FIRST animal after the green 队首 arrow, around x=265..372, y=301..421 in the original 863x1822 image). This is the small smiling front-facing half-body/head portrait, NOT the large rabbit in the bottom help card. Preserve exactly its long pink inner ears, peach-white face, glossy dark eyes, little open smiling mouth, pose, expression, orange rim lighting and original soft 3D illustration style. Deliver one isolated rabbit upper-body icon centered and filling most of a square PNG canvas with small clear margins. Delete all paper, text, green arrow, seat-capacity badge and all other objects. Complete only the tiny portion hidden behind the seat badge with matching white chest, rounded natural bottom silhouette. Actual transparent alpha background, smooth antialiased silhouette, no opaque white matte, no checkerboard pixels, no floor, no drop shadow, no border, no text. Do not redesign the animal or add limbs.",
+      "file": "r6-queue-rabbit.png",
+      "sha256": "1fbb8b6e0cb7288837542b4d0c679355035c501ee37b32b06bd3e96b365092ab"
+    },
+    {
+      "name": "r6-queue-penguin",
+      "prompt": "Use case: background-extraction. Edit target: the attached approved game UI screenshot. Extract ONLY the black-and-white penguin queue portrait in the upper cream queue panel (the SECOND animal, around x=422..553, y=320..432 in the original 863x1822 image). Preserve its same plump half-body silhouette, black head, white cheeks/chest, large glossy round eyes, small orange open smiling beak, flippers angled down and warm soft highlights. This must match the original upper queue portrait, not a standing full-body replacement. Deliver one isolated penguin upper-body icon centered and filling most of a square PNG canvas with small clear margins. Remove the blue snowflake, the 1座 badge, all paper, text, other animals and background. Complete only the tiny chest occlusion behind the removed badge with matching white chest and a natural rounded bottom silhouette. Actual transparent alpha background, smooth antialiased silhouette, no white matte, no checkerboard pixels, no floor, no drop shadow, no border, no text. Do not redesign face or pose.",
+      "file": "r6-queue-penguin.png",
+      "sha256": "ccd8d2c884dd961f5582819cc3bdc1207c173f63154b6c927ae1122aaa143c3b"
+    },
+    {
+      "name": "r6-queue-monkey",
+      "prompt": "Use case: background-extraction. Edit target: the attached approved game UI screenshot. Extract ONLY the orange-brown monkey queue portrait in the upper cream queue panel (the THIRD animal, around x=609..762, y=312..435 in the original 863x1822 image). Preserve the original cheerful front-facing half-body pose, round peach face and ears, large dark eyes, broad open smiling mouth, curled tuft of hair, small hands tucked at chest, and curled tail visible on its right. Deliver one isolated upper-body monkey icon centered and filling most of a square PNG canvas with small clear margins. Delete the 2座 badge, paper, all text, other animals, and background. Complete only the tiny chest occlusion from the badge with matching fur and a natural rounded bottom silhouette. Actual transparent alpha background, smooth antialiased silhouette, no opaque white matte, no checkerboard pixels, no floor, no drop shadow, no border, no text. Do not add legs or redesign the pose.",
+      "file": "r6-queue-monkey.png",
+      "sha256": "df9fbf47f5e52cd964ec2cb3fa3a79f8312293e2816fcbd2aa2d7073fd55ca5b"
+    },
+    {
+      "name": "r6-queue-paper",
+      "prompt": "Use case: precise-object-edit and background-extraction. Edit target: the attached approved mobile game UI screenshot. Extract ONLY the long cream queue card near the top (original rectangle x=39,y=295,width=785,height=177 in the 863x1822 image). Preserve the exact wide rounded-rectangle proportions, warm cream interior gradient, thin double ivory-and-gold rounded border, soft subtle drop shadow, and the green pill with exact Chinese text 队首 plus right arrow on the LEFT. Remove the three animal portraits, blue snowflake, and all three seat-capacity badges completely; seamlessly restore the cream interior in those areas. The right approximately 73% must be empty uninterrupted cream paper. Output this single horizontal UI component very large, centered on an actually transparent PNG canvas with a small clear margin on all four sides. Keep original card aspect ratio approximately 4.44:1. Every pixel outside its rounded border/shadow must have true transparency. Smooth antialiased rounded edges, no square corner residues, no scenery, no background color, no checkerboard, no additional text, no redesign of the green pill or gold rim.",
+      "file": "r6-queue-paper.png",
+      "sha256": "2075757455cc8e116b82255b525f63a4695bd4a6a7f9459317197122fe9dc799"
+    }
+  ],
+  "sourceSha256": "c7ec2ed46c8b4b8c9e1c8fa62fe2a7f6487c4150b9897f3d79bfb83d93d07500"
+}

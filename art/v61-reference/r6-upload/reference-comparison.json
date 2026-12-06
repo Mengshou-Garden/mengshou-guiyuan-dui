@@ -1,0 +1,572 @@
+[
+  {
+    "id": "01",
+    "name": "01_双玩法首页.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "c063aa5ec92ab6f65898a0e44d14122c9bbee262d9c437ede9f5de0b29a10555",
+    "currentPath": "art/v61-reference/approved/reference-01.png"
+  },
+  {
+    "id": "02",
+    "name": "02_品牌加载页.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "f0f80151ae069d7faeca4ae9e007dc5ac104e4ca807e3f60f350ee8e5259f13c",
+    "currentPath": "art/v61-reference/approved/reference-02.png"
+  },
+  {
+    "id": "03",
+    "name": "03_3D新手引导.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      830,
+      1896
+    ],
+    "currentSize": [
+      830,
+      1896
+    ],
+    "uploadedSHA": "233a5dfed0b40aaf1e30e6ed106aec7904f14f3a76a4e93085966f0a5c848507",
+    "currentPath": "art/v61-reference/approved/reference-03.png"
+  },
+  {
+    "id": "04",
+    "name": "04_3D常态与自由镜头.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      830,
+      1894
+    ],
+    "currentSize": [
+      830,
+      1894
+    ],
+    "uploadedSHA": "4566610718d36dc164a2b651d872d28af8cfcdb678c00034196d6ce5c43a7436",
+    "currentPath": "art/v61-reference/approved/reference-04.png"
+  },
+  {
+    "id": "05",
+    "name": "05_3D全部收起.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      830,
+      1894
+    ],
+    "currentSize": [
+      830,
+      1894
+    ],
+    "uploadedSHA": "543b1ae2ef30e29aef9d0085b17aa3299f1c8eb9b276fd47e9aa5ca5284d995b",
+    "currentPath": "art/v61-reference/approved/reference-05.png"
+  },
+  {
+    "id": "06",
+    "name": "06_园务与当前目标.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      830,
+      1895
+    ],
+    "currentSize": [
+      830,
+      1895
+    ],
+    "uploadedSHA": "7806827f99e6a501ee9b4440b135a245bc1283fab230886638bc2b80a6b72888",
+    "currentPath": "art/v61-reference/approved/reference-06.png"
+  },
+  {
+    "id": "07",
+    "name": "07_NPC剧情对话.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      830,
+      1895
+    ],
+    "currentSize": [
+      830,
+      1895
+    ],
+    "uploadedSHA": "5e04f80e14a32592315ed6ca4c3e475dab7d40d9d96508e10e87fba40f17a7ac",
+    "currentPath": "art/v61-reference/approved/reference-07.png"
+  },
+  {
+    "id": "08",
+    "name": "08_伙伴总览.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "206a5ab1f95a4073cd9855ee1f086d61c56bc0a9ad9142237f399fecfc77211f",
+    "currentPath": "art/v61-reference/approved/reference-08.png"
+  },
+  {
+    "id": "09",
+    "name": "09_动物照护记录.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      899,
+      1750
+    ],
+    "currentSize": [
+      899,
+      1750
+    ],
+    "uploadedSHA": "bee2f836c1c83609a7d6bbb1561088f83c3e2743a2a160bb5969f5b3e922999b",
+    "currentPath": "art/v61-reference/approved/reference-09.png"
+  },
+  {
+    "id": "10",
+    "name": "10_药房采购.png",
+    "matchesCurrentOriginalPixels": false,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "23c36ed0af7438814a1c3873f10f864eb4966ae709db7baa3f2410cdc20a4d31",
+    "currentPath": "art/v61-reference/approved/reference-pharmacy.png"
+  },
+  {
+    "id": "11",
+    "name": "11_背包与物品用途.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "3850be0a2ff6de8ad3880daaba246ae3bd726678f879bdc256227a00a6cf2aa9",
+    "currentPath": "art/v61-reference/approved/reference-11.png"
+  },
+  {
+    "id": "12",
+    "name": "12_建造项目目录.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "4574f5f2ab0f9c5d1d0d9b51e58d4c64d894b90073a9456bce5d0b06c74b26f4",
+    "currentPath": "art/v61-reference/approved/reference-12.png"
+  },
+  {
+    "id": "13",
+    "name": "13_现场放置建造.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "a3b203a8a48b7bbf190004b7e8f274734875b733ea5b23109c856e27382582c6",
+    "currentPath": "art/v61-reference/approved/reference-13.png"
+  },
+  {
+    "id": "14",
+    "name": "14_第一畦鲜菜分配.png",
+    "matchesCurrentOriginalPixels": false,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "5faf1081d6d6fbf9ae2faf1c7c4359bcaa291747a7d5908150e12cfc3b3c3d11",
+    "currentPath": "art/v61-reference/approved/reference-harvest.png"
+  },
+  {
+    "id": "15",
+    "name": "15_游客导览经营.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "932c60a85eac207a65ab051b4e63465bf3cd10a6121a4e4206c3ce6f5d6a8655",
+    "currentPath": "art/v61-reference/approved/reference-15.png"
+  },
+  {
+    "id": "16",
+    "name": "16_归园日记.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "5a0f45bf698f0b8818765250d30d0317221de676da1bd6955e7ab4bd08fb6150",
+    "currentPath": "art/v61-reference/approved/reference-16.png"
+  },
+  {
+    "id": "17",
+    "name": "17_500关章节目录.png",
+    "matchesCurrentOriginalPixels": false,
+    "uploadedSize": [
+      898,
+      1752
+    ],
+    "currentSize": [
+      898,
+      1752
+    ],
+    "uploadedSHA": "0bb67fb5fbccaaa6f082131db22d4fed5737f7aee776bbaf0966598916fa148e",
+    "currentPath": "art/v61-reference/approved/reference-chapters.png"
+  },
+  {
+    "id": "18",
+    "name": "18_单章20关选关.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      898,
+      1751
+    ],
+    "currentSize": [
+      898,
+      1751
+    ],
+    "uploadedSHA": "dca577f30be40b2a881849bcffe4dd6687f0818e23a63cd53dafd2bf3ce6db1b",
+    "currentPath": "art/v61-reference/approved/reference-18.png"
+  },
+  {
+    "id": "19",
+    "name": "19_闯关实际操作.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      863,
+      1822
+    ],
+    "currentSize": [
+      863,
+      1822
+    ],
+    "uploadedSHA": "c7ec2ed46c8b4b8c9e1c8fa62fe2a7f6487c4150b9897f3d79bfb83d93d07500",
+    "currentPath": "art/v61-reference/approved/reference-19.png"
+  },
+  {
+    "id": "20",
+    "name": "20_自愿广告提示.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      863,
+      1822
+    ],
+    "currentSize": [
+      863,
+      1822
+    ],
+    "uploadedSHA": "54c3f9068b9b2e1794ae227543b130f9ef134a904067b39d04413cbe9f3c46ee",
+    "currentPath": "art/v61-reference/approved/reference-20.png"
+  },
+  {
+    "id": "21",
+    "name": "21_受阻免费撤回.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      862,
+      1824
+    ],
+    "currentSize": [
+      862,
+      1824
+    ],
+    "uploadedSHA": "3c454a1ef4687797bfdd864bef25819aeabae497058514c5b5dd83892a22f333",
+    "currentPath": "art/v61-reference/approved/reference-21.png"
+  },
+  {
+    "id": "22",
+    "name": "22_成功结算.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "3f89c9e239ba72707e113510879ee7ee60a84dfa178645ab681956364c3a89f7",
+    "currentPath": "art/v61-reference/approved/reference-22.png"
+  },
+  {
+    "id": "23",
+    "name": "23_设置与存档.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "fae72749ed39f4bb5792e6ddfb8bac891e79fcb002671753370d17d30c379271",
+    "currentPath": "art/v61-reference/approved/reference-23.png"
+  },
+  {
+    "id": "24",
+    "name": "24_挑战收藏.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "ac7c5db4c6ea3bfcbb8469a34e4eb2eef267f27377796b236cfddfd0b410699c",
+    "currentPath": "art/v61-reference/approved/reference-collection.png"
+  },
+  {
+    "id": "25",
+    "name": "25_园区导航地图.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "4e02870c36f9cca5bf406359ad371dcac18b21e7233cd3e09def55b4fffdece8",
+    "currentPath": "art/v61-reference/approved/reference-25.png"
+  },
+  {
+    "id": "26",
+    "name": "26_NPC关系与日程.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      899,
+      1750
+    ],
+    "currentSize": [
+      899,
+      1750
+    ],
+    "uploadedSHA": "79aea1fcd8cfdcd8adebcd5a1442f3e060ecf0e4ece9c59c020c548ab64b010c",
+    "currentPath": "art/v61-reference/approved/reference-26.png"
+  },
+  {
+    "id": "27",
+    "name": "27_加载失败重试.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      853,
+      1844
+    ],
+    "currentSize": [
+      853,
+      1844
+    ],
+    "uploadedSHA": "1dd0b1a2f4463e99cea614d4214ae1e4d2e50d15b3dd0ccf8b3061c287ac0c38",
+    "currentPath": "art/v61-reference/approved/reference-27.png"
+  },
+  {
+    "id": "28",
+    "name": "28_保存失败提示.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      830,
+      1894
+    ],
+    "currentSize": [
+      830,
+      1894
+    ],
+    "uploadedSHA": "538deaa3721c565571753ba01f3e4d043f211087184efd4b3f87388b1cf95311",
+    "currentPath": "art/v61-reference/approved/reference-28.png"
+  },
+  {
+    "id": "29",
+    "name": "29_固定价外观商店.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "55dd50549e4715a0446b4ab2eea5bec862dbfc41cac8f86acfd96c77743959f5",
+    "currentPath": "art/v61-reference/approved/reference-29.png"
+  },
+  {
+    "id": "30",
+    "name": "30_双设施车辆教学.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      864,
+      1821
+    ],
+    "currentSize": [
+      864,
+      1821
+    ],
+    "uploadedSHA": "6642c62f4c3e853f81382a35c5bef9c669da0194a6331fa78fcfee610fec5609",
+    "currentPath": "art/v61-reference/approved/reference-30.png"
+  },
+  {
+    "id": "31",
+    "name": "31_联动闸门教学.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      863,
+      1823
+    ],
+    "currentSize": [
+      863,
+      1823
+    ],
+    "uploadedSHA": "6fb63ea338954c6f4a829fb11c84204b253931443fae288745bdc548c2a61e25",
+    "currentPath": "art/v61-reference/approved/reference-31.png"
+  },
+  {
+    "id": "32",
+    "name": "32_清屏后的局部互动.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      830,
+      1894
+    ],
+    "currentSize": [
+      830,
+      1894
+    ],
+    "uploadedSHA": "3aec57a2543904433f870514ab3ca37575e04d205aa7c33337954885feaa151f",
+    "currentPath": "art/v61-reference/approved/reference-32.png"
+  },
+  {
+    "id": "33",
+    "name": "33_锁定镜头状态.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      830,
+      1894
+    ],
+    "currentSize": [
+      830,
+      1894
+    ],
+    "uploadedSHA": "9aab3171ee894a0764fa6a7c801e1b7f3193178b12f9f0713de3f86daa91d92b",
+    "currentPath": "art/v61-reference/approved/reference-33.png"
+  },
+  {
+    "id": "34",
+    "name": "34_剧情选择与场景后果.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1847
+    ],
+    "currentSize": [
+      852,
+      1847
+    ],
+    "uploadedSHA": "9717d8f90aa62a45545c9c0e801781f8695ec22a87ced049386252596cb49c4f",
+    "currentPath": "art/v61-reference/approved/reference-34.png"
+  },
+  {
+    "id": "35",
+    "name": "35_通关自愿补领奖励.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "bcc4ad5b12b124db7094edbd4f82c50f24a9be0ab63893ea5a0cde2839e8c5a2",
+    "currentPath": "art/v61-reference/approved/reference-35.png"
+  },
+  {
+    "id": "36",
+    "name": "36_闯关设置弹窗.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      830,
+      1896
+    ],
+    "currentSize": [
+      830,
+      1896
+    ],
+    "uploadedSHA": "babeca7b15e4562e4804abb65bd95e10658cf153950317d4cacc239bab004a41",
+    "currentPath": "art/v61-reference/approved/reference-36.png"
+  },
+  {
+    "id": "37",
+    "name": "37_前20关教学展开态.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      852,
+      1846
+    ],
+    "currentSize": [
+      852,
+      1846
+    ],
+    "uploadedSHA": "0699a0d97bdea0f2da14a47e84740c9094dcf993cf01ef17dcf8e165a1c7a597",
+    "currentPath": "art/v61-reference/approved/reference-37.png"
+  },
+  {
+    "id": "38",
+    "name": "38_前20关教学收起态.png",
+    "matchesCurrentOriginalPixels": true,
+    "uploadedSize": [
+      934,
+      1684
+    ],
+    "currentSize": [
+      934,
+      1684
+    ],
+    "uploadedSHA": "f2eacdc14f5eb196f1b8daf37071d91aa2c9375dddae6cbc834605f558678e48",
+    "currentPath": "art/v61-reference/approved/reference-38.png"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "package_version": 2,
+  "version": "1.0.0",
+  "name": "mengshou-wechat-export",
+  "title": "萌兽微信自动分包",
+  "description": "微信构建完成后整理小游戏分包，并校验包体和项目身份。",
+  "author": "萌兽归园队",
+  "editor": "3.8.8",
+  "scripts": {},
+  "contributions": {
+    "builder": "./builder.js"
+  }
+}

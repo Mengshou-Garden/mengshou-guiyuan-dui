@@ -1,0 +1,64 @@
+{
+  "kind": "registered-rgb-jpeg-derivatives",
+  "version": 1,
+  "purpose": "Build-only opaque background encoding; original PNGs and UUIDs are retained.",
+  "encoding": {
+    "format": "JPEG",
+    "quality": 92,
+    "subsampling": "4:4:4",
+    "optimize": true,
+    "progressive": false,
+    "encoder": "Pillow",
+    "encoderVersion": "13.0.0"
+  },
+  "entries": {
+    "33d08689-fb57-4041-bbec-970b231e5944": {
+      "source": "assets/uimap/ground-4.png",
+      "sourceSha256": "2046d12297ddc403b79468ee74e1c260e193d689f9fc9cfa1acfe78ec3afbcac",
+      "sourceContentKey": "bd50f7202970dd3944ae1bf47626057edc940dbf24c4f9b3b04849f2a08fa4c3",
+      "file": "33d08689-fb57-4041-bbec-970b231e5944.jpg",
+      "sha256": "e8186a599b4ab4aebb984d93a297fd49a1db5bb8a7d8d81b7966dbf2af025846",
+      "bytes": 681147,
+      "width": 941,
+      "height": 1672,
+      "psnrDb": 39.4714,
+      "pixelIdentical": false
+    },
+    "b3b25d54-dc4e-4d36-b111-868b243b44b8": {
+      "source": "assets/uimap/ground-5.png",
+      "sourceSha256": "0b66572e865089032e72310581324df3483ced182056308f986daaa4daf6879c",
+      "sourceContentKey": "ab4e5701f663a31bc69fc5392a760f11d472133e5773343c5f18fba654095ece",
+      "file": "b3b25d54-dc4e-4d36-b111-868b243b44b8.jpg",
+      "sha256": "8af188e26a566da29d303ad06ad83175a65bdf2cbac955ebd1b1d0e4ccf078c7",
+      "bytes": 664335,
+      "width": 941,
+      "height": 1672,
+      "psnrDb": 39.8117,
+      "pixelIdentical": false
+    },
+    "0bc9de82-ad17-4217-878c-4818af3a436b": {
+      "source": "assets/uimap/ground-6.png",
+      "sourceSha256": "a5229f6cc5513f138b4fa4a9b6a59c33f12f2f2d1767bdc77b97a6180f22c6cc",
+      "sourceContentKey": "dbe7fee8fce3ac0bc5c4295256541d8529cada12cc1cdfbe203dfe1ed1986747",
+      "file": "0bc9de82-ad17-4217-878c-4818af3a436b.jpg",
+      "sha256": "b74984b3cecd88ed432f61abeb8d33683dc34fe83ced69263b67638966e908f9",
+      "bytes": 720136,
+      "width": 941,
+      "height": 1672,
+      "psnrDb": 39.1289,
+      "pixelIdentical": false
+    },
+    "cb49443d-2ef0-4d30-a5a1-95b24e4f5bff": {
+      "source": "assets/resources/home-v52/home-v52.png",
+      "sourceSha256": "9bce22984f6cf53e7115325c1aed0733b46fcf3ed7c0cf343f78135524bc79f6",
+      "sourceContentKey": "820f266362a2364183a258564e0ca5e12e284487fb40d237f7bc960071ef8f2f",
+      "file": "cb49443d-2ef0-4d30-a5a1-95b24e4f5bff.jpg",
+      "sha256": "323ca5fb2c318442d0b9dccdde7bd540850afc1dc6a2e34ea03cfc856b707876",
+      "bytes": 631423,
+      "width": 916,
+      "height": 1717,
+      "psnrDb": 39.839,
+      "pixelIdentical": false
+    }
+  }
+}

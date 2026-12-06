@@ -1,0 +1,251 @@
+{
+  "generatedWith": "image_gen.imagegen",
+  "reference": "approved/reference-29.png",
+  "layout": {
+    "columns": 4,
+    "rows": 3,
+    "cell": [
+      512,
+      288
+    ],
+    "size": [
+      2048,
+      864
+    ],
+    "slot0": "Original forest-postman remains the approved reference-29 illustration"
+  },
+  "derivation": "Only transparent-padding crop, proportional resize, and atlas packing; source images are preserved intact.",
+  "assets": [
+    {
+      "id": "mint-sprout",
+      "index": 1,
+      "sourceFile": "mint-sprout.png",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "alphaBounds": [
+        0,
+        49,
+        1474,
+        1024
+      ],
+      "sourceSHA256": "68f162ebeadb9d9f35a5c1c08a1a1707b61da68095cd5df0b76362500795814f",
+      "artDirection": {
+        "id": "mint-sprout",
+        "label": "薄荷新芽",
+        "brief": "the same rounded bus as reference, mint jade body #62AF95 and pale cream green #E2F1CB accents, a small sprouting leaf motif"
+      }
+    },
+    {
+      "id": "sunflower",
+      "index": 2,
+      "sourceFile": "sunflower.png",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "alphaBounds": [
+        0,
+        65,
+        1522,
+        1002
+      ],
+      "sourceSHA256": "a495cbc344c0cfcb3f7b6fec4400ef1314153498be3604b0b245e8b253965502",
+      "artDirection": {
+        "id": "sunflower",
+        "label": "向日葵",
+        "brief": "the same rounded bus as reference, warm sunflower yellow body #E6B443, leaf green #5C8247 trim, small sunflower emblem"
+      }
+    },
+    {
+      "id": "river-breeze",
+      "index": 3,
+      "sourceFile": "river-breeze.png",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "alphaBounds": [
+        140,
+        29,
+        1514,
+        1016
+      ],
+      "sourceSHA256": "8af9a9deed863c4bc8307639c8dd5a5afec49ea6d4e21854e6ce6fcd8b743cfe",
+      "artDirection": {
+        "id": "river-breeze",
+        "label": "河湾微风",
+        "brief": "the same rounded bus as reference, muted turquoise body #4F9DA9 and ivory mint #DFF4E5 accents, elegant small water wave motif"
+      }
+    },
+    {
+      "id": "peach-cloud",
+      "index": 4,
+      "sourceFile": "peach-cloud.png",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "alphaBounds": [
+        0,
+        27,
+        1432,
+        1024
+      ],
+      "sourceSHA256": "0ee6819d53d2d25728cd920ae69acbd1a769d3ecbe559243d80835474c0ea818",
+      "artDirection": {
+        "id": "peach-cloud",
+        "label": "桃色云朵",
+        "brief": "the same rounded bus as reference, warm peach pink body #D98E82 and soft cream #FFF0DA accents, a small puffy cloud emblem"
+      }
+    },
+    {
+      "id": "pine-night",
+      "index": 5,
+      "sourceFile": "pine-night.png",
+      "sourceSize": [
+        1312,
+        1199
+      ],
+      "alphaBounds": [
+        0,
+        19,
+        1282,
+        1179
+      ],
+      "sourceSHA256": "2f76d0fd99b56316be22625c0e8fdec19863dee5169ba256e68ee447de9aa9b2",
+      "artDirection": {
+        "id": "pine-night",
+        "label": "松林夜行",
+        "brief": "the same rounded bus as reference, deep pine blue green body #496B78 and warm pale gold #E7CB7A trim, small pine tree and crescent motif"
+      }
+    },
+    {
+      "id": "autumn-harvest",
+      "index": 6,
+      "sourceFile": "autumn-harvest.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        0,
+        21,
+        1244,
+        1254
+      ],
+      "sourceSHA256": "e62f7e73fb118769ee4b3ba39e08c6c22ae878cf248fd9c091226c6d2b79ceb9",
+      "artDirection": {
+        "id": "autumn-harvest",
+        "label": "秋收礼车",
+        "brief": "the same rounded bus as reference, autumn russet body #B56F49, golden cream #F4D792 accents, small wheat and maple leaf motifs"
+      }
+    },
+    {
+      "id": "snow-valley",
+      "index": 7,
+      "sourceFile": "snow-valley.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        0,
+        53,
+        1174,
+        1236
+      ],
+      "sourceSHA256": "10e2705b2b55466d86c53b75cd99b3ea0b60436bf17dbe1c8d3dc8f56bed50bc",
+      "artDirection": {
+        "id": "snow-valley",
+        "label": "雪谷来信",
+        "brief": "the same rounded bus as reference, soft frosty blue body #8EAEC4 and warm white #F6EBDD accents, small envelope and snowflake emblem"
+      }
+    },
+    {
+      "id": "starlight-platform",
+      "index": 8,
+      "sourceFile": "starlight-platform.png",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "alphaBounds": [
+        0,
+        33,
+        1517,
+        1024
+      ],
+      "sourceSHA256": "5400ea1dd5bb620ee4ea1c1db45823b42aa1ea266fa2cbaf878693625d749c92",
+      "artDirection": {
+        "id": "starlight-platform",
+        "label": "星光站台",
+        "brief": "a low circular raised display platform ONLY, without a bus, made from twilight lavender blue #69649A painted wood with pale golden #F5DB8F star inlays and rounded gilded edge, the same perspective and material finish as the bus display pedestal"
+      }
+    },
+    {
+      "id": "orchard-platform",
+      "index": 9,
+      "sourceFile": "orchard-platform.png",
+      "sourceSize": [
+        1536,
+        1024
+      ],
+      "alphaBounds": [
+        25,
+        9,
+        1502,
+        1024
+      ],
+      "sourceSHA256": "8d3d6b44c081b08b00ba6f7c0ea3ca61b804e8c2e5dedd6ca51ca6c9d06b12cf",
+      "artDirection": {
+        "id": "orchard-platform",
+        "label": "果园站台",
+        "brief": "a low circular raised display platform ONLY, without a bus, painted orchard green #77964C with honey golden #E6B96B rounded trim and small apple and leaf inlays, same camera perspective as the bus display pedestal"
+      }
+    },
+    {
+      "id": "park-anniversary-cheer",
+      "index": 10,
+      "sourceFile": "park-anniversary-cheer.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        1244,
+        1254
+      ],
+      "sourceSHA256": "c34cf55a6b94a1ff35a49d475a8b849c9408c69cbfdfb095ff5b7b0818f27ee6",
+      "artDirection": {
+        "id": "park-anniversary-cheer",
+        "label": "周年庆欢呼",
+        "brief": "an isolated celebratory burst of charming gold stars, jade green leaves, yellow flower petals and warm golden ribbons framing a clean empty centre. No people, no animals, no bus, no words. Cuddly polished dimensional game effect asset."
+      }
+    },
+    {
+      "id": "homecoming-frame",
+      "index": 11,
+      "sourceFile": "homecoming-frame.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        0,
+        16,
+        1238,
+        1254
+      ],
+      "sourceSHA256": "31caa1d0a2af0559f88d7b83a2e69268d8ad7bb65f39e002faadbac506660aa2",
+      "artDirection": {
+        "id": "homecoming-frame",
+        "label": "归园纪念相框",
+        "brief": "one isolated rounded rectangular landscape photo frame made of warm honey brown wood with gold rim and three small green leaf clusters with cream daisies, the entire inner rectangle transparent and empty, frontal flat view for placing a real photo inside. No scene, no text, no photograph."
+      }
+    }
+  ]
+}

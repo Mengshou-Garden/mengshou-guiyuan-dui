@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "project": "萌兽归园队",
+  "release": "120关扩展",
+  "date": "2026-11-20",
+  "timezone": "Asia/Shanghai",
+  "source": {
+    "method": "GPT内置imagegen",
+    "authorization": "用户要求按当前风格补齐新增素材，并使用GPT内置生成完成。",
+    "style_reference": "assets/uimap/ground-3.jpg",
+    "instruction_summary": "三张独立竖屏章地图背景，不含文字、数字、路线或关卡节点；中央留空，准确标题、路径和控件由程序叠加。此处为生产意图摘要，不冒充原始完整提示词。",
+    "rights_status": "记录生成来源和用户授权；不据此保证版权归属或独占性。"
+  },
+  "assets": [
+    {
+      "asset_id": "MAP_CHAPTER_04_V01",
+      "chapter": 4,
+      "levels": [
+        61,
+        80
+      ],
+      "title": "山谷接力",
+      "file": "assets/uimap/ground-4.png",
+      "meta_file": "assets/uimap/ground-4.png.meta",
+      "bytes": 2764995,
+      "sha256": "2046d12297ddc403b79468ee74e1c260e193d689f9fc9cfa1acfe78ec3afbcac",
+      "meta_sha256": "a45ea2d142635e1a5f4989c7179dc08e7b150d18b48b6af7fb54b13f9d27f13f",
+      "format": "PNG",
+      "pixel_mode": "RGB",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "opaque": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "render_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "logical_viewport": [
+        360,
+        640
+      ],
+      "trim": "none",
+      "bundle": "uimap",
+      "load_key": "ground-4/spriteFrame",
+      "uuid": "33d08689-fb57-4041-bbec-970b231e5944",
+      "usage": "章节选关地图背景，不参与核心规则判定；程序独立叠加路线、等级、解锁状态、标题和导航。",
+      "theme": "青翠山谷、木桥、溪流与救援营地，暖光，中央开阔草地。",
+      "generation": "由总控使用GPT内置imagegen独立生成，未在本验收中重采样或编辑。",
+      "rgba_estimated_bytes": 6293408,
+      "checks": {
+        "image_decode": true,
+        "opaque": true,
+        "frame_dimensions": true,
+        "center_pivot": true,
+        "trim_none": true,
+        "image_texture_redirect": true,
+        "frame_texture_redirect": true,
+        "uuid_unique": true,
+        "frame_uuid": true,
+        "wrap_clamp": true,
+        "uv": true,
+        "positions": true
+      }
+    },
+    {
+      "asset_id": "MAP_CHAPTER_05_V01",
+      "chapter": 5,
+      "levels": [
+        81,
+        100
+      ],
+      "title": "百兽调度",
+      "file": "assets/uimap/ground-5.png",
+      "meta_file": "assets/uimap/ground-5.png.meta",
+      "bytes": 2777700,
+      "sha256": "0b66572e865089032e72310581324df3483ced182056308f986daaa4daf6879c",
+      "meta_sha256": "6af90c6e636279b6229cc846c8d3bc6f5e9b788fb79f2ff2bbf5bfd9424d9c3e",
+      "format": "PNG",
+      "pixel_mode": "RGB",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "opaque": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "render_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "logical_viewport": [
+        360,
+        640
+      ],
+      "trim": "none",
+      "bundle": "uimap",
+      "load_key": "ground-5/spriteFrame",
+      "uuid": "b3b25d54-dc4e-4d36-b111-868b243b44b8",
+      "usage": "章节选关地图背景，不参与核心规则判定；程序独立叠加路线、等级、解锁状态、标题和导航。",
+      "theme": "森林、湿地与草原交汇的转运营地，中央开阔草地。",
+      "generation": "由总控使用GPT内置imagegen独立生成，未在本验收中重采样或编辑。",
+      "rgba_estimated_bytes": 6293408,
+      "checks": {
+        "image_decode": true,
+        "opaque": true,
+        "frame_dimensions": true,
+        "center_pivot": true,
+        "trim_none": true,
+        "image_texture_redirect": true,
+        "frame_texture_redirect": true,
+        "uuid_unique": true,
+        "frame_uuid": true,
+        "wrap_clamp": true,
+        "uv": true,
+        "positions": true
+      }
+    },
+    {
+      "asset_id": "MAP_CHAPTER_06_V01",
+      "chapter": 6,
+      "levels": [
+        101,
+        120
+      ],
+      "title": "归园庆典",
+      "file": "assets/uimap/ground-6.png",
+      "meta_file": "assets/uimap/ground-6.png.meta",
+      "bytes": 2786538,
+      "sha256": "a5229f6cc5513f138b4fa4a9b6a59c33f12f2f2d1767bdc77b97a6180f22c6cc",
+      "meta_sha256": "ef8c117c44e09a465030a65753a8c031bb13b3ded272c879d501042445b5034c",
+      "format": "PNG",
+      "pixel_mode": "RGB",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "opaque": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "render_rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "logical_viewport": [
+        360,
+        640
+      ],
+      "trim": "none",
+      "bundle": "uimap",
+      "load_key": "ground-6/spriteFrame",
+      "uuid": "0bc9de82-ad17-4217-878c-4818af3a436b",
+      "usage": "章节选关地图背景，不参与核心规则判定；程序独立叠加路线、等级、解锁状态、标题和导航。",
+      "theme": "夕阳归园庆典、彩旗与灯笼、园区营地，中央开阔草地。",
+      "generation": "由总控使用GPT内置imagegen独立生成，未在本验收中重采样或编辑。",
+      "rgba_estimated_bytes": 6293408,
+      "checks": {
+        "image_decode": true,
+        "opaque": true,
+        "frame_dimensions": true,
+        "center_pivot": true,
+        "trim_none": true,
+        "image_texture_redirect": true,
+        "frame_texture_redirect": true,
+        "uuid_unique": true,
+        "frame_uuid": true,
+        "wrap_clamp": true,
+        "uv": true,
+        "positions": true
+      }
+    }
+  ],
+  "static_validation": {
+    "status": "passed",
+    "engine_render_status": "不在本登记静态验收范围内，由总控运行态证据另行记录。",
+    "original_locked_pngs_unchanged": 31,
+    "mission_position_nodes_checked": 863,
+    "mission_count_checked": 120,
+    "mission_position_ranges": [
+      [
+        0.11,
+        0.89
+      ],
+      [
+        0.09,
+        0.91
+      ]
+    ],
+    "max_vehicle_count": 4,
+    "max_queue_count": 15,
+    "capacity_seven_text_metrics": [
+      {
+        "text": "7座 · 余0",
+        "width_px": 143.6875,
+        "font_px": 34,
+        "box_width_px": 211,
+        "height_bbox_px": 34
+      },
+      {
+        "text": "7座 · 余1",
+        "width_px": 143.6875,
+        "font_px": 34,
+        "box_width_px": 211,
+        "height_bbox_px": 34
+      },
+      {
+        "text": "7座 · 余2",
+        "width_px": 143.6875,
+        "font_px": 34,
+        "box_width_px": 211,
+        "height_bbox_px": 34
+      },
+      {
+        "text": "7座 · 余3",
+        "width_px": 143.6875,
+        "font_px": 34,
+        "box_width_px": 211,
+        "height_bbox_px": 34
+      },
+      {
+        "text": "7座 · 余4",
+        "width_px": 143.6875,
+        "font_px": 34,
+        "box_width_px": 211,
+        "height_bbox_px": 34
+      },
+      {
+        "text": "7座 · 余5",
+        "width_px": 143.6875,
+        "font_px": 34,
+        "box_width_px": 211,
+        "height_bbox_px": 34
+      },
+      {
+        "text": "7座 · 余6",
+        "width_px": 143.6875,
+        "font_px": 34,
+        "box_width_px": 211,
+        "height_bbox_px": 34
+      }
+    ]
+  },
+  "totals": {
+    "files": 3,
+    "bytes": 8329233,
+    "rgba_estimated_bytes": 18880224
+  }
+}

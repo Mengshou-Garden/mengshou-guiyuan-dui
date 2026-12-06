@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#243f32">
+  <title>萌兽归园队 · 最新效果图逐页对照</title>
+  <link rel="stylesheet" href="review.css">
+  <script defer src="review.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="title-row"><div><p class="eyebrow">萌兽归园队 · R7</p><h1>最新效果图，逐页对照</h1></div><a class="game-link" href="../">进入游戏 <span aria-hidden="true">↗</span></a></div>
+    <p class="intro">38 张基准图与 4 张补充状态图。每页可以对照布局、查看独立图块，以及检查按钮位置。</p>
+    <p class="scope">左侧为本次上传的原始 PNG；右侧展示当前生产代码的组件排版（离线），文字度量为近似，真实 3D 场景不包含在这些排版图中。</p>
+  </header>
+  <nav class="toolbar" aria-label="对照页面">
+    <button id="previous" aria-label="上一页">‹</button><label class="page-label" for="page">页面</label><select id="page" aria-label="选择页面"></select><button id="next" aria-label="下一页">›</button>
+    <div class="modes" role="group" aria-label="查看方式"><button data-mode="side" aria-pressed="true">左右对照</button><button data-mode="overlay" aria-pressed="false">叠图对照</button><button data-mode="parts" aria-pressed="false">拆分组件</button></div>
+  </nav>
+  <main>
+    <div class="page-heading"><div><p id="category" class="eyebrow"></p><h2 id="heading">正在读取对照资料…</h2></div><p id="counts" class="counts"></p></div>
+    <p id="page-note" class="page-note"></p>
+    <section id="comparison" class="comparison" aria-label="效果图与组件排版">
+      <figure id="reference-figure"><figcaption><span>01</span> 最新效果图</figcaption><div class="viewport"><img id="reference" alt="最新效果图"><div id="reference-hotspots" class="hotspots" aria-hidden="true"></div></div></figure>
+      <figure id="actual-figure"><figcaption><span>02</span> 代码组件排版 <small>离线</small></figcaption><div class="viewport"><img id="actual" alt="当前生产代码的组件排版"><div id="actual-hotspots" class="hotspots" aria-hidden="true"></div></div></figure>
+    </section>
+    <section id="overlay-panel" hidden aria-label="叠图对照">
+      <div class="overlay-tools"><label for="opacity">代码排版透明度</label><input id="opacity" type="range" min="0" max="100" value="50"><output id="opacity-value" for="opacity">50%</output></div>
+      <div class="viewport overlay-viewport"><img id="overlay-reference" alt="底层：最新效果图"><img id="overlay-actual" alt="上层：当前代码组件排版" style="opacity:.5"></div>
+      <p class="hint">左右键可以翻页。拖动透明度检查卡片边缘、间距、图标与按钮的偏移。</p>
+    </section>
+    <section id="parts-panel" hidden aria-label="拆分组件">
+      <div class="parts-tools"><label for="type">类型</label><select id="type"><option value="all">全部</option><option value="Sprite">独立图块</option><option value="Label">实时文字</option><option value="Button">按钮与触控</option><option value="Graphics">绘制与遮罩</option></select><input id="search" type="search" placeholder="搜索组件名称或文字" aria-label="搜索组件"></div>
+      <p class="hint">图块按生产代码的原图坐标展示。静态圆角、叶片轮廓已拆为连续透明 PNG；背景角部修复片单独保留，动态照片与滚动区域继续使用实时遮罩。</p>
+      <div id="parts" class="parts"></div>
+    </section>
+    <div class="inspect-bar"><label><input id="hotspots" type="checkbox"> 显示代码按钮热区</label><a id="page-data" href="">查看本页坐标</a></div>
+    <aside id="browser-proof" hidden><div><p class="eyebrow">浏览器实拍</p><h3>首页已实际打开</h3><p>最新首页在 WebGL 启动前显示，6 个按钮区域连接 4 个入口。点击图片查看本轮浏览器截图。</p></div><a href="images/home-browser.jpg" target="_blank" rel="noopener"><img src="images/home-browser.jpg" alt="本轮浏览器实际显示的首页"></a></aside>
+    <p id="error" role="alert" hidden></p>
+  </main>
+  <footer>原图切片与布局来自同一份生产代码。对照页用于发现差异，不代表 GPU 或微信真机已通过 1∶1 验收。<a href="manifest.json">查看对照清单</a></footer>
+</body>
+</html>

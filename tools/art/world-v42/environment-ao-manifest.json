@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "path": "assets/resources/world-v42/environment-ao.json",
+  "bytes": 151734,
+  "sha256": "0ccf9e6de332169c94eaa86955faf3119be493fd883f2d3ce8add54ca98717b9",
+  "generator": "tools/art/world-v42/bake-environment-ao.py",
+  "source": "actual WorldV4ModelFactory prototype geometry; 32 cosine hemisphere BVH rays, finite-radius distance-weighted occlusion; applies in runtime vertex colors",
+  "lightingScope": "Fixed-sun ReferenceSurface plus these same geometric AO bytes. Not a GPU or device test. No extra offline lighting.",
+  "encoding": "one visibility byte per vertex, base64-u8",
+  "gamma": "Cocos 3.8.8: decoded vertex display color squared, apply linear AO, encode square root",
+  "prototypes": {
+    "cottage": {
+      "hash": "fnv1a32:384ac96f",
+      "vertices": 23687,
+      "uniqueSamples": 15094,
+      "raysPerSample": 32,
+      "radius": 2.1,
+      "minimumLinear": 0.38,
+      "actualMin": 0.3803921568627451,
+      "meanLinear": 0.6607974755740098,
+      "actualMax": 1.0
+    },
+    "garage": {
+      "hash": "fnv1a32:293171a8",
+      "vertices": 16350,
+      "uniqueSamples": 9489,
+      "raysPerSample": 32,
+      "radius": 2.1,
+      "minimumLinear": 0.38,
+      "actualMin": 0.3803921568627451,
+      "meanLinear": 0.6070926425616118,
+      "actualMax": 1.0
+    },
+    "treehouse": {
+      "hash": "fnv1a32:732c96bf",
+      "vertices": 25102,
+      "uniqueSamples": 19600,
+      "raysPerSample": 32,
+      "radius": 0.95,
+      "minimumLinear": 0.57,
+      "actualMin": 0.5725490196078431,
+      "meanLinear": 0.8221700950318778,
+      "actualMax": 1.0
+    },
+    "pool": {
+      "hash": "fnv1a32:aaef9ecb",
+      "vertices": 9430,
+      "uniqueSamples": 7545,
+      "raysPerSample": 32,
+      "radius": 2.1,
+      "minimumLinear": 0.38,
+      "actualMin": 0.3803921568627451,
+      "meanLinear": 0.7376624456781652,
+      "actualMax": 1.0
+    },
+    "tree": {
+      "hash": "fnv1a32:95be8f33",
+      "vertices": 6724,
+      "uniqueSamples": 6660,
+      "raysPerSample": 32,
+      "radius": 0.95,
+      "minimumLinear": 0.57,
+      "actualMin": 0.5725490196078431,
+      "meanLinear": 0.822883787661406,
+      "actualMax": 1.0
+    },
+    "near-tree-0": {
+      "hash": "fnv1a32:11fcccf1",
+      "vertices": 6724,
+      "uniqueSamples": 6660,
+      "raysPerSample": 32,
+      "radius": 0.95,
+      "minimumLinear": 0.57,
+      "actualMin": 0.5764705882352941,
+      "meanLinear": 0.8253403086398152,
+      "actualMax": 1.0
+    },
+    "near-tree-1": {
+      "hash": "fnv1a32:95be8f33",
+      "vertices": 6724,
+      "uniqueSamples": 6660,
+      "raysPerSample": 32,
+      "radius": 0.95,
+      "minimumLinear": 0.57,
+      "actualMin": 0.5725490196078431,
+      "meanLinear": 0.822883787661406,
+      "actualMax": 1.0
+    },
+    "near-tree-2": {
+      "hash": "fnv1a32:9e7c6c47",
+      "vertices": 6724,
+      "uniqueSamples": 6660,
+      "raysPerSample": 32,
+      "radius": 0.95,
+      "minimumLinear": 0.57,
+      "actualMin": 0.5725490196078431,
+      "meanLinear": 0.8232173892757578,
+      "actualMax": 1.0
+    },
+    "near-tree-3": {
+      "hash": "fnv1a32:b28b82f2",
+      "vertices": 8878,
+      "uniqueSamples": 8802,
+      "raysPerSample": 32,
+      "radius": 0.95,
+      "minimumLinear": 0.57,
+      "actualMin": 0.5725490196078431,
+      "meanLinear": 0.8145479683200156,
+      "actualMax": 1.0
+    },
+    "far-tree": {
+      "hash": "fnv1a32:a6c0b657",
+      "vertices": 2928,
+      "uniqueSamples": 2880,
+      "raysPerSample": 32,
+      "radius": 0.95,
+      "minimumLinear": 0.57,
+      "actualMin": 0.5725490196078431,
+      "meanLinear": 0.856533269045323,
+      "actualMax": 1.0
+    }
+  }
+}

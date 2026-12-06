@@ -1,0 +1,42 @@
+[
+  {
+    "key": "campaign-chapter-scenes",
+    "prompt": "Use case: background-extraction. Game production asset. Reference image is an approved screen; extract/faithfully recreate only the illustrated chapter scenes into one clean 3-column by 2-row sprite atlas, 1536x1024 landscape, six equal rectangular 512x512 cells, no gutters, no lettering, no UI, no icons, no borders. Each cell fills its bounds with a complete warm polished cartoon 3D miniature landscape matching the reference's exact animal/material style. Top-left: first chapter, green cream rescue bus at wooden paw gate with one cream bunny, one brown monkey, one penguin together. Top-middle: ice-blue snowy wetland and penguin on ice. Top-right: warm green savannah, one giraffe and acacia. Bottom-left: rocky green valley with waterfall and wood footbridge. Bottom-middle: blue-green wetland with one otter and reeds. Bottom-right: orange sunset woodland rescue station with green bus. Preserve the reference's vivid spring green/gold, soft dimensional animals, stone, flowers and roofs. These are landscape thumbnail assets, not a screen mockup. No text or interface anywhere.",
+    "sourceFile": "campaign-chapter-scenes.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 2734733
+  },
+  {
+    "key": "campaign-map-scenery",
+    "prompt": "Use case: precise-object-edit. Edit the approved game screen into its CLEAN ENVIRONMENT BACKGROUND only. Preserve the forest, foliage borders, bus shelter, animal trio, cottage, stepping-stone serpentine road, pond, waterfall, bridge, tree and bottom flowers at exactly the same relative positions, camera, colours, lighting and style. Remove all logo/branding, chapter title plaque, star/count plaque, 20 numbered circular level buttons and locks/stars, bottom two action buttons and all text. Seamlessly reveal natural scenery underneath each removed UI element. Keep the road as a continuous natural road with no circular placeholder marks. Keep sky and forest at the top, and a quiet cream-to-grass space at the bottom for native buttons. Output portrait environment at same aspect as source around 1024x2000. Absolutely no interface, text, numbers, circles, logos, watermarks. The environment will be behind separately rendered live Cocos controls. Do not recompose the map.",
+    "sourceFile": "campaign-map-scenery.png",
+    "size": [
+      898,
+      1751
+    ],
+    "bytes": 2457538
+  },
+  {
+    "key": "campaign-victory-scenery",
+    "prompt": "Use case: precise-object-edit. Extract the CLEAN SCENERY from this approved game success screen, preserving its exact lush forest entrance, wood paw gate, right cottage, stream left, and joyous cream rabbit, penguin and brown monkey in the central foreground. Maintain camera, subject identities, lighting, palette and vertical composition. Remove the top logo, rescue-success title plaque, three gold stars, all plaques with text, all lower statistics/reward cards and all action buttons. Preserve the cream softly glowing lower region, seamless and empty for native text and controls. Remove any letters from the gate sign but keep the wooden sign shape empty. Do not add any interface or letters, symbols, words, text or numbers. Output clean portrait background at approximately 1024x2219. This is a real native game's scenery texture; no screenshot controls remain.",
+    "sourceFile": "campaign-victory-scenery.png",
+    "size": [
+      852,
+      1846
+    ],
+    "bytes": 2044377
+  },
+  {
+    "key": "campaign-cosmetic-stage",
+    "prompt": "Use case: background-extraction. Create one clean landscape game stage asset from the approved shop reference. Extract ONLY the central wooden circular display platform, green-roof timber bus shelter, glowing paw lamps, forest garden surroundings and sky. Keep camera and style exactly as reference. Remove the BUS completely leaving the entire round raised wooden stage EMPTY for separately rendered vehicle sprites. Exclude all UI: no logo, no title, no tab bar, no labels, no cards, no text, no buttons. Frame the complete platform and both supporting wooden posts naturally in a wide 1536x1024 rectangle, with the stage occupying the lower half. Bright warm polished cartoon 3D game art with no perspective distortion. No extra vehicles, no creatures, no watermark.",
+    "sourceFile": "campaign-cosmetic-stage.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 2322995
+  }
+]

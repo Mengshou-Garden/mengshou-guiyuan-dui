@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>萌兽归园队 · 动物转运站</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>
+    // Creator 3.8.8 的 Web 渲染器最多采用二倍 CSS 像素。扩大布局视口，
+    // 在三倍屏上以实物大小显示 1080 画板，触点仍使用浏览器原生坐标。
+    (() => {
+      if (!window.matchMedia('(pointer: coarse)').matches || !window.visualViewport) return;
+      const shortSide = Math.min(screen.width, screen.height);
+      if (!shortSide) return;
+      const factor = Math.min(window.devicePixelRatio / 2, 1080 / (shortSide * 2));
+      if (factor <= 1) return;
+      document.querySelector('meta[name="viewport"]').content =
+        'width=device-width, initial-scale=' + 1 / factor + ', viewport-fit=cover';
+    })();
+  </script>
+  <meta name="theme-color" content="#295840">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" type="image/png" href="rescue-icon.png">
+  <link rel="apple-touch-icon" href="rescue-icon.png">
+  <link rel="stylesheet" href="<%= cssUrl %>">
+  <style>body{background:#294d39}canvas{touch-action:none}</style>
+</head>
+<body>
+  <div id="GameDiv" cc_exact_fit_screen="true">
+    <div id="Cocos3dGameContainer">
+      <canvas id="GameCanvas" tabindex="0" aria-label="萌兽归园队，动物救援运输游戏" oncontextmenu="event.preventDefault()"></canvas>
+    </div>
+  </div>
+  <%- include(cocosTemplate, {}) %>
+</body>
+</html>

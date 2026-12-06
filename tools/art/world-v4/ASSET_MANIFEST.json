@@ -1,0 +1,190 @@
+{
+  "version": "4.2",
+  "project": "萌兽归园队",
+  "sourceKind": "original_volumetric_geometry_and_packed_blender_meshes_with_generated_surface_textures",
+  "thirdPartyMeshDependencies": [],
+  "rasterConceptArtUsedAsRuntimeWorld": false,
+  "runtimeEngine": "Cocos Creator 3.8.8",
+  "material": {
+    "opaque": "ReferenceSurface derived from actual Cocos 3.8.8 builtin-unlit Effect binding",
+    "transparent": "actual transparent technique 1 with authored vertex alpha",
+    "shading": "runtime world-normal wrapped sun + hemisphere ambient + roughness highlights + distance fog",
+    "colorSpace": "Cocos 3.8.8 c*c and sqrt(c)",
+    "environmentAO": "10 prototype signed per-vertex visibility resources",
+    "terrain": "separate seamless grass-ground texture with world-space repetition",
+    "contactShadows": "terrain-aligned alpha geometry plus fixed-sun near-canopy projection"
+  },
+  "sources": [
+    "assets/scripts/world/v4/WorldV4Geometry.ts",
+    "assets/scripts/world/v4/WorldV4Models.ts",
+    "assets/scripts/world/v4/WorldV4Navigation.ts",
+    "assets/scripts/world/v4/WorldV4View.ts",
+    "assets/scripts/world/v42/ReferenceSurface.ts",
+    "assets/scripts/world/v42/ReferenceEnvironmentAO.ts",
+    "assets/scripts/world/v42/ReferenceHeroes.ts",
+    "assets/scripts/world/v42/ReferenceShowcases.ts",
+    "assets/scripts/world/v42/ReferenceInterior.ts",
+    "assets/resources/world-v42/heroes.json",
+    "assets/resources/world-v42/environment-ao.json",
+    "assets/resources/world-v42/surface-atlas.jpg",
+    "assets/resources/world-v42/grass-ground.jpg"
+  ],
+  "groups": [
+    {
+      "id": "companions",
+      "models": [
+        "rabbit",
+        "monkey",
+        "penguin"
+      ],
+      "generation": "WorldV4ModelFactory.animal",
+      "variants": [
+        "resident",
+        "wild-rescue",
+        "adult-passenger",
+        "baby-passenger"
+      ],
+      "animation": [
+        "idle",
+        "walk",
+        "celebrate",
+        "task",
+        "boarding"
+      ]
+    },
+    {
+      "id": "ranger",
+      "models": [
+        "straw-hat-ranger"
+      ],
+      "generation": "WorldV4ModelFactory.ranger",
+      "animation": [
+        "idle",
+        "walk",
+        "work"
+      ]
+    },
+    {
+      "id": "vehicle",
+      "models": [
+        "cream-and-green-rescue-bus"
+      ],
+      "generation": "WorldV4ModelFactory.vehicle",
+      "modules": [
+        "winchGuard",
+        "tyres",
+        "careKit",
+        "rack",
+        "cooler",
+        "tools",
+        "ramp"
+      ],
+      "animation": [
+        "wheel-spin",
+        "front-wheel-steer",
+        "hinged-door"
+      ]
+    },
+    {
+      "id": "homes",
+      "models": [
+        "garage",
+        "rabbit-cottage",
+        "monkey-treehouse",
+        "penguin-pool"
+      ],
+      "generation": "WorldV4ModelFactory.world",
+      "upgradeDecorationLevels": [
+        2,
+        5,
+        8
+      ]
+    },
+    {
+      "id": "environment",
+      "models": [
+        "continuous-ground",
+        "warm-sand-road",
+        "stream",
+        "cove-water",
+        "shore-rock",
+        "near-tree",
+        "far-canopy",
+        "fern",
+        "flower",
+        "fence",
+        "lantern"
+      ],
+      "generation": "WorldV4ModelFactory.world",
+      "streamingChunkSize": [
+        20,
+        20
+      ]
+    },
+    {
+      "id": "mission-props",
+      "models": [
+        "fallen-log",
+        "rescue-cart",
+        "repair-bridge",
+        "pulley",
+        "winch-rope",
+        "floating-platform",
+        "permanent-float-link",
+        "supplies",
+        "anchor",
+        "light",
+        "beacon",
+        "toy"
+      ],
+      "generation": "WorldV4ModelFactory.world",
+      "coordinates": "WorldV4Content targets + WorldV4Navigation shared placements"
+    },
+    {
+      "id": "home-decorations",
+      "models": [
+        "bench",
+        "planter",
+        "lantern",
+        "fence"
+      ],
+      "generation": "WorldV4ModelFactory.decoration",
+      "placement": "WorldV4Content WORLD_V4_DECOR_SLOTS"
+    }
+  ],
+  "offlineEvidence": {
+    "exporter": "tools/art/world-v4/export-meshes.mjs",
+    "renderer": "tools/art/world-v4/render_actual_meshes.py",
+    "source": "actual generated runtime buffers and hierarchy transforms",
+    "extraLighting": false,
+    "isCocosScreenshot": false,
+    "isRuntimePerformanceMeasurement": false,
+    "inspectionProgress": {
+      "camp": "L1 vehicle plus unlocked residents, explicitly controlled art state",
+      "garage": "L4/winch",
+      "pets": "L4/monkey",
+      "newPlayer": "separate actual createV4State snapshot"
+    },
+    "camera": {
+      "verticalFovDegrees": 46,
+      "introPitchDegrees": 25,
+      "introDistance": 30,
+      "normalFollowDistance": 34.4,
+      "normalPitchDegrees": 35,
+      "introLook": {
+        "x": 0,
+        "y": 0.85,
+        "z": 31.4
+      },
+      "garageFov": 40,
+      "petsFov": 38
+    },
+    "limitations": [
+      "Not GPU, WeChat or phone validation",
+      "Inspection stage is not gameplay scene",
+      "Coincident opposite faces camera-culled only to match actual raster backface handling",
+      "Shader color equation and same assets are approximated offline; actual texture filtering, alpha ordering and GPU behavior remain unverified",
+      "Concept-art 1:1 quality acceptance remains pending"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+
+#///////////////////////////
+# Cocos Creator Project
+#///////////////////////////
+
+/library/
+/temp/
+/local/
+/build/
+/profiles/
+/native/engine/android/**/*/assets
+
+#//////////////////////////
+# NPM
+#//////////////////////////
+node_modules/
+
+#//////////////////////////
+# VSCode
+#//////////////////////////
+.vscode/
+
+#//////////////////////////
+# WebStorm
+#//////////////////////////
+.idea/
+
+# 本机配置和微信平台凭据
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+project.private.config.json
+project.config.json
+/settings/v2/packages/information.json
+~$*
+
+# Python 资产与打包工具缓存
+__pycache__/
+*.py[cod]
+
+*.local.json
+node_modules/
+*.key
+*.cert
+*.cer
+/build-notes/
+/.creator/
+/settings/v2/packages/wechatgame.json

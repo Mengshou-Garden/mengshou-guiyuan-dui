@@ -1,0 +1,40 @@
+{
+  "kind": "v61-first-screen-texture-tier",
+  "version": 2,
+  "scope": "Reference 02 loading scenery, original brand title and native nine-slice controls; no flattened UI screen.",
+  "encoding": {
+    "background": "JPEG Q88 4:4:4 baseline, Lanczos 576x1248",
+    "logo": "unchanged registered PNG",
+    "encoder": "Pillow",
+    "encoderVersion": "13.0.0"
+  },
+  "files": [
+    {
+      "file": "brand-art.jpg",
+      "source": "art/v61-reference/loading/loading-scenery.png",
+      "sourceSHA256": "1ef37330b46a9e547d73b59d8c0a23aa653e2d0d3106bc9ee75b9a03e5baa54c",
+      "sha256": "813c8cf159ffbaf55eedd43362c5c1ce7cf8fa35ea98fc2d85ba8baaf7e4de7f",
+      "bytes": 270749,
+      "width": 576,
+      "height": 1248
+    },
+    {
+      "file": "brand-title.png",
+      "source": "assets/ui-v61/brand-title.png",
+      "sourceSHA256": "ff7fcb008b4d2d24f75f86430a3011ca272ec5e2daf7a74e4a8fca6571861769",
+      "sha256": "ff7fcb008b4d2d24f75f86430a3011ca272ec5e2daf7a74e4a8fca6571861769",
+      "bytes": 408765,
+      "width": 1024,
+      "height": 384
+    },
+    {
+      "file": "brand-ui.png",
+      "source": "assets/ui-v61/reference-controls.png",
+      "sourceSHA256": "f979ed89a33bf43e40d96ef389ed4bacd81cf893718a81716639513affd61b22",
+      "sha256": "f979ed89a33bf43e40d96ef389ed4bacd81cf893718a81716639513affd61b22",
+      "bytes": 212000,
+      "width": 768,
+      "height": 512
+    }
+  ]
+}

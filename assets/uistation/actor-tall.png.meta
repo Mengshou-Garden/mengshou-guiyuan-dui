@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "7708030f-dd30-5db3-b7b6-862e1c226e0a",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "7708030f-dd30-5db3-b7b6-862e1c226e0a@6c48a",
+      "displayName": "actor-tall",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "7708030f-dd30-5db3-b7b6-862e1c226e0a",
+        "visible": false
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "7708030f-dd30-5db3-b7b6-862e1c226e0a@f9941",
+      "displayName": "actor-tall",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimType": "none",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 407,
+        "height": 287,
+        "rawWidth": 407,
+        "rawHeight": 287,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "7708030f-dd30-5db3-b7b6-862e1c226e0a@6c48a",
+        "atlasUuid": "",
+        "packable": false,
+        "vertices": {
+          "rawPosition": [
+            -203.5,
+            -143.5,
+            0,
+            203.5,
+            -143.5,
+            0,
+            -203.5,
+            143.5,
+            0,
+            203.5,
+            143.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            0,
+            287,
+            407,
+            287,
+            0,
+            0,
+            407,
+            0
+          ],
+          "nuv": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "minPos": [
+            -203.5,
+            -143.5,
+            0
+          ],
+          "maxPos": [
+            203.5,
+            143.5,
+            0
+          ]
+        },
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "hasAlpha": true,
+    "type": "sprite-frame",
+    "redirect": "7708030f-dd30-5db3-b7b6-862e1c226e0a@6c48a",
+    "fixAlphaTransparencyArtifacts": true
+  }
+}

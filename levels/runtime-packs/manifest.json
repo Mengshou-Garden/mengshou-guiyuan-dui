@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "contentHash": "40c39a84d90474d6346f11c23e85de04cc35c799cadb61ad6dfbf7e08b256f03",
+  "groups": [
+    {
+      "id": "levels001",
+      "start": 0,
+      "end": 100,
+      "count": 100,
+      "assetKey": "missions",
+      "contentHash": "a0225845b05c4a512e9a0b869882f222ac56ff02470e7407d178f7e2061057e8"
+    },
+    {
+      "id": "levels101",
+      "start": 100,
+      "end": 200,
+      "count": 100,
+      "assetKey": "missions",
+      "contentHash": "9095d658515b8b20d0a21dbbaaa16a00792fdc73a49bf3d0e3c290977076de91"
+    },
+    {
+      "id": "levels201",
+      "start": 200,
+      "end": 300,
+      "count": 100,
+      "assetKey": "missions",
+      "contentHash": "1c3cd0788f1f24df5ea72477c62e31a00b7d39f86e2379d9a7df6872fed9a54d"
+    },
+    {
+      "id": "levels301",
+      "start": 300,
+      "end": 400,
+      "count": 100,
+      "assetKey": "missions",
+      "contentHash": "e28d6d26e887d1001b5d8891eff1eed22d84764a45bf0396a6e467dfb3de05ba"
+    },
+    {
+      "id": "levels401",
+      "start": 400,
+      "end": 500,
+      "count": 100,
+      "assetKey": "missions",
+      "contentHash": "5ed9dd57497ab8dcc465d1e29579f921fbff5a6e2ef985b72c8339a6daa3e3e4"
+    }
+  ]
+}

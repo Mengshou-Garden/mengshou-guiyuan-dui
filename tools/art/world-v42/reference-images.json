@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "source": "Approved V4 visual references; V4.2 production derivatives",
+  "images": [
+    {
+      "path": "assets/resources/world-v42/surface-atlas.jpg",
+      "width": 1024,
+      "height": 1024,
+      "alpha": false,
+      "bytes": 200329,
+      "sha256": "36b9416333e4bc523d78a6534b29e86abbc445d37e22958e9911254e915a9bac",
+      "source": "exec-381367ec-c7b0-4ab4-87b4-f776cf7a5ce0.png",
+      "sourceSha256": "e6b5fd5a326ebe7ba675879fc1f431fe2c1fc1d7854e879133d5798f49b1b358",
+      "authoring": "OpenAI built-in imagegen, approved V4 art references",
+      "atlasCell": null
+    },
+    {
+      "path": "assets/resources/world-v42/grass-ground.jpg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "bytes": 78730,
+      "sha256": "02cc4f5461df1145d2f20d9a81a5a90149534ed5fb901f719c4c91574fe31be5",
+      "source": "exec-fd880cd7-8f57-4498-8724-abe2ad63b2e2.png",
+      "sourceSha256": "7de8f08213433d5608c2ce1c409d1b2aa10fe2319fd44b95a30661803441572a",
+      "authoring": "OpenAI built-in imagegen, approved V4 art references",
+      "atlasCell": null
+    },
+    {
+      "path": "assets/resources/world-v42/ui/paper-panel.png",
+      "width": 768,
+      "height": 768,
+      "alpha": true,
+      "bytes": 338012,
+      "sha256": "53c675f170e220825e0e5ad08893884b3940708dcc1dd98bb058b0c9ea3a1fb5",
+      "source": "exec-308708a3-b38e-431e-8d7f-303501c7bec2.png",
+      "sourceSha256": "a3d06d019fd96abd60d775bdfa1843c17b8fe40ae74602dfffb82cee93ea6e5b",
+      "authoring": "OpenAI built-in imagegen, approved V4 art references",
+      "atlasCell": null
+    },
+    {
+      "path": "assets/resources/world-v42/ui/paper-pill.png",
+      "width": 768,
+      "height": 224,
+      "alpha": true,
+      "bytes": 76810,
+      "sha256": "a0c99a038f874dbebc86f5f83f915b6c42aa04b73a57d02f536932d647599388",
+      "source": "exec-6878d34b-f604-4c0e-8aba-891480ec95dc.png",
+      "sourceSha256": "f7798cc79e54337d8a85d8690947a74a4ca3a87a76af5aa9025d56317e23b600",
+      "authoring": "OpenAI built-in imagegen, approved V4 art references",
+      "atlasCell": null
+    },
+    {
+      "path": "assets/resources/world-v42/ui/green-pill.png",
+      "width": 768,
+      "height": 224,
+      "alpha": true,
+      "bytes": 45237,
+      "sha256": "dd038acedced26ced5a68ac74d4dacfde92c995db31b028edf2bbc7b937212e8",
+      "source": "exec-93924a57-3d73-4592-8c81-a8d6128767c9.png",
+      "sourceSha256": "1244d77489732821c36b17d2cf68452bf107b564d8453697cde7cd62710751fc",
+      "authoring": "OpenAI built-in imagegen, approved V4 art references",
+      "atlasCell": null
+    },
+    {
+      "path": "assets/resources/world-v42/ui/green-primary.png",
+      "width": 384,
+      "height": 448,
+      "alpha": true,
+      "bytes": 50675,
+      "sha256": "33f534ce5d888535149bc9bcd35d04af11776ee231efc77acf06aa9d5a21327b",
+      "source": "exec-d50f84dc-ac4f-4042-94fd-9880bd48988a.png",
+      "sourceSha256": "bfc69864f2468d7e09b1e744de96fa9d93806e7a7ecd6c1f404bae45359d2aad",
+      "authoring": "OpenAI built-in imagegen, approved V4 art references",
+      "atlasCell": null
+    },
+    {
+      "path": "assets/resources/world-v42/ui/compass.png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "bytes": 20932,
+      "sha256": "d69ae78464c4b8d763af295e7276e29b267956a9180355ba7556f1281439da8a",
+      "source": "exec-ff28b4aa-a00c-440d-9678-9c18a751b6d9.png",
+      "sourceSha256": "4152ace05c5696d3d81a2aa7c2ab8b267c35ab45a6c5fba486a06f3987074b03",
+      "authoring": "OpenAI built-in imagegen, approved V4 art references",
+      "atlasCell": null
+    },
+    {
+      "path": "assets/resources/world-v42/ui/thumbnail-winch.png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "bytes": 28073,
+      "sha256": "ab2fc286eb91ca28112510df68672fd975ba81a57708ad412eb7a28d7b39e189",
+      "source": "exec-01d11795-b19b-4751-bcd2-233a40ae5efa.png",
+      "sourceSha256": "2de893bad8d4da0eb508eea36b71648556d848762b77e3703a5830045fc3647a",
+      "authoring": "OpenAI built-in imagegen, approved V4 art references",
+      "atlasCell": [
+        0,
+        3
+      ]
+    },
+    {
+      "path": "assets/resources/world-v42/ui/thumbnail-rabbit-house.png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "bytes": 34344,
+      "sha256": "3142e798ad51338e6fe3dabb224c95a630e637b70ab66605a5b1127ffaa79cf5",
+      "source": "exec-01d11795-b19b-4751-bcd2-233a40ae5efa.png",
+      "sourceSha256": "2de893bad8d4da0eb508eea36b71648556d848762b77e3703a5830045fc3647a",
+      "authoring": "OpenAI built-in imagegen, approved V4 art references",
+      "atlasCell": [
+        1,
+        3
+      ]
+    },
+    {
+      "path": "assets/resources/world-v42/ui/thumbnail-penguin-pool.png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "bytes": 32931,
+      "sha256": "5d3420546cc168ee824a5980b606e868c971ebdcc355183c96f7ebd5b36b8827",
+      "source": "exec-01d11795-b19b-4751-bcd2-233a40ae5efa.png",
+      "sourceSha256": "2de893bad8d4da0eb508eea36b71648556d848762b77e3703a5830045fc3647a",
+      "authoring": "OpenAI built-in imagegen, approved V4 art references",
+      "atlasCell": [
+        2,
+        3
+      ]
+    },
+    {
+      "path": "assets/resources/world-v42/ui/portrait-rabbit.png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "bytes": 22880,
+      "sha256": "fd1fdcbebae822fba9ffceb07bbeb6b1e83c2487f531ca161494c924fb301ad9",
+      "source": "exec-dede62b3-1d38-485c-a0c8-06dde22c536f.png",
+      "sourceSha256": "96a7f9d0ebc74e2f635cf8fb0799127941d5e438b9005f33ecbf948d1d17f1c0",
+      "authoring": "OpenAI built-in imagegen, approved V4 art references",
+      "atlasCell": [
+        0,
+        3
+      ]
+    },
+    {
+      "path": "assets/resources/world-v42/ui/portrait-monkey.png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "bytes": 22051,
+      "sha256": "d6f823248a682f28f8fea25bcaa1a555dc16bb6ec4c7c2aa5e79f9f1afe6eda7",
+      "source": "exec-dede62b3-1d38-485c-a0c8-06dde22c536f.png",
+      "sourceSha256": "96a7f9d0ebc74e2f635cf8fb0799127941d5e438b9005f33ecbf948d1d17f1c0",
+      "authoring": "OpenAI built-in imagegen, approved V4 art references",
+      "atlasCell": [
+        1,
+        3
+      ]
+    },
+    {
+      "path": "assets/resources/world-v42/ui/portrait-penguin.png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "bytes": 16746,
+      "sha256": "7f3cf438435db8836925fe6c37d08dd4d893f9388ac2a75d15703ededaf53812",
+      "source": "exec-dede62b3-1d38-485c-a0c8-06dde22c536f.png",
+      "sourceSha256": "96a7f9d0ebc74e2f635cf8fb0799127941d5e438b9005f33ecbf948d1d17f1c0",
+      "authoring": "OpenAI built-in imagegen, approved V4 art references",
+      "atlasCell": [
+        2,
+        3
+      ]
+    }
+  ],
+  "totalBytes": 967750
+}

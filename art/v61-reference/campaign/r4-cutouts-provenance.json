@@ -1,0 +1,37 @@
+{
+  "generatedWith": "image_gen.imagegen",
+  "referenceCrops": {
+    "campaign-brand-cutout": {
+      "source": "approved/reference-37.png",
+      "rect": [
+        257,
+        10,
+        331,
+        115
+      ]
+    },
+    "hint-crown-cutout": {
+      "source": "approved/reference-20.png",
+      "rect": [
+        279,
+        613,
+        306,
+        96
+      ]
+    }
+  },
+  "assets": [
+    {
+      "id": "campaign-brand-cutout",
+      "sourceFile": "campaign-brand-cutout.png",
+      "prompt": "Edit this supplied Chinese game logo crop into an exact transparent-background UI asset. Keep ONLY the existing logo: the five Chinese characters 萌兽归园队, the exact cream lettering, thick deep-green outline, warm wooden/golden layered plaque, small side leaves, and top green paw crest. Remove the forest scenery, sky, sunlight rays and tiny unrelated leaves around the outside. Transparent RGBA background, clean antialiased edge. Preserve the original character shapes, exact words, colors, lighting, proportions, border contours and all details of the provided logo. Do not redesign, do not add anything, no new typography. The final asset is wide 331:115 aspect, logo kept at its original scale/relative placement, no large empty margins.",
+      "sourceSHA256": "98625609f09a41a534ede56ba274cfeb31f49f70fbe262c0024d0d715176dc82"
+    },
+    {
+      "id": "hint-crown-cutout",
+      "sourceFile": "hint-crown-cutout.png",
+      "prompt": "Edit this supplied game UI ornament crop into a transparent-background cutout. Keep ONLY the original luminous yellow light bulb icon, cream/gold circular surround and short golden light rays, plus the two symmetrical clusters of vivid green leaves immediately on its left and right. Remove ALL underlying cream modal rim/background, wooden poles, forest, and the green beam behind the icon. Preserve the exact bulb, leaves, colors, gloss, contours and proportions shown; do not redesign or add a new light bulb. Keep the bulb and leaf cluster connected in precisely the original composition. Transparent RGBA background and clean edges. Wide asset with original aspect 306:96, original placement, no big empty margins.",
+      "sourceSHA256": "f2f5b157f25105151e2eec10cf39365af77c7d765bde56fba49a9ea2b0ee92de"
+    }
+  ]
+}

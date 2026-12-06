@@ -1,0 +1,292 @@
+{
+  "kind": "imagegen-reference-edit",
+  "reference": "art/v61-reference/approved/reference-19.png",
+  "generated": "2026-11-30",
+  "sources": [
+    {
+      "key": "campaign-reference-scenery",
+      "path": "art/v61-reference/r5/campaign/campaign-reference-scenery.png",
+      "size": [
+        863,
+        1822
+      ],
+      "mode": "RGB",
+      "sha256": "757f4bc8be0320647a226fc3ff9c5a4eb1fddb6f0b74e4b3d7b888a8a57dd8ad",
+      "generation": {
+        "method": "built-in image_gen",
+        "reference": "art/v61-reference/approved/reference-19.png",
+        "prompt": "Use case: precise-object-edit. Edit the supplied approved mobile puzzle game reference into a clean background layer for the SAME game, preserving the exact portrait composition, viewpoint, proportions, bright green forest, warm cartoon 3D materials, sunbeams, blue sky, distant mountains, left waterfall, zoo entrance gate, right cottage, path paving, flowers, and foreground foliage. Asset type: game background plate, portrait 863:1822 aspect ratio. Remove ALL interface panels, title/logo/brand, buttons, numbers, letters and text, all animals, all buses, all three foreground garages, the floating stop sign and all road arrows. Fill the removed areas with the environment continuing naturally. Retain the entrance gate at the SAME position and size, but its cream wood sign must be blank. The image must contain no vehicles, no animals, no people, no UI panels, no labels, no numbers, no text. Keep every environmental element not covered by removed interface as close as possible to the original. Do not redesign the scene, do not move the gate or cottage, do not change the road perspective. Preserve the original rounded polished, lush, richly detailed toy-like visual style. This is a clean game asset; not a new full interface mockup."
+      }
+    },
+    {
+      "key": "campaign-reference-actors",
+      "path": "art/v61-reference/r5/campaign/campaign-reference-actors.png",
+      "size": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "sha256": "aa31d8b77cffeab92d9703a009440ad2115bd9bfb98d5b7ee5d5eb1297977170",
+      "assembly": "Eight independently generated component PNG files, original alpha preserved, rectangular crop plus Lanczos uniform downsample and alpha-composite at declared atlasRect."
+    }
+  ],
+  "notice": "Scenery and eight independent transparent actors were produced with built-in imagegen using reference-19. Two contaminated atlas generations were rejected. Independent components preserve generated alpha; assembly only uses rectangular crop, uniform resizing and alpha compositing. Runtime scenery contains no actors, vehicles, controls, labels or state. These are reference-guided replacements, not original pixel extractions or a newly approved mockup.",
+  "components": [
+    {
+      "key": "rabbit",
+      "path": "art/v61-reference/r5/campaign/component-rabbit.png",
+      "size": [
+        681,
+        844
+      ],
+      "mode": "RGBA",
+      "sha256": "0fdd8fa65f1a7b31a4d048f7000a2588aefacd6c1ccdce17a344e473377f3f32",
+      "generation": {
+        "method": "built-in image_gen",
+        "reference": "art/v61-reference/approved/reference-19.png",
+        "prompt": "Use case: background-extraction. Asset type: ONE isolated production game sprite, genuinely transparent background. Input image is identity and visual style reference only. Render the single white rabbit head from the queue. Upright pink inner ears, smiling open mouth, shiny brown eyes, soft cheeks. Head and ears only, no body. Keep this reference's polished rounded warm 3D mobile-game style and soft detailed materials. Center one complete object with generous clean transparent margin on every side. Every pixel outside the single coherent subject silhouette must have alpha 0. Clean smooth antialiased edge, absolutely no floating dots, speckles, disconnected fragments, color spill, white fringe, glow, fog, or cast shadow outside the subject. No surrounding UI, no text, no badges, no panels, no other objects, no watermark, no checkerboard. Do not use the alpha from a previous sprite sheet; this is a fresh clean isolated render.",
+        "outputOriginalSize": [
+          1362,
+          1155
+        ],
+        "mechanicalCrop": [
+          342,
+          158,
+          1023,
+          1002
+        ],
+        "generatedAlphaPreserved": true
+      },
+      "atlasRect": [
+        88,
+        48,
+        278,
+        345
+      ]
+    },
+    {
+      "key": "penguin",
+      "path": "art/v61-reference/r5/campaign/component-penguin.png",
+      "size": [
+        847,
+        855
+      ],
+      "mode": "RGBA",
+      "sha256": "6316bc5feac532ec09f0e691d15fa1197a775db05f9d3423666eb03781c1e401",
+      "generation": {
+        "method": "built-in image_gen",
+        "reference": "art/v61-reference/approved/reference-19.png",
+        "prompt": "Use case: background-extraction. Asset type: ONE isolated production game sprite, genuinely transparent background. Input image is identity and visual style reference only. Render the single round penguin from the queue, black and cream body, orange beak and friendly open mouth. Full upper body with little wings. No snowflake symbol beside it. Keep this reference's polished rounded warm 3D mobile-game style and soft detailed materials. Center one complete object with generous clean transparent margin on every side. Every pixel outside the single coherent subject silhouette must have alpha 0. Clean smooth antialiased edge, absolutely no floating dots, speckles, disconnected fragments, color spill, white fringe, glow, fog, or cast shadow outside the subject. No surrounding UI, no text, no badges, no panels, no other objects, no watermark, no checkerboard. Do not use the alpha from a previous sprite sheet; this is a fresh clean isolated render.",
+        "outputOriginalSize": [
+          1312,
+          1199
+        ],
+        "mechanicalCrop": [
+          221,
+          194,
+          1068,
+          1049
+        ],
+        "generatedAlphaPreserved": true
+      },
+      "atlasRect": [
+        510,
+        88,
+        311,
+        314
+      ]
+    },
+    {
+      "key": "monkey",
+      "path": "art/v61-reference/r5/campaign/component-monkey.png",
+      "size": [
+        974,
+        763
+      ],
+      "mode": "RGBA",
+      "sha256": "33fcd7b79b00635716030d0f65b878d88a3fbdae9cc6fe1018d5c23abe7026e1",
+      "generation": {
+        "method": "built-in image_gen",
+        "reference": "art/v61-reference/approved/reference-19.png",
+        "prompt": "Use case: background-extraction. Asset type: ONE isolated production game sprite, genuinely transparent background. Input image is identity and visual style reference only. Render the single smiling brown monkey from the queue, big round ears, cream muzzle, tuft of hair, upper torso and curved tail. Preserve the proportions of this reference monkey. Keep this reference's polished rounded warm 3D mobile-game style and soft detailed materials. Center one complete object with generous clean transparent margin on every side. Every pixel outside the single coherent subject silhouette must have alpha 0. Clean smooth antialiased edge, absolutely no floating dots, speckles, disconnected fragments, color spill, white fringe, glow, fog, or cast shadow outside the subject. No surrounding UI, no text, no badges, no panels, no other objects, no watermark, no checkerboard. Do not use the alpha from a previous sprite sheet; this is a fresh clean isolated render.",
+        "outputOriginalSize": [
+          1536,
+          1024
+        ],
+        "mechanicalCrop": [
+          275,
+          140,
+          1249,
+          903
+        ],
+        "generatedAlphaPreserved": true
+      },
+      "atlasRect": [
+        903,
+        79,
+        406,
+        318
+      ]
+    },
+    {
+      "key": "garage",
+      "path": "art/v61-reference/r5/campaign/component-garage.png",
+      "size": [
+        980,
+        801
+      ],
+      "mode": "RGBA",
+      "sha256": "78cd42acd93291d23da216b567b10a1cb49fe3a867cb6c7d7bbe4c092c9e2b13",
+      "generation": {
+        "method": "built-in image_gen",
+        "reference": "art/v61-reference/approved/reference-19.png",
+        "prompt": "Use case: background-extraction. Asset type: ONE isolated production game sprite, genuinely transparent background. Input image is identity and visual style reference only. Render one EMPTY wooden bus garage matching the bottom row of the reference: green tile curved roof, two lanterns, warm timber beams, stone base columns, blank round sign above the empty interior. No vehicle, no floor outside the garage. Keep this reference's polished rounded warm 3D mobile-game style and soft detailed materials. Center one complete object with generous clean transparent margin on every side. Every pixel outside the single coherent subject silhouette must have alpha 0. Clean smooth antialiased edge, absolutely no floating dots, speckles, disconnected fragments, color spill, white fringe, glow, fog, or cast shadow outside the subject. No surrounding UI, no text, no badges, no panels, no other objects, no watermark, no checkerboard. Do not use the alpha from a previous sprite sheet; this is a fresh clean isolated render.",
+        "outputOriginalSize": [
+          1402,
+          1122
+        ],
+        "mechanicalCrop": [
+          211,
+          165,
+          1191,
+          966
+        ],
+        "generatedAlphaPreserved": true
+      },
+      "atlasRect": [
+        1349,
+        53,
+        409,
+        334
+      ]
+    },
+    {
+      "key": "bus-green",
+      "path": "art/v61-reference/r5/campaign/component-bus-green.png",
+      "size": [
+        961,
+        765
+      ],
+      "mode": "RGBA",
+      "sha256": "232df40ac9caa6bac0240d25062a52b04da00aebf8ac2060caf387c7aa52ab78",
+      "generation": {
+        "method": "built-in image_gen",
+        "reference": "art/v61-reference/approved/reference-19.png",
+        "prompt": "Use case: background-extraction. Asset type: ONE isolated production game sprite, genuinely transparent background. Input image is identity and visual style reference only. Render only the green-and-cream bus in the FIRST garage: exact chubby toy proportions, cream roof, green lower panels, black wheels, blue windshield, full front-three-quarter view facing left. No garage. Keep this reference's polished rounded warm 3D mobile-game style and soft detailed materials. Center one complete object with generous clean transparent margin on every side. Every pixel outside the single coherent subject silhouette must have alpha 0. Clean smooth antialiased edge, absolutely no floating dots, speckles, disconnected fragments, color spill, white fringe, glow, fog, or cast shadow outside the subject. No surrounding UI, no text, no badges, no panels, no other objects, no watermark, no checkerboard. Do not use the alpha from a previous sprite sheet; this is a fresh clean isolated render.",
+        "outputOriginalSize": [
+          1536,
+          1024
+        ],
+        "mechanicalCrop": [
+          270,
+          129,
+          1231,
+          894
+        ],
+        "generatedAlphaPreserved": true
+      },
+      "atlasRect": [
+        24,
+        501,
+        397,
+        316
+      ]
+    },
+    {
+      "key": "cold",
+      "path": "art/v61-reference/r5/campaign/component-cold.png",
+      "size": [
+        922,
+        781
+      ],
+      "mode": "RGBA",
+      "sha256": "9f50a5abd736143423bbf5d90b8901912a1f10de1c2ad8cee1eb08ab45092a55",
+      "generation": {
+        "method": "built-in image_gen",
+        "reference": "art/v61-reference/approved/reference-19.png",
+        "prompt": "Use case: background-extraction. Asset type: ONE isolated production game sprite, genuinely transparent background. Input image is identity and visual style reference only. Render only the blue refrigerated bus in the SECOND garage: blue body, cream lower front, top refrigeration unit, white snowflake on side, full front-three-quarter view facing left. No garage. Keep this reference's polished rounded warm 3D mobile-game style and soft detailed materials. Center one complete object with generous clean transparent margin on every side. Every pixel outside the single coherent subject silhouette must have alpha 0. Clean smooth antialiased edge, absolutely no floating dots, speckles, disconnected fragments, color spill, white fringe, glow, fog, or cast shadow outside the subject. No surrounding UI, no text, no badges, no panels, no other objects, no watermark, no checkerboard. Do not use the alpha from a previous sprite sheet; this is a fresh clean isolated render.",
+        "outputOriginalSize": [
+          1536,
+          1024
+        ],
+        "mechanicalCrop": [
+          286,
+          110,
+          1208,
+          891
+        ],
+        "generatedAlphaPreserved": true
+      },
+      "atlasRect": [
+        470,
+        487,
+        391,
+        331
+      ]
+    },
+    {
+      "key": "bus-cream",
+      "path": "art/v61-reference/r5/campaign/component-bus-cream.png",
+      "size": [
+        926,
+        750
+      ],
+      "mode": "RGBA",
+      "sha256": "73057a619b9ed1f02e7d0a31c97e4f0a4ec9d83dae443e26b27158eee503d879",
+      "generation": {
+        "method": "built-in image_gen",
+        "reference": "art/v61-reference/approved/reference-19.png",
+        "prompt": "Use case: background-extraction. Asset type: ONE isolated production game sprite, genuinely transparent background. Input image is identity and visual style reference only. Render only the cream-and-gold bus in the THIRD garage: cream roof and cream bus body, small golden horizontal side stripe, black wheels, blue windows, full front-three-quarter view facing left. No garage. Keep this reference's polished rounded warm 3D mobile-game style and soft detailed materials. Center one complete object with generous clean transparent margin on every side. Every pixel outside the single coherent subject silhouette must have alpha 0. Clean smooth antialiased edge, absolutely no floating dots, speckles, disconnected fragments, color spill, white fringe, glow, fog, or cast shadow outside the subject. No surrounding UI, no text, no badges, no panels, no other objects, no watermark, no checkerboard. Do not use the alpha from a previous sprite sheet; this is a fresh clean isolated render.",
+        "outputOriginalSize": [
+          1536,
+          1024
+        ],
+        "mechanicalCrop": [
+          272,
+          129,
+          1198,
+          879
+        ],
+        "generatedAlphaPreserved": true
+      },
+      "atlasRect": [
+        912,
+        499,
+        394,
+        319
+      ]
+    },
+    {
+      "key": "water",
+      "path": "art/v61-reference/r5/campaign/component-water.png",
+      "size": [
+        1104,
+        863
+      ],
+      "mode": "RGBA",
+      "sha256": "a8b275c0efa8804151c492c112f905e6d68f8057e0e1f2d05e1d4bbe189a62f1",
+      "generation": {
+        "method": "built-in image_gen",
+        "reference": "art/v61-reference/approved/reference-19.png",
+        "prompt": "Use case: background-extraction. Asset type: ONE isolated production game sprite, genuinely transparent background. Input image is identity and visual style reference only. Render one cyan WATER transport vehicle in the same chubby bus family as the reference: rounded glass water tank with clear bright water, friendly cream lower front, black wheels, blue windshield, full front-three-quarter view facing left. No animals. Keep this reference's polished rounded warm 3D mobile-game style and soft detailed materials. Center one complete object with generous clean transparent margin on every side. Every pixel outside the single coherent subject silhouette must have alpha 0. Clean smooth antialiased edge, absolutely no floating dots, speckles, disconnected fragments, color spill, white fringe, glow, fog, or cast shadow outside the subject. No surrounding UI, no text, no badges, no panels, no other objects, no watermark, no checkerboard. Do not use the alpha from a previous sprite sheet; this is a fresh clean isolated render.",
+        "outputOriginalSize": [
+          1536,
+          1024
+        ],
+        "mechanicalCrop": [
+          214,
+          94,
+          1318,
+          957
+        ],
+        "generatedAlphaPreserved": true
+      },
+      "atlasRect": [
+        1356,
+        504,
+        395,
+        309
+      ]
+    }
+  ]
+}

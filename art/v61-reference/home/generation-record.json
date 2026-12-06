@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "file": "home-mode-vignettes.png",
+      "reference": "01_双玩法首页.png",
+      "generator": "image_gen.imagegen",
+      "generationOutput": "exec-a6960dff-6bd9-4568-b4e2-cae544b4f214.png",
+      "transparent_background": true,
+      "size": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "sha256": "3b06b8315df30fa26c07ad81b8d05bddd28b9ca1d00f364b818c3f6369ad8985",
+      "prompt": "Use case: background-extraction / precise-object-edit. Asset type: transparent two-cell native mobile game UI illustration atlas, exactly TWO equal square cells side by side, 2:1 wide canvas. Extract/reconstruct ONLY the right-hand illustrations INSIDE the TWO lower cream gameplay cards of the supplied approved game homepage. LEFT CELL: match the upper gameplay card's closed cozy cream-orange park keeper cottage exactly, green tiled sloped roof, brick chimney, lit round wooden doorway, small arched windows, surrounding leafy bushes, flowers, short wooden fence, and the same cute cream rabbit at lower right. Do NOT substitute an open pet shed or a bed. RIGHT CELL: match the lower gameplay card's green-and-cream large rounded bus in three-quarter front view on its curved stone path, warm sunlit forest foliage, wooden fence, little flowers. Both are self-contained landscape vignettes with softly feathered transparent outer edges and a fully clear transparent margin between cells. Fill each square cell with its respective vignette while preserving the approved perspective and exact relative object arrangement; render at equal visual scale. Remove all UI card backplates, borders, numbers, Chinese text, title, words, buttons, gear, homepage header scene and other unrelated content. There must be no legible text anywhere, no logo, no watermark and no labels. Genuine transparent RGBA background, not a checkerboard illustration. Keep original polished warm cartoon 3D illustration, colors, highlights and textures. This is a component extraction for the existing approved design, NOT a new design.",
+      "use": "Clean art component behind independent live controls; not an interactive full-page screenshot."
+    },
+    {
+      "file": "home-scenery.png",
+      "reference": "01_双玩法首页.png",
+      "generator": "image_gen.imagegen",
+      "generationOutput": "exec-365b90bf-5cde-4d47-b28f-62fc8dd4c9e2.png",
+      "transparent_background": false,
+      "size": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "sha256": "a31dc478ee82d7d365f47dce73c276cc5d4715f5c6e856e334c09934867962a8",
+      "prompt": "Use case: precise-object-edit. Asset type: clean background layer for the supplied APPROVED mobile homepage, maintaining exactly the same 852:1846 tall canvas composition. Make only these cleaning edits: remove the gear control at upper left; remove the large Chinese title/logo near the top; remove both cream gameplay UI cards and ALL contents inside those cards, including their little cottage vignette, bus vignette, every button, words and numbers; remove the bottom story-manual pill/button. Inpaint those removed areas as a clear softly lit cream-gold clearing for native UI to overlay, smoothly blended with the side flowers and foliage. Preserve unchanged: the main TOP hero scene outside the cards, especially the hanging glowing paw lantern on the left, leafy canopy, sunlight, sky/hills, tiny background bus, garden gate, cottage right, and the standing rabbit/monkey/penguin trio at their exact original size and positions (their feet around 39% canvas height). Preserve the original bottom green grass ridge and flower corners, and don't replace the bottom center with plain paper. The main trio must stay standing on the stone path, NO cart. No text, no logo, no UI border, no button, no numbers anywhere in the output. Keep the same approved polished warm cartoon 3D rendering, colors, character identities, light and camera; this is a layer cleaning pass, not a redesign or new composition.",
+      "use": "Clean art component behind independent live controls; not an interactive full-page screenshot."
+    },
+    {
+      "file": "settings-scenery.png",
+      "reference": "23_设置与存档.png",
+      "generator": "image_gen.imagegen",
+      "generationOutput": "exec-345d0c4a-6b83-4b0a-9a9b-3654f6c24cce.png",
+      "transparent_background": false,
+      "size": [
+        852,
+        1846
+      ],
+      "mode": "RGB",
+      "sha256": "f60dc17b74beed7d4a250a5071bc820854e7a9f217f30477e227fae17197a6da",
+      "prompt": "Use case: precise-object-edit / background-extraction. This is a cleaning pass of the supplied APPROVED screen 23, not a redesign. Produce the clean illustrated background layer only, at exactly the same tall 852:1846 composition. Preserve the original forest canopy, sunrays, upper-left glowing paw lantern, cozy small cottage on the LEFT with green roof and warm windows, fence, flowers, path leading to garden gate on the RIGHT, and the original bottom grass ridge and flower corners. Keep these illustration elements at their exact approved scale and positions: cottage and gate occupy the upper 10%-24%, and the lower 75% is a soft cream/gold clearing. The whole output must contain NO characters or animals (this is not the game homepage). Remove the upper-left back-button circle and arrow. Remove the entire Chinese title with its outline and decorative leaves. Remove the large settings card and all its text, separators, toggle switches, sliders and segmented controls. Remove the save-status card, its folder/check icon, text and small badge. Remove both bottom buttons and all words. Inpaint all removed UI areas into one smooth, softly glowing cream-gold negative-space background that blends naturally with the existing side foliage and bottom lawn. Do not put any replacement panel, border, plaque, icon, lettering, logo, number, controls or watermark in those areas. Preserve the original detailed warm cartoon 3D illustration, color palette, illumination, camera and composition everywhere outside the removed UI. The result is an independent empty background for real native settings controls to overlay; do NOT flatten a finished UI into the image.",
+      "use": "Independent clean background behind native settings controls. No whole-page UI baked into the image."
+    }
+  ],
+  "review": "Original generated assets visually inspected. Runtime pixel parity has not been certified."
+}

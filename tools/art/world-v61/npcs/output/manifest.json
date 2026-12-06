@@ -1,0 +1,84 @@
+{
+  "formatVersion": 2,
+  "productionFile": "assets/resources/world-v42/heroes.json",
+  "libraryBytes": 974184,
+  "sha256": "9b2b5498cdcdf1f3be1a7e71edc30cdbfb7e1075633d8aa5107b47cf5b9e1219",
+  "unpackedBytes": 728539,
+  "compressedBytes": 198739,
+  "heroes": {
+    "npc-zhou": {
+      "vertices": 4116,
+      "triangles": 6828,
+      "meshGroups": 15,
+      "rigNodes": 11
+    },
+    "npc-lin": {
+      "vertices": 4239,
+      "triangles": 6992,
+      "meshGroups": 15,
+      "rigNodes": 11
+    },
+    "npc-liang": {
+      "vertices": 4521,
+      "triangles": 7392,
+      "meshGroups": 16,
+      "rigNodes": 11
+    },
+    "npc-tang": {
+      "vertices": 4444,
+      "triangles": 7328,
+      "meshGroups": 15,
+      "rigNodes": 11
+    },
+    "npc-lan": {
+      "vertices": 4336,
+      "triangles": 7132,
+      "meshGroups": 15,
+      "rigNodes": 11
+    },
+    "npc-he": {
+      "vertices": 5499,
+      "triangles": 8812,
+      "meshGroups": 15,
+      "rigNodes": 11
+    }
+  },
+  "referenceImages": [
+    "V6.1-screen-26-six-NPC-identities"
+  ],
+  "authoring": "Original continuous parametric sculpt + rounded manufactured surfaces; no third-party mesh assets; independent animation joints.",
+  "unchangedPriorHeroes": {
+    "rabbit": "a02c5770b0ddb101ac6407183f4674fa854e46bf8e24c22b064aba72aff0ff73",
+    "monkey": "f1ae81163bde0104faf1df669edaaedbe2730dfaab6c002fb23bc6d7f7c9e6bc",
+    "penguin": "5d5dc25a87959114c025ba999334699c248ab959cc3e2680775b47a010d2b68f",
+    "ranger": "4d5a241d292d4edf2c67864539018b117df50dacf1474b340b13a3a56c0a50cf",
+    "bus": "2a7b43de1d7c24afcc09c83ad308950d3b096edcc9e69922262c945cdbbefa87"
+  },
+  "identities": {
+    "zhou": {
+      "name": "周伯",
+      "role": "old keeper"
+    },
+    "lin": {
+      "name": "林医生",
+      "role": "female veterinarian"
+    },
+    "liang": {
+      "name": "梁叔",
+      "role": "carpenter"
+    },
+    "tang": {
+      "name": "唐掌柜",
+      "role": "pharmacist"
+    },
+    "lan": {
+      "name": "小岚",
+      "role": "female ranger"
+    },
+    "he": {
+      "name": "阿禾",
+      "role": "female farmer"
+    }
+  },
+  "animation": "Rigid articulated joints: head, upper arms, forearms, thighs, shins and tools. Not skin-weighted."
+}

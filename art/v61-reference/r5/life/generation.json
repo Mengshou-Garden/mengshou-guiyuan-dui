@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "tool": "image_gen__imagegen",
+  "status": "generated-reference-for-previously-unspecified-state",
+  "scope": "New reference designs and measured production UI pieces; not GPU or phone acceptance. Generated instructions may place controls differently, so implementation uses measured final-image coordinates rather than the requested coordinates.",
+  "layoutModule": "assets/scripts/world/life/LifeReferenceR5.ts",
+  "items": [
+    {
+      "name": "dialogue-zhou",
+      "source": "art/v61-reference/r5/life/dialogue-zhou.png",
+      "runtimeKey": "reference-r5-dialogue-zhou",
+      "size": [
+        830,
+        1894
+      ],
+      "sha256": "264bc29b72cd01a82bf3b4aacdb3630b274f1527e93782af7e4e3faa7566f3ac",
+      "inputReferences": [
+        "art/v61-reference/approved/reference-07.png",
+        "art/v61-reference/approved/reference-26.png"
+      ],
+      "purpose": "普通NPC对话：周伯在门廊交付钥匙，按生成原图的830×1894坐标拆分场景、姓名牌、对白与两个按钮。",
+      "reviewScenario": "07-zhou-dialogue",
+      "prompt": "Use case: ui-mockup / identity-preserve. Create a full portrait mobile game UI reference for 萌兽归园队 by editing image 1. Preserve image 1's exact 830:1895 canvas composition, top-left back/skip buttons, bottom cream dialogue panel shape, speaker capsule, primary green button, secondary cream button and all their proportions/positions. Replace ONLY the large illustrated scene above the dialogue panel: a warm sunny camp wooden porch, the same young straw-hat keeper at left listening to 周伯, the elderly white-haired friendly moustached man with olive green waistcoat and brass keys shown in image 2 (supporting character identity reference). Zhou stands center-right smiling and offering the old brass camp key. No doctor, medical cross or treatment bed. Keep the established polished soft cartoon 3D rendering, foliage, cream enamel, gold edges, forest green palette. Speaker capsule text exactly 周伯. Dialogue exactly 新园长，先别关门。接过旧钥匙，和我一起看看这座园子。 Primary button exactly 接过钥匙. Secondary exactly 看看这件事的目标. Do not redesign layout or add controls. Render a crisp full screen mockup suitable for later independent UI slicing, no device frame, no watermark."
+    },
+    {
+      "name": "inventory-empty",
+      "source": "art/v61-reference/r5/life/inventory-empty.png",
+      "runtimeKey": "reference-r5-inventory-empty",
+      "size": [
+        852,
+        1846
+      ],
+      "sha256": "d4d1d1dc67fca632dc77355e5313acb07f7e9bb182dae83fc0e00c770d380051",
+      "inputReferences": [
+        "art/v61-reference/approved/reference-11.png"
+      ],
+      "purpose": "空背包/空纪念物分类：纸卡、开口背包插画、独立标题、说明与CTA分别接入，分类和操作来自实际库存。",
+      "reviewScenario": "11-inventory-empty",
+      "prompt": "Use case: ui-mockup / precise-object-edit. Edit this 萌兽归园队 full portrait mobile game screen to its missing empty backpack state. Keep the exact 852:1846 canvas, top wooden 背包 sign, rabbit and shopkeeper illustration, four tabs 全部 食物 材料 纪念物, and bottom 园务 伙伴 建造 背包 dock exactly in their current locations and style. Keep 全部 selected. Replace only the central grid and item detail region (original x9 y597 through x843 y1675) with one large cream parchment card matching the same golden embossed rounded borders. In the upper central part of the card, show a small open EMPTY green leather paw-print backpack with two loose pale leaves, soft shadow, no items, no quantity pills, no selected boxes. Leave spacious quiet paper around it. Below the illustration place the exact title 这里暂时没有物品 and the smaller text 购买和收获的物品会记录在背包中。 At the original primary button position y1463–1572 place the same green enamel gold edged button with exact text 去小镇采购. No second button, no text in the illustration itself, no inventory numbers or fake items. Same warm polished cartoon 3D UI materials and readable Chinese. Full screen reference, no device frame, no watermark."
+    },
+    {
+      "name": "diary-empty",
+      "source": "art/v61-reference/r5/life/diary-empty.png",
+      "runtimeKey": "reference-r5-diary-empty",
+      "size": [
+        852,
+        1846
+      ],
+      "sha256": "fec737319ae1b5a108eb5b11afbc678c95784e2a8ca0cf580d5383673ccf2b11",
+      "inputReferences": [
+        "art/v61-reference/approved/reference-16.png"
+      ],
+      "purpose": "尚未解锁或拍摄失败的相框：拆出相纸、相机装饰、状态文字区域与两幅缩略图，只在缺少真实照片时显示。",
+      "reviewScenario": "16-diary-empty",
+      "prompt": "Use case: ui-mockup / precise-object-edit. Edit this full portrait mobile game UI for 萌兽归园队 into its missing WAITING FOR THE FIRST PHOTO state. Keep the exact 852:1846 screen composition, forest tree canopy, 归园日记 title, cream leather stitched main album and gold title-stamp, thumb cards, bottom buttons, floral edges. Only change these states: large title in album becomes 归园的第一份纪念; inside the large tilted photo window replace the sample people/rabbit photo with beautifully textured blank cream photographic paper and a small centered embossed forest-green-and-gold camera with paw emblem and two tiny leaves. There must be generous empty paper around the icon. A short label below camera reads 等待亲手留下合影. Both lower thumbnail photo windows also become empty photographic paper with a small paw-camera emblem, labels 木桥修好了 and 第一畦鲜菜 unchanged. The main album checklist is neutral no green checkmarks and reads 等待安家 and 等待第一次喂食. Main button at original position reads 完成安家后留影, secondary unchanged 继续园长生活. Keep original UI positions and material style; no sample scenic photos must remain in photo windows; camera is an illustration, not a real photo; full screen image no phone frame, no watermark.",
+      "supplementaryUse": "The measured blank paper at [123,545,130,255] is also sampled with uniform scaling for archive letter fields and the partner list background; it contains no camera, text, leaves or baked state."
+    },
+    {
+      "name": "journal-history",
+      "source": "art/v61-reference/r5/life/journal-history.png",
+      "runtimeKey": "reference-r5-journal-history",
+      "size": [
+        852,
+        1846
+      ],
+      "sha256": "b5802abfe457da5b3af6cc59d51eb04c801ecaa831c7291ab211497b035a4723",
+      "inputReferences": [
+        "art/v61-reference/approved/reference-16.png"
+      ],
+      "purpose": "日记历史独立页面：拆出页头、印章、3个分类标签、可复用章节纸卡、任务纸条、勾选状态和返回按钮。51步后果点击真实章节展开，未完成后果不展示。",
+      "reviewScenario": "16-history-chapters",
+      "prompt": "Use case: ui-mockup / precise-object-edit. Create the missing chapter history tab of this 萌兽归园队 mobile game diary using this image as strict style and header reference. Keep exact 852:1846 portrait aspect, top forest canopy, back button at left, 归园日记 logo at y70–260, golden cream parchment and leaf palette, bottom 继续园长生活 button at y1640–1755. Replace the album/photos section from y280 to y1590 with a chapter history UI: three cream enamel tabs across x25–827 y295–395 with exact labels 园长手记 人物故事 章节回顾, 章节回顾 selected forest green. Under tabs, two large separate rounded cream parchment story cards with embossed gold borders. First card x25 y430 width802 height500: top small leaf ornament, heading 第一章 · 接过旧钥匙, subheading 周伯把园子的钥匙交到了你手里。 then three slim rows separated by fine golden horizontal rules, each with small green check circle at left and blank wide paper for live task text, no decorative scene image. Second card x25 y970 width802 height500: heading 第二章 · 给米粒一个家, subheading 从一次细心照护开始。 then three matching rows. The third chapter starts cropped naturally below second card to show vertical scrolling. Elegant consistent original game paper/enamel assets, dark forest-green type, generous readable margins, no smartphone frame, no watermark. Avoid any new UI outside the existing game's language.",
+      "finalRevisionPrompt": "Use case: text-localization, precise single-region edit. This is the chapter-history reference UI for 萌兽归园队. Preserve EVERYTHING exactly: 852×1846 portrait framing, all borders, leaves, headings, tabs, parchment cards, rows, check icons, background and bottom button. Change ONLY the large tilted golden stamped title above the three tabs: replace 米粒有新家了 with 一路归园的故事 in the same warm gold stamp type, same skew and same position, fitting inside its existing outline. No other changes, no resizing or crop, no new objects."
+    }
+  ],
+  "pathBase": "game/ relative to repository root"
+}
